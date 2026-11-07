@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e05cad6a93d417d0aed3703efaba1035" label="Tenant Profile" max_length="40" name="x_1874165_nexus_0_tenant_profile" type="collection">
+        <element label="Company" max_length="32" name="company" reference="core_company" type="reference"/>
+        <element label="Tenant Administrator" max_length="32" name="tenant_administrator" reference="sys_user" type="reference"/>
+        <element label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
+        <element label="Offboarding Date" max_length="40" name="offboarding_date" type="glide_date_time"/>
+        <element choice="1" label="Tenant Status" max_length="40" name="tenant_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending Approval" sequence="0" value="pending_approval"/>
+                <element inactive_on_update="false" label="Offboarding" sequence="3" value="offboarding"/>
+                <element inactive_on_update="false" label="Active" sequence="1" value="active"/>
+                <element inactive_on_update="false" label="Inactive" sequence="4" value="inactive"/>
+                <element inactive_on_update="false" label="Suspended" sequence="2" value="suspended"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Tenant Domain Reference" max_length="32" name="domain" reference="domain" type="reference"/>
+        <element label="Domain Path" max_length="255" name="sys_domain_path" type="domain_path"/>
+        <element label="Activation Date" max_length="40" name="activation_date" type="glide_date_time"/>
+        <index name="index">
+            <element name="company"/>
+        </index>
+        <index name="index2">
+            <element name="domain"/>
+        </index>
+        <index name="index3">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index4">
+            <element name="sys_domain_path"/>
+        </index>
+        <index name="index5">
+            <element name="tenant_administrator"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Provider IT support agent</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>oNxYsG90yjrHa0QbmHMzwxuRmEPahLKlBLxXLWTv5w4=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1874165_nexus_0.provider_support_agent</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>provider_support_agent</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-04 21:01:33</sys_created_on>
+        <sys_id>059f516e931417d0aed3703efaba10e9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1874165_nexus_0.provider_support_agent</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_user_role_059f516e931417d0aed3703efaba10e9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-04 21:01:33</sys_updated_on>
+    </sys_user_role>
+</record_update>
