@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="comments" label="Comments" language="en" table="x_1874165_nexus_0_tenant_onboarding">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>comments</element>
+            <help/>
+            <hint/>
+            <label>Comments</label>
+            <language>en</language>
+            <name>x_1874165_nexus_0_tenant_onboarding</name>
+            <plural>Comments</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-07 13:48:32</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Comments</sys_name>
+            <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+            <sys_update_name>sys_documentation_x_1874165_nexus_0_tenant_onboarding_comments_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-07 13:48:32</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

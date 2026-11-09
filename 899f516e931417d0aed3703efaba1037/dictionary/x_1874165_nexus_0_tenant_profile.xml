@@ -14,6 +14,13 @@
             </choice>
         </element>
         <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="Approval Status" max_length="40" name="approval_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Requested" sequence="100" value="requested"/>
+                <element inactive_on_update="false" label="Rejected" sequence="300" value="rejected"/>
+                <element inactive_on_update="false" label="Approved" sequence="200" value="approved"/>
+            </choice>
+        </element>
         <element label="Tenant Domain Reference" max_length="32" name="domain" reference="domain" type="reference"/>
         <element label="Domain Path" max_length="255" name="sys_domain_path" type="domain_path"/>
         <element label="Activation Date" max_length="40" name="activation_date" type="glide_date_time"/>

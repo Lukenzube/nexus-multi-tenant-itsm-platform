@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1874165_nexus_0_tenant_onboarding</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Nexus - Set Tenant Onboarding Domain</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+	// Add your code here
+    // STEP 1: Check whether a Company was selected.
+    if (current.company.nil()) {
+
+        gs.addErrorMessage(
+            'Please select a company before saving this onboarding request.'
+        );
+
+        current.setAbortAction(true);
+        return;
+    }
+
+    // STEP 2: Retrieve the selected Company record.
+    var companyRecord = current.company.getRefRecord();
+
+    // STEP 3: Check whether the Company record is valid.
+    if (companyRecord && companyRecord.isValidRecord()) {
+
+        // STEP 4: Retrieve the Company's assigned domain.
+        var companyDomain = companyRecord.getValue('sys_domain');
+
+        // STEP 5: Check whether the Company has a domain.
+        if (companyDomain) {
+
+            // STEP 6: Assign the Company's domain to the onboarding request.
+            current.setValue('sys_domain', companyDomain);
+
+        } else {
+
+            gs.addErrorMessage(
+                'The selected company does not have an assigned domain.'
+            );
+
+            current.setAbortAction(true);
+            return;
+        }
+
+    } else {
+
+        gs.addErrorMessage(
+            'The selected company could not be found.'
+        );
+
+        current.setAbortAction(true);
+        return;
+    }
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-07 21:51:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3d81492793989310aed3703efaba10e9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Nexus - Set Tenant Onboarding Domain</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_script_3d81492793989310aed3703efaba10e9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-07 21:51:29</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=3d81492793989310aed3703efaba10e9"/>
+</record_update>
