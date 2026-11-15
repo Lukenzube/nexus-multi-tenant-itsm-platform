@@ -1,0 +1,1164 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=4265000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Manages provider approval and lifecycle updates for Nexus tenant onboarding requests.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>nexus_tenant_onboarding_approval</internal_name>
+        <label_cache>[{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Tenant Onboarding Record","reference":"x_1874165_nexus_0_tenant_onboarding","reference_display":"Tenant Onboarding","type":"reference","base_type":"reference","usedInstances":{"e1a611b5-1654-4622-bd52-22cc69810eba":["record"],"353ecd4b-a084-454e-ab63-1d063a577f68":["record"],"af7b31a1-9377-45a5-b932-f2db79be6c35":["record"]},"attributes":{}},{"name":"{{static.e70c46ff93941710aed3703efaba1047}}","label":"Nexus Provider Admin","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"e1a611b5-1654-4622-bd52-22cc69810eba":["approval_conditions"]}},{"name":"Created or Updated_1.current.company.contact.manager.manager.manager.manager","label":"Trigger - Record Created or Updated➛Tenant Onboarding Record➛Company➛Contact➛Manager➛Manager➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"e1a611b5-1654-4622-bd52-22cc69810eba.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"2452841c-be87-4765-a2cb-746713f24c9f":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e1a611b5-1654-4622-bd52-22cc69810eba.__action_status__.message","label":"1➛Action Status➛Message","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"353ecd4b-a084-454e-ab63-1d063a577f68":["reviewed_by"]},"attributes":{}}]</label_cache>
+        <master_snapshot>b2adcdf593685f50aed3703efaba1082</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Nexus Tenant Onboarding Approval</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>43ad013993685f50aed3703efaba1096</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 20:52:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>696df0f193a45f50aed3703efaba10e7</sys_id>
+        <sys_mod_count>22</sys_mod_count>
+        <sys_name>Nexus Tenant Onboarding Approval</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_hub_flow_696df0f193a45f50aed3703efaba10e7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-15 15:38:15</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>411ff4c693a81390aed3703efaba1061</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=696df0f193a45f50aed3703efaba10e7"/>
+    <sys_variable_value action="delete_multiple" query="document_key=696df0f193a45f50aed3703efaba10e7"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1874165_nexus_0_tenant_onboarding">onboarding_status=pending_approval<item display_value="Pending Approval" endquery="false" field="onboarding_status" goto="false" newquery="false" operator="=" or="false" value="pending_approval"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>43ad013993685f50aed3703efaba1096</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:34</sys_updated_on>
+        <table>x_1874165_nexus_0_tenant_onboarding</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_on_extended":"false","run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any"}</data>
+        <identifier>696df0f193a45f50aed3703efaba10e7</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:34</sys_created_on>
+        <sys_id>0fad013993685f50aed3703efaba1097</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-15 15:21:14</sys_updated_on>
+        <trigger display_value="">43ad013993685f50aed3703efaba1096</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=696df0f193a45f50aed3703efaba10e7^sys_idNOT IN0fad013993685f50aed3703efaba1097"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=696df0f193a45f50aed3703efaba10e7"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=696df0f193a45f50aed3703efaba10e7^sys_idNOT IN616df0f193a45f50aed3703efaba10ec"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>696df0f193a45f50aed3703efaba10e7</id>
+        <name>Nexus Tenant Onboarding Approval</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 20:52:27</sys_created_on>
+        <sys_id>616df0f193a45f50aed3703efaba10ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 20:52:27</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=616df0f193a45f50aed3703efaba10ec"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=696df0f193a45f50aed3703efaba10e7^sys_idNOT IN229df03593a45f50aed3703efaba10fd,7e9d343593a45f50aed3703efaba1095,aaad8df593685f50aed3703efaba1064"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Nexus Tenant Onboarding Approval">696df0f193a45f50aed3703efaba10e7</model>
+        <model_id>696df0f193a45f50aed3703efaba10e7</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_696df0f193a45f50aed3703efaba10e7</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 20:53:21</sys_created_on>
+        <sys_id>229df03593a45f50aed3703efaba10fd</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=229df03593a45f50aed3703efaba10fd"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Nexus Tenant Onboarding Approval">696df0f193a45f50aed3703efaba10e7</model>
+        <model_id>696df0f193a45f50aed3703efaba10e7</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_696df0f193a45f50aed3703efaba10e7</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 20:53:22</sys_created_on>
+        <sys_id>7e9d343593a45f50aed3703efaba1095</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7e9d343593a45f50aed3703efaba1095"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Nexus Tenant Onboarding Approval">696df0f193a45f50aed3703efaba10e7</model>
+        <model_id>696df0f193a45f50aed3703efaba10e7</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_696df0f193a45f50aed3703efaba10e7</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:31</sys_created_on>
+        <sys_id>aaad8df593685f50aed3703efaba1064</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=aaad8df593685f50aed3703efaba1064"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=696df0f193a45f50aed3703efaba10e7"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=696df0f193a45f50aed3703efaba10e7"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=696df0f193a45f50aed3703efaba10e7^sys_idNOT IN79cdbc3593a45f50aed3703efaba109e"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">696df0f193a45f50aed3703efaba10e7</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 20:54:07</sys_created_on>
+        <sys_id>79cdbc3593a45f50aed3703efaba109e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:32</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=696df0f193a45f50aed3703efaba10e7^sys_idNOT IN063785f193285f50aed3703efaba10ee,1a41497993a45f50aed3703efaba10d7,560cc9b193685f50aed3703efaba1005"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">696df0f193a45f50aed3703efaba10e7</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>2452841c-be87-4765-a2cb-746713f24c9f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 21:35:22</sys_created_on>
+        <sys_id>063785f193285f50aed3703efaba10ee</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:13:03</sys_updated_on>
+        <ui_id>353ecd4b-a084-454e-ab63-1d063a577f68</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXWvbMBT9K0HPwdhxkrV5Gw2BQddC2/WlK0K2rhuB/DF9tMmC//uubNkxTdal0JeyPPl+Seec3GM/7IjgZEGmwMPoPJqncRTHkzCcnE2jZB4n0YTHDCAiY1KwHLBTQVoqjvEzk9YldrsLBcwAH5Vq9KPi7pFGQWqVgsLUNbZyoSvJtvd+AjPpWkiOdbJ4eByTiik83IAii92r0qnoJEtAYutNB+81XLOtXMzL1OaIi4oueeknl74y+rbECg45OFE4JrAxUHBAIBmTGsYkZwWyLNWWLIyymED+/LqQ275jLQrTEs3ZRovfePM0dH0ZILPUi9CH1AvUprMlM+wWT06NVb1epUhBt5pwyJiV5mKYaxuuKyPKoh0xLJHddCltXly1ipD+gMH/YTWCgMrxdMhbWtntuny56UCuRNFI4inKMmWyj5gxSiTWODg7AhIajXNWVaJ4opUqn0UzjFDy4EliEGSyfME7tXgqApY63AGqyoIV5pdN+p4p4Uh8x2NwuB4TvdUXkmm9p4Ia0l/WIWmJeQq0UaGRgDab4IZTJSrzFa96hh54m3Sg/abg05HGuq7H3irJ7K1lTM/3uze4fm+XDY3Ovkyj+YwWsLGahhS3izWIk5IpjnodOuauaRldD1veZ6ETUHcWumsW5zgL76KD3OVwdnTVFryHZh/mobPP5CFP49Ob6C/W6f0QTt58OQ82qbGAHnhhv/JUG2as/mnDMOaIFLkCP/TBvwfe54oTsHeuWAmQXB8h01kCckRqgLbkXtnCF0f3vth/Xj7MG9E8bH6fyCH/4Vemrh//ALJtRPtzCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=063785f193285f50aed3703efaba10ee"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">696df0f193a45f50aed3703efaba10e7</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 21:09:26</sys_created_on>
+        <sys_id>1a41497993a45f50aed3703efaba10d7</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:13:03</sys_updated_on>
+        <ui_id>e1a611b5-1654-4622-bd52-22cc69810eba</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/iOBT9K1GeKeuQDwJvVdlKs9ptpX7MS6kiYzutRyHJxE6nLOK/z/VHSAYoAyvmodt5KfX1vfa5J+fESR6WLqfu2B3G6YCNRgM08xDyEYpDgmKfzfxhNPQxQW7PzfGcQWbFSFFRGL/grFaB5fKiYlgy6hSVc19S9W/i9UldVSyXqxWkUi7KDC8+2wqIkGeeUZh3xw+PPbfEFSwuWeWOlxtTh6LL8IxlkHrTwNuEKxelGtOC1HPAlfAm+LetnNgZ59MEZqBIwUE9l71KllMGOFKcCdZz5ziHJotq4Y5lVUMA2qfXebZYZzzzXJo+5/hV8H9hY3+g8lIGjRHLwXqYWH5MOJ1giW9hZSLrak1XwQkThhLKUlxn8qIbMwnXpeRFbkoknmVNdZHV8/zKEOKuF+hcjloACFaqPhVy01Z6+1x8u2lAXvJcM2JbzAqCs/UIS1nxWS0VnKXLMqYpnuOy5PlTUlbFC9fFAGXef8pg0E+z4hvsKfhT3sdE4e4Dq7h/CfGJDn/GFVdN/APLQPGq54qFuMiwEG0rwGHytVZITGO2hUSzYChQdaTipTyHXV6YxbzqWeXPyF5tkVZKZrlW+K+JFw8DLwqTnL3WIkEJCAXrzWcFrii0vq39O53iXHdTjjPDAYAbM9xZxBsNWCvoYaLnfnSCLnOuzIQ1grffCDbSOsFIaIcRYvSOjGDbevdO+JkJWBD5IfwZpj7yBh6KWRTHZIQwiaMoDPxWQ4AAesBZApdawNqtHf7MQbPOlbKCY4zgtEZwKva1ZkLqX14x4TRUOM2K/W2znGLJ48x1ABGNuc7tJs5Nw8SbFFnDCZCGNnzXbLdN0BptcKTR3j5yvOgjWa3mdxssm8gWz7/Gk2q7+5yDIj8pHUWDWTRCMT2jKZqdBbEfnmHC0BmLvJCFNCKh5/8CHyNv39lA4x0iTTnLuo9zrcESIbGsxbYtd6UcZ7MDcG7Z7NICfasBazI93HWq6fqNU+10ZosRek9u+0hPeGSv2FjncPtS1FW+wxMneIU5AESj+L8Mik3Bb4L7L3r3f+v9/6/3INwrtc4LwfoeSoqccoVYdFRv7rxM3LAvjEhxni/uH5ZLdcfnpM+GiARRmo78UeANPYQZ9YfIh+swwx4KhqvV47ZrTrDica47gIr1h4M6Y+Jn1FjPtU94tqjru/a50E5a7wWn+pTwzqz3Ud6hyF6tpaNWW7QGgrDsfktYTl0De+qOp25e5Gzq9qauykqUuHQYMgDcekLHliszritsy73OsK2leCF0piDPjIIydfSHSKKtYOOn+Gx3ACON+yY1cyaGkm2SmtenBqdhhW+deLc2Qa/0xx3vnnzhyU6+4Lf5TvGylDQ3UXWswb3vhI58/A6NF/8I1hYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1a41497993a45f50aed3703efaba10d7"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">696df0f193a45f50aed3703efaba10e7</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>41868541-7742-428a-840b-fa86b96d1c1c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 21:56:25</sys_created_on>
+        <sys_id>560cc9b193685f50aed3703efaba1005</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:13:03</sys_updated_on>
+        <ui_id>af7b31a1-9377-45a5-b932-f2db79be6c35</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy24aMRT9FeQ1QjMMUMIuAiFVSoOUpGzSyPLYF3DledQPAkX8e+/MeGAEUUKkbFBZ4fvyOYd78POOSEFGpAciCG/CAY/CKOoGQXfYC+NBFIddETGAkLRJyhLASg080wLPa6ZcEdjtxhqYBdHKdOtnLoqvNOxwpzWkdr/HUiFNrth27jswwldSCcyT0fNLm+RM43ALmox2J6lL0SkWg8LShxreKVy7zYuzyLhLEBeVdfDOd058pvV9ghlsKuCEQZvAxkIqAIEsmDLQJglLkWWmt2RktcMA8hezVG0PFSuZ2opowjZG/sWbe0FRtwBkxr0IhyP1AlXhxYRZ9oiTuXX6oFcmOZhKEwEL5pQdN2NVwSy3MkurFstiVXdnyiXpfaUIOQxo/B7OIAjIC54F8orW4nGVvT7UIKcyLSXxFFXGmTqcmLVaxs4WcHYEFJQaJyzPZbqkuc7WsmxGKElnqfDQWajsFe80cpl2GC9wd1BV1plifFKG50zLgsQPHIPN+zYxWzNWzJgjFdSQ/nEFkoqYp0BLFUoJaLkJRTPXMre3eNUaPPB92+9/3H9vw/jNcaEaM48e2NBw+K0XDvo0hY0zNKC4MqyEEWdMCxTh3AZPZUlr1iz5nC8uQF374qnchrdZeGucxe6ava37KuGN0f8yYwyvyRiextU74yM/BN13/3Ebm1RawDS8cFx5aiyzzvxyQRDh5v4Gjk/DuQ8+bvicKy7AXrtiKkEJ8waZ2hKQIFILtCJ3YgufbM198vBmfJk3wkFQfq7IIf/N0/HyD8hQvNA8CQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=560cc9b193685f50aed3703efaba1005"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=696df0f193a45f50aed3703efaba10e7"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=696df0f193a45f50aed3703efaba10e7^sys_idNOT IN16958d7d93e45f50aed3703efaba1092,fddbc13193e45f50aed3703efaba1059"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">aaad8df593685f50aed3703efaba10b8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">696df0f193a45f50aed3703efaba10e7</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 21:28:17</sys_created_on>
+        <sys_id>16958d7d93e45f50aed3703efaba1092</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:32</sys_updated_on>
+        <ui_id>2452841c-be87-4765-a2cb-746713f24c9f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0PPjrHl2DR9KxuFwbbCWvqyFXMtyYmYLHmSnDQL+e+78kcS1pSF0ce92Ue6955zfC7eEdP5tvPuwdw4J5eaXH97iojUAcPnHZGcXJM6gTpdsJRltMhoktCreVoVWZVSnoGAjEREQyPwJjOaSy+NLnsgImtQXTjARy5dq2D7eETYSipuxTi1BYs1XlhyvfvjyG9bUSqohMLCe2+lXmL5pdymwvcTuXefeuR11mEe4m6aZCwPtNIkIuLZC80Fjq5BORGRBjQHb+z2gFgB/E6rI7CS2g+KG3h28hf2pnkeLtYCNbLRjsNrOVo1uWQkE3dtIDggHio1WWhU1+gvg45gsqihU/7E5M5hP9EG0oHFSKm+X5nN12ngrdS9wPFQGQbq8AYebag6L1z4MEKJBhuVDbQtmlO21qxlX4xcmnip8CWuldng0JCoGFggHqNHEN8i/qGHH8HKoOIztsHigWYFTrKyTx+28xYl7Htbyp9dIDQIHKWUgxt4wTErW3+Dc9ZiZL2PxuguIK/zNMnPx2NenAnBSWp3O5FCkaZVPkuLfD6bF5TOKp7TGaWMFYurNBEVxKgBXQBVOg9e7PffuyTJ+IBiUl5E/63avsX+XGDQi/05b9orS0P/sjThM1+4M0mS/F+a06WRrhzCP2rrh//zzjyF4A8T3JAbLph0SOQhYB+nv0I42GIAJDuFNsb+CBKO2P43IOOp3V8GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2ead8df593685f50aed3703efaba10bc</block>
+        <comment/>
+        <connected_to>2452841c-be87-4765-a2cb-746713f24c9f</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">696df0f193a45f50aed3703efaba10e7</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 21:55:34</sys_created_on>
+        <sys_id>fddbc13193e45f50aed3703efaba1059</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:32</sys_updated_on>
+        <ui_id>41868541-7742-428a-840b-fa86b96d1c1c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=696df0f193a45f50aed3703efaba10e7"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=696df0f193a45f50aed3703efaba10e7"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_696df0f193a45f50aed3703efaba10e7"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_696df0f193a45f50aed3703efaba10e7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 20:53:22</sys_created_on>
+        <sys_id>b29d343593a45f50aed3703efaba10a9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 20:53:22</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_696df0f193a45f50aed3703efaba10e7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 20:53:22</sys_created_on>
+        <sys_id>b69d343593a45f50aed3703efaba1090</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 20:53:22</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_696df0f193a45f50aed3703efaba10e7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:31</sys_created_on>
+        <sys_id>eead8df593685f50aed3703efaba106a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:31</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_696df0f193a45f50aed3703efaba10e7"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_696df0f193a45f50aed3703efaba10e7"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Manages provider approval and lifecycle updates for Nexus tenant onboarding requests.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>nexus_tenant_onboarding_approval</internal_name>
+        <label_cache>[{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Tenant Onboarding Record","reference":"x_1874165_nexus_0_tenant_onboarding","reference_display":"Tenant Onboarding","type":"reference","base_type":"reference","usedInstances":{"e1a611b5-1654-4622-bd52-22cc69810eba":["record"],"353ecd4b-a084-454e-ab63-1d063a577f68":["record"],"af7b31a1-9377-45a5-b932-f2db79be6c35":["record"]},"attributes":{}},{"name":"{{static.e70c46ff93941710aed3703efaba1047}}","label":"Nexus Provider Admin","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"e1a611b5-1654-4622-bd52-22cc69810eba":["approval_conditions"]}},{"name":"Created or Updated_1.current.company.contact.manager.manager.manager.manager","label":"Trigger - Record Created or Updated➛Tenant Onboarding Record➛Company➛Contact➛Manager➛Manager➛Manager➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"e1a611b5-1654-4622-bd52-22cc69810eba.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"2452841c-be87-4765-a2cb-746713f24c9f":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e1a611b5-1654-4622-bd52-22cc69810eba.__action_status__.message","label":"1➛Action Status➛Message","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"353ecd4b-a084-454e-ab63-1d063a577f68":["reviewed_by"]},"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Nexus Tenant Onboarding Approval</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Nexus Tenant Onboarding Approval">696df0f193a45f50aed3703efaba10e7</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b2adcdf593685f50aed3703efaba1082</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=b2adcdf593685f50aed3703efaba1082"/>
+    <sys_variable_value action="delete_multiple" query="document_key=b2adcdf593685f50aed3703efaba1082"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=b2adcdf593685f50aed3703efaba1082"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=b2adcdf593685f50aed3703efaba1082^sys_idNOT INf2adcdf593685f50aed3703efaba1084"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>b2adcdf593685f50aed3703efaba1082</id>
+        <name>Nexus Tenant Onboarding Approval</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>f2adcdf593685f50aed3703efaba1084</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=f2adcdf593685f50aed3703efaba1084"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=b2adcdf593685f50aed3703efaba1082^sys_idNOT IN3aad013993685f50aed3703efaba1009,4fad013993685f50aed3703efaba1021,76adcdf593685f50aed3703efaba1086"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Nexus Tenant Onboarding Approval">b2adcdf593685f50aed3703efaba1082</model>
+        <model_id>b2adcdf593685f50aed3703efaba1082</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_b2adcdf593685f50aed3703efaba1082</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>3aad013993685f50aed3703efaba1009</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3aad013993685f50aed3703efaba1009"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Nexus Tenant Onboarding Approval">b2adcdf593685f50aed3703efaba1082</model>
+        <model_id>b2adcdf593685f50aed3703efaba1082</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_b2adcdf593685f50aed3703efaba1082</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>4fad013993685f50aed3703efaba1021</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=4fad013993685f50aed3703efaba1021"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Nexus Tenant Onboarding Approval">b2adcdf593685f50aed3703efaba1082</model>
+        <model_id>b2adcdf593685f50aed3703efaba1082</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_b2adcdf593685f50aed3703efaba1082</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>76adcdf593685f50aed3703efaba1086</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=76adcdf593685f50aed3703efaba1086"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=b2adcdf593685f50aed3703efaba1082"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b2adcdf593685f50aed3703efaba1082"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=b2adcdf593685f50aed3703efaba1082^sys_idNOT IN47ad013993685f50aed3703efaba1056"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">b2adcdf593685f50aed3703efaba1082</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:34</sys_created_on>
+        <sys_id>47ad013993685f50aed3703efaba1056</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:34</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=b2adcdf593685f50aed3703efaba1082^sys_idNOT IN47ad013993685f50aed3703efaba1053,cfad013993685f50aed3703efaba1051,cfad013993685f50aed3703efaba1053"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">b2adcdf593685f50aed3703efaba1082</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>2452841c-be87-4765-a2cb-746713f24c9f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>47ad013993685f50aed3703efaba1053</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <ui_id>353ecd4b-a084-454e-ab63-1d063a577f68</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXWvbMBT9K0HPwdhxkrV5Gw2BQddC2/WlK0K2rhuB/DF9tMmC//uubNkxTdal0JeyPPl+Seec3GM/7IjgZEGmwMPoPJqncRTHkzCcnE2jZB4n0YTHDCAiY1KwHLBTQVoqjvEzk9YldrsLBcwAH5Vq9KPi7pFGQWqVgsLUNbZyoSvJtvd+AjPpWkiOdbJ4eByTiik83IAii92r0qnoJEtAYutNB+81XLOtXMzL1OaIi4oueeknl74y+rbECg45OFE4JrAxUHBAIBmTGsYkZwWyLNWWLIyymED+/LqQ275jLQrTEs3ZRovfePM0dH0ZILPUi9CH1AvUprMlM+wWT06NVb1epUhBt5pwyJiV5mKYaxuuKyPKoh0xLJHddCltXly1ipD+gMH/YTWCgMrxdMhbWtntuny56UCuRNFI4inKMmWyj5gxSiTWODg7AhIajXNWVaJ4opUqn0UzjFDy4EliEGSyfME7tXgqApY63AGqyoIV5pdN+p4p4Uh8x2NwuB4TvdUXkmm9p4Ia0l/WIWmJeQq0UaGRgDab4IZTJSrzFa96hh54m3Sg/abg05HGuq7H3irJ7K1lTM/3uze4fm+XDY3Ovkyj+YwWsLGahhS3izWIk5IpjnodOuauaRldD1veZ6ETUHcWumsW5zgL76KD3OVwdnTVFryHZh/mobPP5CFP49Ob6C/W6f0QTt58OQ82qbGAHnhhv/JUG2as/mnDMOaIFLkCP/TBvwfe54oTsHeuWAmQXB8h01kCckRqgLbkXtnCF0f3vth/Xj7MG9E8bH6fyCH/4Vemrh//ALJtRPtzCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=47ad013993685f50aed3703efaba1053"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">b2adcdf593685f50aed3703efaba1082</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>cfad013993685f50aed3703efaba1051</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <ui_id>e1a611b5-1654-4622-bd52-22cc69810eba</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/iOBT9K1GeKeuQDwJvVdlKs9ptpX7MS6kiYzutRyHJxE6nLOK/z/VHSAYoAyvmodt5KfX1vfa5J+fESR6WLqfu2B3G6YCNRgM08xDyEYpDgmKfzfxhNPQxQW7PzfGcQWbFSFFRGL/grFaB5fKiYlgy6hSVc19S9W/i9UldVSyXqxWkUi7KDC8+2wqIkGeeUZh3xw+PPbfEFSwuWeWOlxtTh6LL8IxlkHrTwNuEKxelGtOC1HPAlfAm+LetnNgZ59MEZqBIwUE9l71KllMGOFKcCdZz5ziHJotq4Y5lVUMA2qfXebZYZzzzXJo+5/hV8H9hY3+g8lIGjRHLwXqYWH5MOJ1giW9hZSLrak1XwQkThhLKUlxn8qIbMwnXpeRFbkoknmVNdZHV8/zKEOKuF+hcjloACFaqPhVy01Z6+1x8u2lAXvJcM2JbzAqCs/UIS1nxWS0VnKXLMqYpnuOy5PlTUlbFC9fFAGXef8pg0E+z4hvsKfhT3sdE4e4Dq7h/CfGJDn/GFVdN/APLQPGq54qFuMiwEG0rwGHytVZITGO2hUSzYChQdaTipTyHXV6YxbzqWeXPyF5tkVZKZrlW+K+JFw8DLwqTnL3WIkEJCAXrzWcFrii0vq39O53iXHdTjjPDAYAbM9xZxBsNWCvoYaLnfnSCLnOuzIQ1grffCDbSOsFIaIcRYvSOjGDbevdO+JkJWBD5IfwZpj7yBh6KWRTHZIQwiaMoDPxWQ4AAesBZApdawNqtHf7MQbPOlbKCY4zgtEZwKva1ZkLqX14x4TRUOM2K/W2znGLJ48x1ABGNuc7tJs5Nw8SbFFnDCZCGNnzXbLdN0BptcKTR3j5yvOgjWa3mdxssm8gWz7/Gk2q7+5yDIj8pHUWDWTRCMT2jKZqdBbEfnmHC0BmLvJCFNCKh5/8CHyNv39lA4x0iTTnLuo9zrcESIbGsxbYtd6UcZ7MDcG7Z7NICfasBazI93HWq6fqNU+10ZosRek9u+0hPeGSv2FjncPtS1FW+wxMneIU5AESj+L8Mik3Bb4L7L3r3f+v9/6/3INwrtc4LwfoeSoqccoVYdFRv7rxM3LAvjEhxni/uH5ZLdcfnpM+GiARRmo78UeANPYQZ9YfIh+swwx4KhqvV47ZrTrDica47gIr1h4M6Y+Jn1FjPtU94tqjru/a50E5a7wWn+pTwzqz3Ud6hyF6tpaNWW7QGgrDsfktYTl0De+qOp25e5Gzq9qauykqUuHQYMgDcekLHliszritsy73OsK2leCF0piDPjIIydfSHSKKtYOOn+Gx3ACON+yY1cyaGkm2SmtenBqdhhW+deLc2Qa/0xx3vnnzhyU6+4Lf5TvGylDQ3UXWswb3vhI58/A6NF/8I1hYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cfad013993685f50aed3703efaba1051"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">b2adcdf593685f50aed3703efaba1082</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>41868541-7742-428a-840b-fa86b96d1c1c</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>cfad013993685f50aed3703efaba1053</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <ui_id>af7b31a1-9377-45a5-b932-f2db79be6c35</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy24aMRT9FeQ1QjMMUMIuAiFVSoOUpGzSyPLYF3DledQPAkX8e+/MeGAEUUKkbFBZ4fvyOYd78POOSEFGpAciCG/CAY/CKOoGQXfYC+NBFIddETGAkLRJyhLASg080wLPa6ZcEdjtxhqYBdHKdOtnLoqvNOxwpzWkdr/HUiFNrth27jswwldSCcyT0fNLm+RM43ALmox2J6lL0SkWg8LShxreKVy7zYuzyLhLEBeVdfDOd058pvV9ghlsKuCEQZvAxkIqAIEsmDLQJglLkWWmt2RktcMA8hezVG0PFSuZ2opowjZG/sWbe0FRtwBkxr0IhyP1AlXhxYRZ9oiTuXX6oFcmOZhKEwEL5pQdN2NVwSy3MkurFstiVXdnyiXpfaUIOQxo/B7OIAjIC54F8orW4nGVvT7UIKcyLSXxFFXGmTqcmLVaxs4WcHYEFJQaJyzPZbqkuc7WsmxGKElnqfDQWajsFe80cpl2GC9wd1BV1plifFKG50zLgsQPHIPN+zYxWzNWzJgjFdSQ/nEFkoqYp0BLFUoJaLkJRTPXMre3eNUaPPB92+9/3H9vw/jNcaEaM48e2NBw+K0XDvo0hY0zNKC4MqyEEWdMCxTh3AZPZUlr1iz5nC8uQF374qnchrdZeGucxe6ava37KuGN0f8yYwyvyRiextU74yM/BN13/3Ebm1RawDS8cFx5aiyzzvxyQRDh5v4Gjk/DuQ8+bvicKy7AXrtiKkEJ8waZ2hKQIFILtCJ3YgufbM198vBmfJk3wkFQfq7IIf/N0/HyD8hQvNA8CQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cfad013993685f50aed3703efaba1053"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=b2adcdf593685f50aed3703efaba1082"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=b2adcdf593685f50aed3703efaba1082^sys_idNOT IN83ad013993685f50aed3703efaba1041,83ad013993685f50aed3703efaba1050"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">aaad8df593685f50aed3703efaba10b8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">b2adcdf593685f50aed3703efaba1082</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>83ad013993685f50aed3703efaba1041</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <ui_id>2452841c-be87-4765-a2cb-746713f24c9f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0PPTvBHbJq8lZTCoFthLX3ZirmW5ERMljxJTpqZ/Pdd2Y4T1oylrI97i4507z3n+B7SEt24unH2UV9bK1aKLL4+B0Qoj+HvlghGFqQMoYzmNKJJnCVxGMZXs6jIkiKKWQIcEhIQBRXHl1QrJpzQKu+AgGxANv4CfzJhawm7pyNC10Iyw4epNRiscdyQRfvb1aUsJBRc4tPlgcaHuw75Mz+3qz1unRFqNZzvhi4PB1Ab5llFYUD4i+OKceRTgrQ8IBUoBk6b3YgYDuxeySOwFsr1git4seInDozT1D8sOUqkgxvjMR+c6uHyBhwglYa6xozGaUG57c1hvIRGuuUp1j+4r73UvsRBIQ/VWjaV+tw7QsYGJx+msUiC116ppz7oKB/WevvlwPJWqM6V4VJqCnI8gUPvisZ5Pi3hklfYKK+grtHRvDZ6I7pi5FJNVxIP01LqLQ71WzgF6olP0ViY3iJ+08FPYIRX8QnbYHFPswAraN5tLLZDmzjZB8Tu7FKCtUeR6G7+o/EUe8mDuLz3x5dQI2p3jZM3fNCxD4YAzCEt0yhMz6/eLDuzYCe737Y8giyKinQSZelsMsvieFKwNJ7EMaXZ/CoKeQFTVIW+gMytA8f3+29NGCasR3HhXgXovdq+LYUXWPEqhefteUv04r9Ez3/3C5MXhuH/6P1z9ITN+8AM2rrh75i8Zx+ffuboNRUWqT167OPhH8pf7HC5BD2Fttp896KO2P4XDw1/pOsGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2ead8df593685f50aed3703efaba10bc</block>
+        <comment/>
+        <connected_to>2452841c-be87-4765-a2cb-746713f24c9f</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus Tenant Onboarding Approval">b2adcdf593685f50aed3703efaba1082</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>83ad013993685f50aed3703efaba1050</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <ui_id>41868541-7742-428a-840b-fa86b96d1c1c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=b2adcdf593685f50aed3703efaba1082"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=b2adcdf593685f50aed3703efaba1082"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_b2adcdf593685f50aed3703efaba1082"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b2adcdf593685f50aed3703efaba1082</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>03ad013993685f50aed3703efaba1011</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b2adcdf593685f50aed3703efaba1082</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>8fad013993685f50aed3703efaba1028</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b2adcdf593685f50aed3703efaba1082</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:33</sys_created_on>
+        <sys_id>feadcdf593685f50aed3703efaba10c6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:33</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_b2adcdf593685f50aed3703efaba1082"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_b2adcdf593685f50aed3703efaba1082"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>696df0f193a45f50aed3703efaba10e7</sys_id>
+        <latest_snapshot>b2adcdf593685f50aed3703efaba1082</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch7-09-17-2026_10-06-2026_0905.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=696df0f193a45f50aed3703efaba10e7^sys_idNOT IN0fad013993685f50aed3703efaba1098"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"0fad013993685f50aed3703efaba1098","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>696df0f193a45f50aed3703efaba10e7</plan_id>
+        <snapshot>75df01fd93685f50aed3703efaba1007</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-14 22:03:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0fad013993685f50aed3703efaba1098</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-14 22:03:34</sys_updated_on>
+        <trigger display_value="">43ad013993685f50aed3703efaba1096</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=696df0f193a45f50aed3703efaba10e7"/>
+</record_update>

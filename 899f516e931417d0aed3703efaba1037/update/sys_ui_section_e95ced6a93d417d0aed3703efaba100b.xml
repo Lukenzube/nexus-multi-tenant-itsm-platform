@@ -4,111 +4,139 @@
             <element>number</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-09 10:51:39</sys_created_on>
-            <sys_id>3be34948932c9710aed3703efaba1074</sys_id>
+            <sys_created_on>2026-11-11 17:52:21</sys_created_on>
+            <sys_id>8267bcf893641350aed3703efaba10cc</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-09 10:51:39</sys_updated_on>
+            <sys_updated_on>2026-11-11 17:52:21</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_tenant_name</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-11 17:52:21</sys_created_on>
+            <sys_id>0a67bcf893641350aed3703efaba10cd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-11 17:52:21</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>u_tenant_id</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-11 17:52:21</sys_created_on>
+            <sys_id>c267bcf893641350aed3703efaba10ce</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-11 17:52:21</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>sys_domain</element>
-            <position>1</position>
+            <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-09 10:51:39</sys_created_on>
-            <sys_id>f3e34948932c9710aed3703efaba1082</sys_id>
+            <sys_created_on>2026-11-11 17:52:21</sys_created_on>
+            <sys_id>8e67bcf893641350aed3703efaba10ce</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-09 10:51:39</sys_updated_on>
+            <sys_updated_on>2026-11-11 17:52:21</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>company</element>
-            <position>2</position>
+            <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-09 10:51:39</sys_created_on>
-            <sys_id>bfe34948932c9710aed3703efaba1082</sys_id>
+            <sys_created_on>2026-11-11 17:52:21</sys_created_on>
+            <sys_id>4a67bcf893641350aed3703efaba10cf</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-09 10:51:39</sys_updated_on>
+            <sys_updated_on>2026-11-11 17:52:21</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>tenant_status</element>
-            <position>3</position>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-09 10:51:39</sys_created_on>
-            <sys_id>7be34948932c9710aed3703efaba1083</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-09 10:51:39</sys_updated_on>
-            <sys_user/>
-            <type/>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>tenant_administrator</element>
-            <position>4</position>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-09 10:51:39</sys_created_on>
-            <sys_id>37e34948932c9710aed3703efaba1084</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-09 10:51:39</sys_updated_on>
-            <sys_user/>
-            <type/>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>activation_date</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-09 10:51:39</sys_created_on>
-            <sys_id>ffe34948932c9710aed3703efaba1084</sys_id>
+            <sys_created_on>2026-11-11 17:52:21</sys_created_on>
+            <sys_id>0667bcf893641350aed3703efaba10d0</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-09 10:51:39</sys_updated_on>
-            <sys_user/>
-            <type/>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>offboarding_date</element>
-            <position>6</position>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-09 10:51:39</sys_created_on>
-            <sys_id>bbe34948932c9710aed3703efaba1085</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-09 10:51:39</sys_updated_on>
+            <sys_updated_on>2026-11-11 17:52:21</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>approval_status</element>
-            <position>7</position>
+            <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-09 18:49:06</sys_created_on>
-            <sys_id>a131fac893a01b10aed3703efaba1064</sys_id>
+            <sys_created_on>2026-11-11 17:52:21</sys_created_on>
+            <sys_id>ce67bcf893641350aed3703efaba10d0</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-09 18:49:06</sys_updated_on>
+            <sys_updated_on>2026-11-11 17:52:21</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>tenant_administrator</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-11 17:52:21</sys_created_on>
+            <sys_id>8a67bcf893641350aed3703efaba10d1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-11 17:52:21</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>activation_date</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-11 17:52:21</sys_created_on>
+            <sys_id>4667bcf893641350aed3703efaba10d2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-11 17:52:21</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>offboarding_date</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-11-11 17:52:21</sys_created_on>
+            <sys_id>0267bcf893641350aed3703efaba10d3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1874165_nexus_0_tenant_profile" sys_domain="global" view="Default view">e95ced6a93d417d0aed3703efaba100b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-11-11 17:52:21</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

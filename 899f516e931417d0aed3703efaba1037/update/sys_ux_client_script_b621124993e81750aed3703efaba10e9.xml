@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Nexus Tenant Management Dashboard default">2a21124993e81750aed3703efaba10a7</macroponent>
+        <name>URL params update handler</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {any} params.event
+ * @param {any} params.imports
+ * @param {ApiHelpers} params.helpers
+ */
+function handler({
+    api,
+    event
+}) {
+    const {
+        urlParams
+    } = event.payload;
+    // Extract flat params and detect isNewTab
+    const params = {};
+    let isNewTab = false;
+    for (const [key, paramInfo] of Object.entries(urlParams)) {
+        if (key === 'sysId') {
+            if (paramInfo.isNewTab === true) {
+                api.emit('NAV_ITEM_SELECTED', {
+                    route: 'dashboards',
+                    title: paramInfo.dashboardName || paramInfo.value,
+                    params: {
+                        sysId: paramInfo.value
+                    },
+                    navigationOptions: {
+                        navigateExternal: true,
+                        target: '_blank',
+                    },
+                });
+            } else {
+                api.emit('CONTENT_UPDATED', {
+                    route: 'dashboards',
+                    title: paramInfo.dashboardName || paramInfo.value,
+                    params: {
+                        sysId: paramInfo.value
+                    },
+                });
+            }
+            return;
+        }
+        api.emit('CONTENT_UPDATED', {
+            route: 'dashboards',
+            params: {
+                [key]: paramInfo.value
+            }
+        });
+    }
+
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-12 19:03:00</sys_created_on>
+        <sys_id>b621124993e81750aed3703efaba10e9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>URL params update handler</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_ux_client_script_b621124993e81750aed3703efaba10e9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-12 19:03:00</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+</record_update>

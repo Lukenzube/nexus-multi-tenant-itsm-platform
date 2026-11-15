@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config display_value="Nexus ITSM Workspace">9a7e860193e81750aed3703efaba1084</app_config>
+        <description/>
+        <extension_point/>
+        <fields/>
+        <icon/>
+        <interoperable>false</interoperable>
+        <name>Nexus Tenant Management Dashboard</name>
+        <optional_parameters>sysId,tabSysId,filter,edit,element,unifiedFiltersParam</optional_parameters>
+        <order>0</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>nexus-tenant-management-dashboard</route_type>
+        <screen_type display_value="Nexus Tenant Management Dashboard">1e21120593e81750aed3703efaba101e</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-12 19:03:00</sys_created_on>
+        <sys_id>ae21124993e81750aed3703efaba1098</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Nexus Tenant Management Dashboard</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_ux_app_route_ae21124993e81750aed3703efaba1098</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-12 19:03:00</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=ae21124993e81750aed3703efaba1098"/>
+</record_update>

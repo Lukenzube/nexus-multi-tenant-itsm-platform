@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="Nexus Tenant Management Dashboard default">2a21124993e81750aed3703efaba10a7</macroponent>
+        <name>Navigate to dashboard scheduled export</name>
+        <preset/>
+        <required_translations>[]</required_translations>
+        <script><![CDATA[/**
+* @param {params} params
+* @param {api} params.api
+* @param {any} params.event
+* @param {any} params.imports
+* @param {ApiHelpers} params.helpers
+*/
+function handler({api, event, helpers, imports}) {
+    api.emit('NAV_ITEM_SELECTED', {
+        route: 'scheduled-export',
+        icon: 'calendar-days-clock-outline',
+        title: 'Scheduled Export',
+         fields: {
+            sysId:'new' + Date.now(),
+        },
+        params: {
+            dashboardId: event.payload.dashboardSysId,
+        }
+    });
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-12 19:03:00</sys_created_on>
+        <sys_id>fe21124993e81750aed3703efaba10cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Navigate to dashboard scheduled export</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_ux_client_script_fe21124993e81750aed3703efaba10cc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-12 19:03:00</sys_updated_on>
+        <target>macroponent</target>
+        <type>default</type>
+    </sys_ux_client_script>
+</record_update>

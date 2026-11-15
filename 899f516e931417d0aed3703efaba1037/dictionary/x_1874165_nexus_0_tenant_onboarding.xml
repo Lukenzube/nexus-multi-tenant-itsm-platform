@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="38bcee1b93581310aed3703efaba1098" label="Tenant Onboarding" max_length="40" name="x_1874165_nexus_0_tenant_onboarding" type="collection">
+        <element label="Tenant Profile" max_length="32" name="tenant_profile" reference="x_1874165_nexus_0_tenant_profile" type="reference"/>
         <element label="Reviewed By" max_length="32" name="reviewed_by" reference="sys_user" type="reference"/>
         <element label="Domain" max_length="32" name="sys_domain" type="domain_id"/>
         <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
         <element label="Company" max_length="32" name="company" reference="core_company" type="reference"/>
+        <element label="Tenant ID" mandatory="true" max_length="40" name="tenant_id" type="string"/>
         <element label="Comments" max_length="4000" name="comments" type="string"/>
         <element label="Requester" max_length="32" name="requester" reference="sys_user" type="reference"/>
         <element label="Approval Date" max_length="40" name="approval_date" type="glide_date_time"/>
@@ -31,6 +33,9 @@
         </index>
         <index name="index5">
             <element name="sys_domain_path"/>
+        </index>
+        <index name="index6">
+            <element name="tenant_profile"/>
         </index>
     </element>
 </database>
