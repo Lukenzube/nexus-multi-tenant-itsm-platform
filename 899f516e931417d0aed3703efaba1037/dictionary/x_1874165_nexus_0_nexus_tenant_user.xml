@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e1b3958a93ac1390aed3703efaba10b0" label="Nexus Tenant User" max_length="40" name="x_1874165_nexus_0_nexus_tenant_user" type="collection">
+        <element label="Domain ID" max_length="32" name="sys_domain" type="domain_id"/>
+        <element label="Email" max_length="100" name="email" type="string"/>
+        <element label="First Name" mandatory="true" max_length="40" name="first_name" type="string"/>
+        <element label="Requested By" max_length="32" name="requested_by" reference="sys_user" type="reference"/>
+        <element label="ServiceNow User" max_length="32" name="servicenow_user" reference="sys_user" type="reference"/>
+        <element choice="1" label="User Status" max_length="40" name="user_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+                <element inactive_on_update="false" label="Inactive" sequence="5" value="inactive"/>
+                <element inactive_on_update="false" label="Created" sequence="3" value="created"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+                <element inactive_on_update="false" label="Active" sequence="4" value="active"/>
+            </choice>
+        </element>
+        <element label="User Request Number" max_length="20" name="user_request_number" type="string"/>
+        <element label="Approval Date" max_length="40" name="approval_date" type="glide_date_time"/>
+        <element label="Last Name" mandatory="true" max_length="40" name="last_name" type="string"/>
+        <element label="Domain Path" max_length="255" name="sys_domain_path" type="domain_path"/>
+        <element label="Username" max_length="40" name="username" type="string"/>
+        <element label="Domain" max_length="32" name="domain" reference="domain" type="reference"/>
+        <element label="Approval Notes" max_length="500" name="approval_notes" type="string"/>
+        <element label="Approved By" max_length="32" name="approved_by" reference="sys_user" type="reference"/>
+        <element choice="1" label="Requested Role" max_length="40" name="requested_role" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Tenant Employee" sequence="0" value="tenant_employee"/>
+                <element inactive_on_update="false" label="Tenant Approver" sequence="1" value="tenant_approver"/>
+                <element inactive_on_update="false" label="Tenant Onboarding User" sequence="2" value="tenant_onboarding_user"/>
+            </choice>
+        </element>
+        <element label="Tenant" max_length="32" name="tenant" reference="x_1874165_nexus_0_tenant_profile" type="reference"/>
+        <index name="index">
+            <element name="approved_by"/>
+        </index>
+        <index name="index2">
+            <element name="domain"/>
+        </index>
+        <index name="index3">
+            <element name="requested_by"/>
+        </index>
+        <index name="index4">
+            <element name="servicenow_user"/>
+        </index>
+        <index name="index5">
+            <element name="sys_domain"/>
+        </index>
+        <index name="index6">
+            <element name="sys_domain_path"/>
+        </index>
+        <index name="index7">
+            <element name="tenant"/>
+        </index>
+    </element>
+</database>

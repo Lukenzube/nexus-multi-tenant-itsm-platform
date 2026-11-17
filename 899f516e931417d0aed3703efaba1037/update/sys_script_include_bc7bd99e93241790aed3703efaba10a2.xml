@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1874165_nexus_0.NexusTenantRoleAssignment</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>NexusTenantRoleAssignment</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[
+var NexusTenantRoleAssignment = Class.create();
+NexusTenantRoleAssignment.prototype = {
+    initialize: function() {},
+
+    assignForRequest: function(requestGR) {
+
+        var userId = requestGR.getValue('servicenow_user');
+        var requestedRole = requestGR.getValue('requested_role');
+
+        if (!userId || !requestedRole) {
+            gs.error('Nexus: Required role assignment details are missing.');
+            return false;
+        }
+
+        var allowedRoles = {
+            'tenant_employee': 'x_1874165_nexus_0.tenant_employee',
+            'tenant_approver': 'x_1874165_nexus_0.tenant_approver',
+            'tenant_onboarding_user': 'x_1874165_nexus_0.tenant_onboarding_user'
+        };
+
+        var roleName = allowedRoles[requestedRole];
+
+        if (!roleName) {
+            gs.error('Nexus: Requested role is not permitted.');
+            return false;
+        }
+
+        var roleGR = new GlideRecord('sys_user_role');
+        roleGR.addQuery('name', roleName);
+        roleGR.setLimit(1);
+        roleGR.query();
+
+        if (!roleGR.next()) {
+            gs.error('Nexus: Role record not found: ' + roleName);
+            return false;
+        }
+
+        var assignment = new GlideRecord('sys_user_has_role');
+        assignment.addQuery('user', userId);
+        assignment.addQuery('role', roleGR.getUniqueValue());
+        assignment.setLimit(1);
+        assignment.query();
+
+        if (assignment.next()) {
+            return true;
+        }
+
+        var newAssignment = new GlideRecord('sys_user_has_role');
+        newAssignment.initialize();
+        newAssignment.setValue('user', userId);
+        newAssignment.setValue('role', roleGR.getUniqueValue());
+        newAssignment.setValue('inherited', false);
+
+        return !!newAssignment.insert();
+    },
+
+    type: 'NexusTenantRoleAssignment'
+};
+]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-16 12:36:49</sys_created_on>
+        <sys_id>bc7bd99e93241790aed3703efaba10a2</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>NexusTenantRoleAssignment</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_script_include_bc7bd99e93241790aed3703efaba10a2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-16 21:55:34</sys_updated_on>
+    </sys_script_include>
+</record_update>

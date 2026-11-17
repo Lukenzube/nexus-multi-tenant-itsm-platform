@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1874165_nexus_0_nexus_tenant_user</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Assign Nexus Tenant User Domain</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[
+(function executeRule(current, previous) {
+
+    // 1. Require a Tenant
+    if (current.tenant.nil()) {
+        gs.addErrorMessage('Please select a Tenant.');
+        current.setAbortAction(true);
+        return;
+    }
+
+    // 2. Check the administrator's role
+    var isProviderAdmin = gs.hasRole('x_1874165_nexus_0.provider_admin') ||
+                          gs.hasRole('admin');
+
+    var isTenantAdmin = gs.hasRole('x_1874165_nexus_0.tenant_admin');
+
+    if (!isProviderAdmin && !isTenantAdmin) {
+        gs.addErrorMessage('You are not authorised to submit this request.');
+        current.setAbortAction(true);
+        return;
+    }
+
+    // 3. Retrieve the selected Tenant Profile
+    var tenant = new GlideRecord('x_1874165_nexus_0_tenant_profile');
+
+    if (!tenant.get(current.getValue('tenant'))) {
+        gs.addErrorMessage('The selected Tenant Profile could not be found.');
+        current.setAbortAction(true);
+        return;
+    }
+
+    var tenantDomain = tenant.getValue('sys_domain');
+
+    if (!tenantDomain) {
+        gs.addErrorMessage('The selected Tenant has no assigned Domain.');
+        current.setAbortAction(true);
+        return;
+    }
+
+    // 4. Tenant Admin can only select their own tenant
+    if (!isProviderAdmin) {
+        var userDomain = gs.getUser().getDomainID();
+
+        if (tenantDomain != userDomain) {
+            gs.addErrorMessage('You can only submit requests for your own tenant.');
+            current.setAbortAction(true);
+            return;
+        }
+    }
+
+    // 5. Require the ordinary Domain field to match the Tenant
+    if (current.getValue('domain') != tenantDomain) {
+        gs.addErrorMessage('The selected Domain must match the selected Tenant.');
+        current.setAbortAction(true);
+        return;
+    }
+
+    // 6. Require Requested By
+    if (current.requested_by.nil()) {
+        gs.addErrorMessage('Please select a Requested By user.');
+        current.setAbortAction(true);
+        return;
+    }
+
+    // 7. Check that Requested By belongs to the selected tenant
+    var requestedUser = new GlideRecord('sys_user');
+
+    if (!requestedUser.get(current.getValue('requested_by'))) {
+        gs.addErrorMessage('The Requested By user could not be found.');
+        current.setAbortAction(true);
+        return;
+    }
+
+    var requestedUserDomain = requestedUser.getValue('sys_domain');
+
+    if (requestedUserDomain != tenantDomain) {
+        gs.addErrorMessage('Requested By must belong to the selected Tenant.');
+        current.setAbortAction(true);
+        return;
+    }
+
+    // 8. Assign the system Domain ID automatically
+    current.setValue('sys_domain', tenantDomain);
+
+})(current, previous);
+]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-16 01:20:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7743030693649390aed3703efaba1070</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Assign Nexus Tenant User Domain</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_script_7743030693649390aed3703efaba1070</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-16 09:52:19</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=7743030693649390aed3703efaba1070"/>
+</record_update>
