@@ -5,7 +5,7 @@
         <active>true</active>
         <allow_high_security_roles>false</allow_high_security_roles>
         <annotation/>
-        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=43087000,viewActivatedIn=naturalLanguage</attributes>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1168354000,viewActivatedIn=naturalLanguage</attributes>
         <authored_on_release_version>29000</authored_on_release_version>
         <callable_by_client_api>false</callable_by_client_api>
         <category/>
@@ -16,15 +16,15 @@
         <flow_priority>MEDIUM</flow_priority>
         <generation_source/>
         <internal_name>nexus_tenant_user_approval_and_account_creation</internal_name>
-        <label_cache>[{"name":"Created_1.current.email","label":"Trigger - Record Created➛Nexus Tenant User Record➛Email","reference":"","reference_display":"Email","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["email"]}},{"name":"Created_1.current.user_status","label":"Trigger - Record Created➛Nexus Tenant User Record➛User Status","reference":"","reference_display":"User Status","type":"choice","base_type":"choice","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"user_status","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Pending"}},"sequence":0.0,"label":"Pending","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Pending","missing":false,"value":"pending"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Approved"}},"sequence":1.0,"label":"Approved","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Approved","missing":false,"value":"approved"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Rejected"}},"sequence":2.0,"label":"Rejected","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Rejected","missing":false,"value":"rejected"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Created"}},"sequence":3.0,"label":"Created","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Created","missing":false,"value":"created"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Active"}},"sequence":4.0,"label":"Active","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Active","missing":false,"value":"active"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Inactive"}},"sequence":5.0,"label":"Inactive","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Inactive","missing":false,"value":"inactive"}],"usedInstances":{"53b9d223-2eef-4273-83ac-22d293de6eea":["condition"]}},{"name":"Created_1.current.username","label":"Trigger - Record Created➛Nexus Tenant User Record➛Username","reference":"","reference_display":"Username","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"username","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["user_name"]}},{"name":"Created_1.current.first_name","label":"Trigger - Record Created➛Nexus Tenant User Record➛First Name","reference":"","reference_display":"First Name","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"first_name","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["first_name"]}},{"name":"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151.record","label":"3 - Create Record➛User Record","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.requested_by","label":"Trigger - Record Created➛Nexus Tenant User Record➛Requested By","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"requested_by","choices":[{"order":0.0}],"usedInstances":{"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["granted_by"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Nexus Tenant User Record","reference":"x_1874165_nexus_0_nexus_tenant_user","reference_display":"Nexus Tenant User","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"48b64e88-130d-4482-9221-e1a709b9c761":["record"],"3c26c19d-2dce-4115-95c0-ed3f89f8f1fe":["record"],"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["granted_by"]},"attributes":{"":""}},{"name":"Created_1.current.sys_domain","label":"Trigger - Record Created➛Nexus Tenant User Record➛Domain ID","reference":"domain","reference_display":"Domain","type":"domain_id","base_type":"domain_id","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"sys_domain","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["sys_domain"]}},{"name":"{{static.e70c46ff93941710aed3703efaba1047}}","label":"Nexus Provider Admin","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"48b64e88-130d-4482-9221-e1a709b9c761":["approval_conditions"]}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Nexus Tenant User Table","reference":"x_1874165_nexus_0_nexus_tenant_user","reference_display":"Nexus Tenant User","type":"table_name","base_type":"table_name","choices":[{"order":0.0}],"usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.user_request_number","label":"Trigger - Record Created➛Nexus Tenant User Record➛User Request Number","reference":"","reference_display":"User Request Number","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"user_request_number","choices":[{"order":0.0}],"usedInstances":{}},{"name":"Created_1.current.requested_role","label":"Trigger - Record Created➛Nexus Tenant User Record➛Requested Role","reference":"","reference_display":"Requested Role","type":"choice","base_type":"choice","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"requested_role","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Employee"}},"sequence":0.0,"label":"Tenant Employee","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Tenant Employee","missing":false,"value":"tenant_employee"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Approver"}},"sequence":1.0,"label":"Tenant Approver","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Tenant Approver","missing":false,"value":"tenant_approver"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Onboarding User"}},"sequence":2.0,"label":"Tenant Onboarding User","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Tenant Onboarding User","missing":false,"value":"tenant_onboarding_user"}],"usedInstances":{"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["role"]}},{"name":"Created_1.current.last_name","label":"Trigger - Record Created➛Nexus Tenant User Record➛Last Name","reference":"","reference_display":"Last Name","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"last_name","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["last_name"]}}]</label_cache>
+        <label_cache>[{"name":"Created_1.current.tenant.tenant_approver","label":"Trigger - Record Created➛Nexus Tenant User Record➛Tenant➛Tenant Approver","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1874165_nexus_0_tenant_profile","column_name":"tenant_approver","usedInstances":{"d49da021-a0eb-4e41-aab4-d37cc21c2233":["approval_conditions"]}},{"name":"Created_1.current.last_name","label":"Trigger - Record Created➛Nexus Tenant User Record➛Last Name","reference":"","reference_display":"Last Name","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"last_name","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["last_name"]}},{"name":"Created_1.current.requested_role","label":"Trigger - Record Created➛Nexus Tenant User Record➛Requested Role","reference":"","reference_display":"Requested Role","type":"choice","base_type":"choice","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"requested_role","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Employee"}},"sequence":0.0,"used":false,"selected":false,"label":"Tenant Employee","image":"","reference":false,"rawLabel":"Tenant Employee","missing":false,"value":"tenant_employee"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Approver"}},"sequence":1.0,"used":false,"selected":false,"label":"Tenant Approver","image":"","reference":false,"rawLabel":"Tenant Approver","missing":false,"value":"tenant_approver"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Onboarding User"}},"sequence":2.0,"used":false,"selected":false,"label":"Tenant Onboarding User","image":"","reference":false,"rawLabel":"Tenant Onboarding User","missing":false,"value":"tenant_onboarding_user"}],"usedInstances":{"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["role"],"04ca034f-d304-455f-96e0-cc592f0bc414":["condition"]}},{"name":"Created_1.current.user_request_number","label":"Trigger - Record Created➛Nexus Tenant User Record➛User Request Number","reference":"","reference_display":"User Request Number","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"user_request_number","choices":[{"order":0.0}],"usedInstances":{}},{"name":"{{static.e70c46ff93941710aed3703efaba1047}}","label":"Nexus Provider Admin","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"48b64e88-130d-4482-9221-e1a709b9c761":["approval_conditions"],"d49da021-a0eb-4e41-aab4-d37cc21c2233":["approval_conditions"],"720873dc-8d44-4459-821d-ec89ec61d7ea":["approval_conditions"]}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Nexus Tenant User Table","reference":"x_1874165_nexus_0_nexus_tenant_user","reference_display":"Nexus Tenant User","type":"table_name","base_type":"table_name","choices":[{"order":0.0}],"usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.sys_domain","label":"Trigger - Record Created➛Nexus Tenant User Record➛Domain ID","reference":"domain","reference_display":"Domain","type":"domain_id","base_type":"domain_id","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"sys_domain","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["sys_domain"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Nexus Tenant User Record","reference":"x_1874165_nexus_0_nexus_tenant_user","reference_display":"Nexus Tenant User","type":"reference","base_type":"reference","usedInstances":{"48b64e88-130d-4482-9221-e1a709b9c761":["record"],"3c26c19d-2dce-4115-95c0-ed3f89f8f1fe":["record"],"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["granted_by"],"d49da021-a0eb-4e41-aab4-d37cc21c2233":["record"],"720873dc-8d44-4459-821d-ec89ec61d7ea":["record"]},"attributes":{}},{"name":"Created_1.current.requested_by","label":"Trigger - Record Created➛Nexus Tenant User Record➛Requested By","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"requested_by","choices":[{"order":0.0}],"usedInstances":{"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["granted_by"]}},{"name":"Created_1.current.domain.sys_id","label":"Trigger - Record Created➛Nexus Tenant User Record➛Domain➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"domain","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{}},{"name":"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151.record","label":"6 - Create Record➛User Record","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.first_name","label":"Trigger - Record Created➛Nexus Tenant User Record➛First Name","reference":"","reference_display":"First Name","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"first_name","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["first_name"]}},{"name":"Created_1.current.user_status","label":"Trigger - Record Created➛Nexus Tenant User Record➛User Status","reference":"","reference_display":"User Status","type":"choice","base_type":"choice","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"user_status","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Pending"}},"sequence":0.0,"used":false,"selected":false,"label":"Pending","image":"","reference":false,"rawLabel":"Pending","missing":false,"value":"pending"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Approved"}},"sequence":1.0,"used":false,"selected":false,"label":"Approved","image":"","reference":false,"rawLabel":"Approved","missing":false,"value":"approved"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Rejected"}},"sequence":2.0,"used":false,"selected":false,"label":"Rejected","image":"","reference":false,"rawLabel":"Rejected","missing":false,"value":"rejected"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Created"}},"sequence":3.0,"used":false,"selected":false,"label":"Created","image":"","reference":false,"rawLabel":"Created","missing":false,"value":"created"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Active"}},"sequence":4.0,"used":false,"selected":false,"label":"Active","image":"","reference":false,"rawLabel":"Active","missing":false,"value":"active"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Inactive"}},"sequence":5.0,"used":false,"selected":false,"label":"Inactive","image":"","reference":false,"rawLabel":"Inactive","missing":false,"value":"inactive"}],"usedInstances":{"53b9d223-2eef-4273-83ac-22d293de6eea":["condition"]}},{"name":"Created_1.current.username","label":"Trigger - Record Created➛Nexus Tenant User Record➛Username","reference":"","reference_display":"Username","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"username","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["user_name"]}},{"name":"Created_1.current.email","label":"Trigger - Record Created➛Nexus Tenant User Record➛Email","reference":"","reference_display":"Email","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["email"]}},{"name":"Created_1.current.domain.sys_domain","label":"Trigger - Record Created➛Nexus Tenant User Record➛Domain➛Domain","reference":"domain","reference_display":"Domain","type":"domain_id","base_type":"domain_id","parent_table_name":"domain","column_name":"sys_domain","choices":[{"order":0.0}],"usedInstances":{"30967e1d-7b42-4890-b1b3-ccdf1ecd10e5":[null]}}]</label_cache>
         <master_snapshot>9c822bd293209790aed3703efaba100a</master_snapshot>
         <master_snapshot_digest/>
         <name>Nexus Tenant User Approval and Account Creation</name>
         <natlang/>
         <outputs/>
         <pre_compiled>false</pre_compiled>
-        <remote_trigger_id>24822bd293209790aed3703efaba1074</remote_trigger_id>
-        <run_as>user</run_as>
+        <remote_trigger_id>5c172e2e93701f50aed3703efaba10b3</remote_trigger_id>
+        <run_as>system</run_as>
         <run_with_roles/>
         <sc_callable>false</sc_callable>
         <show_draft_actions>false</show_draft_actions>
@@ -37,7 +37,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>f42ef05e93acd390aed3703efaba105e</sys_id>
-        <sys_mod_count>36</sys_mod_count>
+        <sys_mod_count>84</sys_mod_count>
         <sys_name>Nexus Tenant User Approval and Account Creation</sys_name>
         <sys_overrides/>
         <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
@@ -45,11 +45,11 @@
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
         <sys_update_name>sys_hub_flow_f42ef05e93acd390aed3703efaba105e</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:48</sys_updated_on>
+        <sys_updated_on>2026-11-29 22:45:19</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
-        <version_record>0d822bd293209790aed3703efaba10e9</version_record>
+        <version_record>b0176e2e93701f50aed3703efaba1074</version_record>
     </sys_hub_flow>
     <sys_translated_text action="delete_multiple" query="documentkey=f42ef05e93acd390aed3703efaba105e"/>
     <sys_variable_value action="delete_multiple" query="document_key=f42ef05e93acd390aed3703efaba105e"/>
@@ -69,15 +69,15 @@
         <run_when_user_setting>any</run_when_user_setting>
         <sys_class_name>sys_flow_record_trigger</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-11-16 22:10:48</sys_created_on>
+        <sys_created_on>2026-11-29 22:45:17</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
-        <sys_id>24822bd293209790aed3703efaba1074</sys_id>
+        <sys_id>5c172e2e93701f50aed3703efaba10b3</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_overrides/>
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:48</sys_updated_on>
+        <sys_updated_on>2026-11-29 22:45:17</sys_updated_on>
         <table>x_1874165_nexus_0_nexus_tenant_user</table>
         <trigger_definition/>
     </sys_flow_record_trigger>
@@ -88,14 +88,14 @@
         <identifier_type>flow</identifier_type>
         <runner>FDTriggerRunner</runner>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-11-16 22:10:48</sys_created_on>
-        <sys_id>e4822bd293209790aed3703efaba1075</sys_id>
+        <sys_created_on>2026-11-29 22:45:17</sys_created_on>
+        <sys_id>14172e2e93701f50aed3703efaba10ce</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:48</sys_updated_on>
-        <trigger display_value="">24822bd293209790aed3703efaba1074</trigger>
+        <sys_updated_on>2026-11-29 22:45:17</sys_updated_on>
+        <trigger display_value="">5c172e2e93701f50aed3703efaba10b3</trigger>
     </sys_trigger_runner_mapping>
-    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=f42ef05e93acd390aed3703efaba105e^sys_idNOT INe4822bd293209790aed3703efaba1075"/>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=f42ef05e93acd390aed3703efaba105e^sys_idNOT IN14172e2e93701f50aed3703efaba10ce"/>
     <sys_hub_flow_stage action="delete_multiple" query="flow=f42ef05e93acd390aed3703efaba105e"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=f42ef05e93acd390aed3703efaba105e^sys_idNOT INfc2ef05e93acd390aed3703efaba105f"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
@@ -295,41 +295,65 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 10:13:22</sys_created_on>
         <sys_id>d34e309e93acd390aed3703efaba1019</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:46</sys_updated_on>
+        <sys_updated_on>2026-11-19 16:07:59</sys_updated_on>
         <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
-        <trigger_inputs>H4sIAAAAAAAA/9VY2W7jNhT9FUFPLeABtHjN29TJoAHSBLXd9iFIBUokbaI05ZEoJe4g/95LLbasxbFjK3WeBJEUee65h+eSevyhc+QSrl/pM+Ryond0JiQJBOKz9YpAs1TNjkBL1bdEAiPpB2v9SgYR6eg08JczslxxJGEwRTyERj/AJNCvzI4eIx6R6Tq8xTATfJ9Mk82pZ93w/uKYw0HX7PccQV6i0DGypyQCCelEIUzX0TELYZ31n9lH92qINkuGaH+kQ7wF4zggQr96fOroKxTAelJh+VHqkhCcsxO5dp+GyBRUj3poZBHDs03bsgzDGnZNt2+7poVtRAwDxpVpK4Uma9jb8kJeIDRM8IayCrEBQfhB8PVmxALykpK4RC8h+xdmHxpqHCUQlUfSvs2rk7GVNnsLn3nkYSWZL9KWFGfa6fNoKe5T/IpnQlHEZc4ztEACHExWCrICkSGi04X/PMkX/MZEEl3WyX0P8c0bkjJgbiRJqFJBGYekOCk3oR8FCfrJzfhhcu389XU2/vVm4kxuprPJ7Xh2c62/JnE53yM1Y4oww+Kk4bxuxPGNEa4SGK5DBzLZ0UMvYCv51ZMszgX62tmKfuwLzBJWKsL38q5wV/h59PuUbxiN2vcKK+b6//vm96q+08b3KXpcxJ4out9HCBPUoGiXFhRd5KQGtKyhpxj3Pm1nLYeIu2sY/5O8M2d7r7qfwY/AunwHYewUWAIzgIlViD4m/Hq7HrSz+Rw2BBOrSIZvyj2Nrar5t9UeRAKmcDYZqmo+IXLD6B0LAd8j7Ngp+R6lafgC9kVz8rKI6F22wCQSmi80LwqANalB4rV8MS2BrcRCb5donlEPE3PiyYJaKFh54e03FoZMzAvBNGFJBlTB8HURUW7Pp2B4OqcdVFMSl+Ip2cL7PSHPbeIHpkmpS6hlDJQbmIbtUtMYGD1EsW0YnlXwgyrERuyyJKNWfOE4VwgTAfMDNFEmPgNvFHfQQQKPd3dHToISTmY+4/NAM88EzVLQSiZqH+WiG7Gmzde7mt0X2pnPFgjHCL7AeYyHnB0OcE3K/Wfw59Mdk/oBmQd+JHDZqtQSGoPnzoh2vNJF3j/7UWxHaD9lSf350nxzm5Rc1kisW3NMm5ruiHSJAUZpg0e6vdHI9ZBF6aA/IJZZcswtuFrEn8Ip3xBDXKemJteslXdctyuO8MsTAFa882iAp7tmJtdaz0z7Poc7Pi+ISG7pDlf+VzHJOWeY5H3n9YDK0vF215/LB+6yoNTqdDjyeuZg4A3gDgUuQLvERWbX6qHRoG8PeyUXqMDbB13WsPUhNyt1W85+stQ5xObnyiX9RGhTyiGRUhWuk6t98jlK1ysUWpUhLfEcP0h+XWm324HalEDZTK7abVV/Xy4qdR+Q/ALtO0jUGfLeF19q0LV4kRNwpziEuAZkl3ZKKSkq3k1CS7c70h32RtSudyk6qnOpLcRm8Bd/ajlQIHGj1OqOL4du17h21zeeN96x40riKR5E9pyUzkWKeXZSrPZIsU8+neU7tPFK+x6wn6gKJkeTs5VCXxDHp7VmzqiW/QIlWHPXmlwQ4JbDeRxW1hSMFqtNes6u1EJo1rIjUWtlTuWkTMq1r0GHFnwILe3UupJuPuJuTvAA9Xp2w6l8VL6b18F8I4qLr3xHCyeu0+He8nfcvOU5awtgYZvt6uTA0nbWqOvr22lR11a4t6I+vXbt+7NQg+JCq9LTf9MkpCGfIAAA</trigger_inputs>
+        <trigger_inputs>H4sIAAAAAAAA/9VYy27jNhT9FUGrFvAAeviZ3TTJoAGmCWq77SJIBUokbaE06ZEoJe4g/95LPWxZoh07lqfOShBJkecennsuqcfvJkM+YeaVOUU+I2bHDLkkEUdsuloSaJaq2eNoofoWiGMkRbQyr2SUkI5JI7GYksWSIQmDKWIxNIoIk8i8sjtmilhCJqv4DsNM8H02TTGnWXTD+4tnDwddu9/zOHlJYs8qnpJwxKWXxDBdx8RhDOus/iw+uldDjGk2xPgjHxLMQ4Yjws2rx6eOuUQRrCcVlu+1rlABCmiARg6xAtd2HceynGHX9vuubzvYRcSyYMI6ObUApIajTfTkBQLABK+JadAXEYQfOFutR8yB/ZyqBXqJw39h9qGlxlEC2AOS961fvYKTvDmYizAgD0sZCp635DjzTsGSBb/P8Ss2CUUJkyWb0AI0e5gsFWQFokBEJ3PxPC4X/BLyLLqik4kAsfUbkjIK/USSWBFOQwbUezk3sUiiDP349vphfOP99Xl6/evt2BvfTqbju+vp7Y35msXlfUvUjDnCAouXh/O6lsCXkDC1gfEq9mAnO2YcROFSfg5kmJYyfO1spH0tOA4zVhryDsqueFveZfT79G1ZOxUeVFYsVf737e9NFeeNx+m230cIE7RDtz6t6LYauQaa1JBQjW6fgouWQyTctaz/ScSFS71Xw8/gLWBDwkMYexWWIOVhYhWiwITdbNaD9nA2A9mHfJnI+E1R57E1lf22pqOEwxTeeoeays6IXDP6NYwB3yPk5YR8S/Jt+AQmRUvyiojo12KBccINwY0giYA1acDGG+ViRgZbiYXeLdCsoB4mZiSQFbVQsOXK229hHId8VglmF5ZsQBMMW1URlSZ8CoanNpO+uSVpLZ5a8h+d+bZNqU+oYw1U3tuW61PbGlg9RLFrWYFTyfwmmJ0oZU0wZ3GA4/I/zqTKDtj9OsUFeKuaKwdJOd3Og5IEJZHCZq7bgWa3BM1R0Gp26R7ll2tZ5s032+rcF1rLZwWEUwRf4DLGQ84CB/gjZeIZnPh0b6QiIrNIJBzXTUktYYTw3BpxHlf0UfDPfhSbEcZPxab+fGkOudmUUtaIr1rwRpfa/oh0iQWW6IIb+r3RyA+QQ+mgPyCOXfPGDQwttg/hiW9se6rTzS5/1Ao51en/CGc8AWDDJY8GeLo/FsLUumPe9zF88HlOeHaL9phyuoYdzliISdnXbrY3lk43+X1qxtPhKOjZg0EwgDsQZDztEh/ZXaeHRoO+O+zVMr4BZR9MqWHmh9yM1J22+OGhc4P1j45LuuqfU7YxkVKVo5NrePY5yterlE+1Q0bmLyLKfiMZd5uBxoRAMcyuyueq6ULOG9UckPwC7VtI1MnwXvBPGnRnvIhxuCkcQtwOZJd29qgpKt3ehJNvZ6Q77I2oq/cjOtL50QbMbpgXfxY5UArpTlHpDiWHJmaqze+dp4h35FZNJtXjxZ7zT1uk2K2T4pyPFPfkM1eZizuvpO8B+4HqXXYIaa3oCU48QbW2HVKj+FlJsOGvDDknwC2DUzasbCgYZ6wr+em5UfWg2SgOP2craGpP6qTcCAM6jOiH0HKeqlbTTbt3a4IHqNdzd5y0R/W7tQ7QG3gvvsYdLZFUp7i9he64eetzaktdJaG2FXFgEWs1an0lOy1qbS17K+rTq9S+PwMaFBdaf57+A2vxFGP/HwAA</trigger_inputs>
         <trigger_outputs/>
         <trigger_type>record_create</trigger_type>
         <updation_source/>
     </sys_hub_trigger_instance_v2>
-    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=f42ef05e93acd390aed3703efaba105e^sys_idNOT IN3a7f349293ecd390aed3703efaba1016,5e56451a93201790aed3703efaba10cf,632945d293601790aed3703efaba1023"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=f42ef05e93acd390aed3703efaba105e^sys_idNOT IN2e24f22b93ac17d0aed3703efaba104d,40dc3eab93a857d0aed3703efaba10a5,5e56451a93201790aed3703efaba10cf,632945d293601790aed3703efaba1023"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
-        <action_type_parent/>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
         <attributes/>
         <comment/>
         <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
         <display_text/>
         <flow display_value="Nexus Tenant User Approval and Account Creation">f42ef05e93acd390aed3703efaba105e</flow>
         <generation_source/>
-        <order>1</order>
-        <parent_ui_id/>
+        <order>2</order>
+        <parent_ui_id>04ca034f-d304-455f-96e0-cc592f0bc414</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-11-16 10:18:31</sys_created_on>
-        <sys_id>3a7f349293ecd390aed3703efaba1016</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_created_on>2026-11-20 16:00:43</sys_created_on>
+        <sys_id>2e24f22b93ac17d0aed3703efaba104d</sys_id>
+        <sys_mod_count>11</sys_mod_count>
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
-        <sys_updated_by>abc.tenant.admin</sys_updated_by>
-        <sys_updated_on>2026-11-17 16:02:13</sys_updated_on>
-        <ui_id>48b64e88-130d-4482-9221-e1a709b9c761</ui_id>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-11-29 23:55:13</sys_updated_on>
+        <ui_id>d49da021-a0eb-4e41-aab4-d37cc21c2233</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1X227bOBD9FUPPjpeyrs5bECNAF7spkEtfgkCgyFHCgpZckWrjNfzvO5QoS7VTx946QLLISxzO8HLm8ByKvFs6gjunDvihF+CfKPOIO3ZJDGEcswmhLA7DwPecoZPTGWBPOp+XxXcqkxKoKnJMYKMyGfyXCzWXdPGli7BHIXkJuXN6dz905rTEWTSUzulyI7UvDElTkNj1zOIYXLU4fglQL+YmoXQp8gfb/stOc90Gi5IbWOOhA08acg6IJ6NSwdCZ0ZxTXZSLdQSn5p9z2QUeRa6bgmf0SYl/cD03JKZjBlgis2ysm4llqglnU6opIqmYrso1cYVgoBpyOGS0kvq8H2s6fJ5rgUXWQzRNZTu6kNUsv2wYcdYT9DamUggC5qZSA93WkV0/Fj+uWpQXIq9JsUlZMCrXLaqRurTSBs/SqcTNBstNZItnkDDDFZMZ7hNGErNZol4FQc9GDxIbo0wWPxCdEg/5iDJT4Qh3gI4uMD6tw19oKUy5f+M0ONgsd5uLbxV8MjoKx2k4ITE/4RlJT/zYC04oA3ICoRtAwEMWuJ6zGjpqoc4lVaojCnco+VaZMhvaLEFJw7EZwkox12cI6jtYLlZD6yLiZmOYTMYkdQnxCIkDRmIPUi8KI4/y+BmRZgIk75kIt6VMlKa6Utt++jl5mLX2wLZlrQsL7legrbHqZlJ3+tlc9fjBZZM4usFiQt6Tw3Dx3zHY6/jmcA80FLxgBLZTbND7nHwtqjJ/xgdH+JjsAaJV/J8Nik3Bb4L7L3r3PvT+/9d7FO+SGiOdpEpgKIye0JfLc9x8DTxxR6wqkSa9Wh1B/XtAatV/1WLaxGj1zgtW1Xsh+IbgpzYz+DTtFE92K77RxT6C98Yfcn+TcmfBLm1lk05KvEKSUN1HPtlfXr/V9rSCwbQBsA2pfRiwR+CVbMKJFlvn+rXtUM/0x43on+/B0c53/z2d7r/7Xni9Z0DSXlONmtGUr3DP93fqD3piW1+ZWZFzYSpQPSs0F21QV/AVmFZn+eL2brk0F3zBRhAR5odZNvEmvhu5hAL3IuLhxqTUJX60Wt1vW+kIMx5mxT2oWH9m0EHqJWqsJbtHvB3Ut2P39LdJa0X/WB+ed3bTeptePL7tUrbzSsM6bTVsdkZ7Stw48t0wSHJ4qlRC7C+KheLq5l297aVL02VwU3cZ3DZdDjPHHoBbc9xYxBsFWDvUzedeHPWwjReHe+AXqfHFszb4MMGbMcH9v1Kph7yrFQAA</values>
+        <values>H4sIAAAAAAAA/+1YXW/iOBT9K8jPlHUISQNvVVGlGe12pH7MS6ki4zitR8ZhYrtTFvHf9zp2SAqUoSvmodN5Afn6Xufcwzl2zN0S8QyN0GmS99lw2MfTAOMQ4ySiOAnZNDyNT0NCMeoiSWYMMktGizKD8RMRxgaWy/OSEc2yNOhRU5ZM6tUK5jOu5oIsvvo0iNBHLjKYR6O7+y6akxJW1KxEo+XG1KGQBJkyAalXNaZNjHoxt+OsoGYGuFJeB//2lWM/0/k0hhkosnBwF7FnzWTGAEdOhGJdNCMyI7ooF2ikSwMB6Dn7IsVinfHIpXZ9zsiz4v/Cg8O+zcsZNEY9B+th6vlx4XxMNLmGlak25ZquglOmHCUZy4kR+rwdcwlf5poX0pVoMhV1dSHMTF46QtB6gdbPYRSAYHPbp0Xu2sqvH4sfVzXICy4rRnyLoqBErEdE65JPjbZwlogJVlE8I/M5lw/pvCyeeFUMUGa9BwGDXi6KH/BMxR9kj1CLuweskt4FxMdV+CspuW3iH1gGilddpBbqXBClmlaAw/S7sUhcY76FtGLBUWDraMnn+gye8sQ85lXXy31K92qLNlJyyzVqf06D5HQQxFEq2bNRKfbfIBcCEIDTclv7lzalc1OldG5dytvMcADg2gw3HvFGA94K1TCt5l46oSrrXLoJb4RgvxF8pHGCk9AOIyT4HRnBt/XunfAzE7BBHEbwcZqHOOgHOGFxktAhJjSJ42gQNhoCBNADESn81ArWbuxwhH3+ABi1tM88js5VjeNVgF7uCn4Y+bAh9es66GXef6PMX9/wg/gjCd3wmw2WXWSL51/jCPu4W8m/G/bJ6ijuT+MhTrKTLMfTk0ESRieEMnzC4iBiURbTKAh/gYtwsG9nzpIdIs05E+03KHtopEoTbdS2n15Ovs1aB2DbstaFB/caaG+sarjrHKnqN86R4xkswfg9OewjvVPRvWJjrePkW2FKucMHRzhMDgBRK/6zQ7Ep+E1w/0fv4R+9//56H0R7pdZ6BV/vobSQGbeIVUv1budl6op9Y1SrM7m4vdtxp+65G4b/St2arFyt7rdtc4wl3+a7A8hYX9aNYOpn5HjXNe91vqjtvOZt0E969w2OdX1/Z+b7KPcWuldr+bDRVmaAINB8+9+qCXKwJ2g0QbKQbIK6E2SzUiuuKgwZAG49UcWWKzc2JfHlQWvY1GZkoapMRR9ZBsqsoi8iaWUFHz/GX2UHMFK7b2xYZ+wo2SapvjTVOB0rfOvMu/YJ1Up/3fD22Rcd7ewb/DHfMa5Iab2J2oMN9r4jOvL+P2mxkoQ/FgAA</values>
     </sys_hub_action_instance_v2>
-    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3a7f349293ecd390aed3703efaba1016"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2e24f22b93ac17d0aed3703efaba104d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus Tenant User Approval and Account Creation">f42ef05e93acd390aed3703efaba105e</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>07c8ce8d-2544-4b91-a268-6c010c4070f6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 16:38:30</sys_created_on>
+        <sys_id>40dc3eab93a857d0aed3703efaba10a5</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-11-29 23:55:13</sys_updated_on>
+        <ui_id>720873dc-8d44-4459-821d-ec89ec61d7ea</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YTW/bOBD9K4bOjpeyPiz7FsQI0GI3BfLRSxwIFEklLGjKFak0XsP/fYciZSl24joL95CmlwQczlBvnt4jRd+uPE69iTdK8iEbj4co8xEKEEoigpKAZcEoHgWYIK/vSTxnkFkyUpQUxo9YVCawWp2VDGtGU39AqrJkUq/XME+5Wgi8/OrSIEIeuKAw701u7/reApewomalN1ltTR0KSeCMCUi9bDBtY9TLhRnTglRzwJXyJvi3q5y6md6nKcxAkYGD+h570kxSBjhyLBTre3MsKdZFufQmuqwgAD3TL1IsNxkPXGrb5xw/Kf4vPDgYmrycQWPEcbAZpo4fG86nWOMrWJnoqtzQVXDClKWEshxXQp91Yzbhy0LzQtoSjTPRVBeimssLS4i3WaDzOioFINjC9GmQ27byq4fix2UD8pzLmhHXoigIFpsR1rrkWaUNnJXHBKspnuPFgsv7dFEWj7wuBijzwb2AwSAXxQ94puL3coCJwT0AVvHgHOLTOvwVl9w08Q8sA8XrvqeW6kxgpdpWgMP0e2WQ2MZcC2nNgqXA1JGSL/QpPOWROczrvpN7RvZqi7RSssu1an9K/WQU+nGUSvZUqRS5/yAXDBCA03JX+xcmpXddp/RubMrbzHAA4MYM1w7xVgPOCvUwreeeO6Eu613YCWcEf78RXKR1gpXQC0ZI0Dsygmvr3TvhZyZgYRxE8GeUB8gf+ihhcZKQMcIkieMoDFoNAQLoAYsUXrWCtVs7HGGfPwBGI+1Th6N32eB4FaCTu4IXI++3pH7VBJ3Mh2+U+esbvh9/JKFX/HqLZRvZ4fnXOMI87kby7xX7ZHQUD7N4jBJ6QnOUnYRJEJ1gwtAJi/2IRTQmkR/8Ahchf9/OTJMXRJpzJrpfUObQSJXGulK7fno++TZrHYBtx1rnDtxroJ2x6uFL50hdv3WOHM9gCULvyWEf6ZuK7BUb6xwn34qqlC/44AiHyQEgGsV/tii2Bb8N7v/oPfij999f72G0V2qdT/DNHkoKSblBrDqqtzsvU5fsGyNancrlze1qZXZ8TgZshEgY5/k4GIf+yEeY0WCEAngPGfZROFqv73Zdc4QV3+a6A6jYXNUrwdTPqHGea7/qXFHXd+23oJt03guPdXl/Z9b7KLcWsldr+bjVFq2AIKy7t/fVzLOwZ95k5slCspnXn3kmKzXiqsOQAeA2E3VstbbjqsSu3O8M21qKl6rOVOSBUVBmHX0WSWsruPgxfig7gJHGfdOK9aaWkl2SmitTg9OywndOvCuXUK/01zXvnnzR0U6+8I/5jnFBSptN1BxrsPcd0ZF3/wEpZdsqPRYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=40dc3eab93a857d0aed3703efaba10a5"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
         <action_type_parent/>
@@ -339,16 +363,16 @@
         <display_text/>
         <flow display_value="Nexus Tenant User Approval and Account Creation">f42ef05e93acd390aed3703efaba105e</flow>
         <generation_source/>
-        <order>3</order>
+        <order>6</order>
         <parent_ui_id>53b9d223-2eef-4273-83ac-22d293de6eea</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 10:48:31</sys_created_on>
         <sys_id>5e56451a93201790aed3703efaba10cf</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>24</sys_mod_count>
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
-        <sys_updated_by>abc.tenant.admin</sys_updated_by>
-        <sys_updated_on>2026-11-17 16:02:13</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-11-29 23:55:14</sys_updated_on>
         <ui_id>f0c055b9-5d1a-48f0-8af3-e2ccbc92a151</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+VUQW7bMBD8SsCzIEhRaiS+FQ58ShOgSX1JU2ElrmwCFKWSlBPX0N+7pCjbSGK4BXoJ6pM5O7ucWY30uGWCsymbcEyurtJJmaVZdp4k55cXaTHJivScZ4BpwSKmoEZirkF2aOjs/xBQCW1s7qrfuyTJ+HY70wgWeZ7GZac1KhvvOX3/Q8JJ/o5CdKxByONUXyZaZ1CfmOooYajZmJw31KqO0/ecvie/XJhWwmbxn9kuV0JyKrDp41PEWtA0yaJm0+2r0p/mSEKBkqhzgZKbd4JlN607W6xp3xbzIWgDfhOaH0LxbBGKjeZOVBoxfLGoOJKaCqTBiNWgONhGb9jU6o4AsszvlNzsGCuhLA1ljvtixC+6Pp0k/ufYFZLJEgfG7piHQAxwdQ0W7ml+aTsdqOWqESVZ8uvhWEEn7ewQGwh3rRWNGlosFHLsbmRXq9thOWw3YMwfIfRgc46tc+v0D+aq+1Xz/HUUORfK7yUYlU0JcncCa7UoOuvkbBlKrGlOXkPbCrXMW92shW8mKXW8lHSIK9k8051GLFUMpdMd024hnhN+7eEFaOFMfKEx1NxHjAI1o2SbvRXaYf6zc0oGY8FC7rfgV+Aj7ZtLLVr7ma5aYxDeR+NHK8Xk09Gw4cU+Wwcz9x8uF3T3brx9t78N6F9G/7SaMfoP/im/r25M/2vs5rD37HYohNQn/yr1lx8p78HGhw/8sZg//QbQNN5cnQcAAA==</values>
@@ -363,23 +387,23 @@
         <display_text/>
         <flow display_value="Nexus Tenant User Approval and Account Creation">f42ef05e93acd390aed3703efaba105e</flow>
         <generation_source/>
-        <order>4</order>
+        <order>7</order>
         <parent_ui_id>53b9d223-2eef-4273-83ac-22d293de6eea</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 11:00:54</sys_created_on>
         <sys_id>632945d293601790aed3703efaba1023</sys_id>
-        <sys_mod_count>4</sys_mod_count>
+        <sys_mod_count>26</sys_mod_count>
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
-        <sys_updated_by>abc.tenant.admin</sys_updated_by>
-        <sys_updated_on>2026-11-17 16:02:13</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-11-29 23:55:14</sys_updated_on>
         <ui_id>3c26c19d-2dce-4115-95c0-ed3f89f8f1fe</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1V207jMBD9lcrPbWU36fUNgZBWYmEFLC8UIseeUEvOZROntFv133ccuxd1u6hIPCwSfWk8npmcOT4nflwRJcmE0J6kbMwGImBB0KO0NwpZPAhi1pMBBwDSJhlPATPnXNdQ4bp5wEAF5VwJyPLXqMbnaU1pIFerhAra78fjTl8y3glHCe2MeBJ0oCdELMY9zvqsW4LIS7leP9vKqDLc1JVrIErgBuQzL4oyn4OM4qXvPCVSVYXmyymZTMk1LOqq9QNzlISydSZTlU1Je+rgNSkwpCIcJMk4GIdsyCgHGQxpAAmPOaPhsEk3PNYuvVpWbhAbtgslT2yzRlY8tocvco6QI2ZKyxIyMnl8apOClygpAyWZrA62TtWk5jFoTL1UoGV1RKRmWdi1gRRJMRA50br4lS++95utB7+JrFtQjNI2gYWBTALiSbiuoE1Snklu8nJJJqasMYBnIW8yvdxmzFRmsC2xuYtK/UYAbECbn81OAMcU4DK2y8ifmwsnF9zwO+wvTF36VDHLUUmVI0gis7U25/sxl3BTGJVnrqQ5N1+d6zrNrh09ZNtgo1OM4LFGEgo7rcXvhkvuZvnr7QbkpcoaZvygOhdcb1fcmFLFtbFwVgQ0pNgnSlGjKnuJCi9CfJfI0+6LxkU30egLCZV6ybpcWNxd5JZ3LzF+0YQfeKnsEN+xDRav21Z055pX1W4U5DD6VVskbjA/QtSw0FAQNbKwxaJUhTnDV83BA1+3/ScwhDflxnbqcsbc+wSuVufOkRHrirpErsz6yMfg3Q44AdLGAbcbTIcYvQNkLurmQJQ8kP+F32l9u9jX/kdJP/wS/X8s+rj/lsLEeCeovZ474S8iNhqGbNCPMnvVRNT/o3A4grE3xd82cLfSfZPS+ulS3ueLE1BvfHHfqOH4FJvL4TB2tV/bunYb3hj9DzPG6DMZw4/x6Z3xLz88/QE9RrohCQsAAA==</values>
+        <values>H4sIAAAAAAAA/+1W224bNxD9FYJPjSutd3WX+mTYdVsgtYvY8Us2WXDJWYvF3kpyZamC/r3Di2TVSQ0byEMDRC8ShzOz58ycmdWHLZWCLmg8EHEyTyZ8mAyHgzgezEZJPhnmyUAMGQDQHq1ZBei5YmUHGs/uBxo0qJXkUDcPWYe/0y6Oh2K7LWIej8f5vD8WCeuPZkXcn7Fi2IcB5zmfD1gyTiIFvFFit/tkIzNtmOm0T8AVMAPiE2tb1axAZPkmZE6pkLot2Sali5RewbrT5A/0kQIUOROVrFPaSz085wLTmI8mRTEfzkfJNIkZiOE0HkLBcpbEo6lzNywvvbveaE/Emu1Bihem2QW0rMwEgvd4C9HXXMkWyWDRAvS777V7fe34UpZCQU0XHz72aMsUCtKAoovtk6uXKrpkOZToeimhFPoLEjeb1p4NVFgzA5mXvLe/DcG34ZLchUtsigWVxHGPwtpALRD9omClhh6tWI30GrWhC6M6NGCrxHVdbg4eS1kbTEut71rLvxFAMondx3oXgDQ5eI/DMQtt9ebighl2g/m56VRw5csGhaZ9gQQWvivN+bHNO1y3Rja1D3FtDdFN2VX1lS8PPSTYyxgt2PVMQGvZWvyeXHGzbB7e7UFeytpVJhAtG87Kw4kZo2TeGQtnS6GECvNkFYpC1vdZGzSKz+JNFd2XeIiKEsdGgJb3dcS4xR1hbVl0ifYLZ75jSloSv2MaDN71rCbPS6b1IxWsYfZXZ5F4YoFC5qrgSpA5Wdhgp8UzfNQK9hS9zWL+l36t4Tl3enqS1icnZxzrr4lFfHrmKBBLgXQaWROzBFKIzFma/E/gJiI3LgGpOm2IAuxvTRhxuoyIzXht1UfqrsrxS2rSFIUGQ/IN+TEhsiY/K9Uo8ivKsLSPuAFfOAdmxWRpCZPGqUCToCrStQisVQjVxqQ0SilhBc7eHp4NhzXDSYAFolFELxtlsAmc+EneO0bY5ft7UBHvFIrCRM7RdtHxwqf+ZHMFZocs1nia1sFcwwP5xUoAdQ63soIf3qADdk8z3HYHUe52u154vY3g2WWQPM6+36pHr7ft9tyv0yzZg97tPt/kr95PL4C030/v9pieYgz7STS8c+MixZPldBFuyG8Xx5vpay2m0feV9L9aSQ74QfT5+DmF8fmjoI5yPgp/nSWz6SiZjLPa/k/I4vCNwmEIxr7mPx8D/5fi1rmQ997ldXPxAtT7ubh1avgyi/2r+6nt7XEsufIXYTDGX20wZt/SYAQa3/xk/Nc8fPwHwXqeo+UMAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=632945d293601790aed3703efaba1023"/>
     <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=f42ef05e93acd390aed3703efaba105e"/>
-    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=f42ef05e93acd390aed3703efaba105e^sys_idNOT IN56558d1293acd390aed3703efaba10b9"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=f42ef05e93acd390aed3703efaba105e^sys_idNOT IN56558d1293acd390aed3703efaba10b9,6f3b7e6793a857d0aed3703efaba105b,8911479f93e493d0aed3703efaba102e"/>
     <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
         <attributes/>
         <block display_value="">16558d1293acd390aed3703efaba10b8</block>
@@ -391,20 +415,74 @@
         <flow_variables_assigned/>
         <generation_source/>
         <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
-        <order>2</order>
+        <order>5</order>
         <outputs_assigned/>
         <parent_ui_id/>
         <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 10:44:09</sys_created_on>
         <sys_id>56558d1293acd390aed3703efaba10b9</sys_id>
-        <sys_mod_count>23</sys_mod_count>
+        <sys_mod_count>47</sys_mod_count>
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:46</sys_updated_on>
+        <sys_updated_on>2026-11-29 22:45:13</sys_updated_on>
         <ui_id>53b9d223-2eef-4273-83ac-22d293de6eea</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1U22obMRD9laJns+x6Y9P4LaQECm0DTchLG8SsNGuLaqWtLnZc43/vaC+OqV1aQh7ztjqayzkzZ7VjNoY2Bn9vr7xXS8MW3x4nTJmE0feOGWiQLZiwRqqgrGETtgYdE7bbXTuEgJIXmYjOoQlZ9Oi4DxCi3++/xzwvJbSts2uUlCmVbzVsH15cQKyUlhTX02zBEbuAji12f1yFbYtcQ4Wa+twFp8yS0pWk0yXM6lmRz0Q5nZfTPJ++vyiqeVkVU1kCXswpbky8PlJ9ZhCpCUF+LG+dTFym+YThU0AjifOiBu1xwhowEoJ1W7YILhJAyuWt0dtDxEqZQNVYin3y6hemSnmeImskYQL728ORD+PsYbGySuBt23HrkACVHnKE1bExX3oJaRFYQ9RhXAQhNHcusU2kE42BU323spuvY8MbZTqBw6W2AvThBIHGUMWAPm0DNTZUiDe0PBoOTxtUXTJxabKlpkNWa7uhpsl3GYhEPKMZQXZD+IcOfgCnkorPVIaSaYOee+FUO2rrmrN9NxX+MyY+vb5BCe+HQQF92hW1WeNAej859TfvgGeTn7r2lWxY51AXl6I4b0Moz9nw3acOOTXjyPovjiz+4cgB+S9LzmZvjjx2ZKJZgVeCd68mlUv/94st+Zis17fwvYckCuWJyX3CPo4vc7rY0taVOIY21v1IGp6x/W+cuIaS4wUAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">432f36a393e857d0aed3703efaba10e1</block>
+        <comment/>
+        <connected_to>04ca034f-d304-455f-96e0-cc592f0bc414</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus Tenant User Approval and Account Creation">f42ef05e93acd390aed3703efaba105e</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 16:31:39</sys_created_on>
+        <sys_id>6f3b7e6793a857d0aed3703efaba105b</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 22:45:13</sys_updated_on>
+        <ui_id>07c8ce8d-2544-4b91-a268-6c010c4070f6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4911479f93e493d0aed3703efaba102d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus Tenant User Approval and Account Creation">f42ef05e93acd390aed3703efaba105e</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-19 22:18:39</sys_created_on>
+        <sys_id>8911479f93e493d0aed3703efaba102e</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 22:45:13</sys_updated_on>
+        <ui_id>04ca034f-d304-455f-96e0-cc592f0bc414</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTW/bMAz9K4POgWHHdbDmVnQoMGBbgbXoZSsMWqITYbLk6iOpF+S/j/JHGjQZNgw97mY9kY+P5LN2zATfBu/uzZVzcqXZ8tvjjEkdMfreMQ0NsiXjRgvppdFsxjagQsR2u2uL4FGUWcKDtah9YvEpoIuYNQr3++8hTXPhUYP2JTatMh0icQjpWgXdwxtQ8bVUgjIG6S1YUuzRsuXu1ZXvWiwVVKio4p23Uq8oXQo6XUJRF1la8Hy+yOdpOn9/kVWLvMrmIge8WFDclHh9NIkzw4lFCHITvbEiapmnM4bPJF4g1atBOZyxBrQAb2zHlt4GAmgG4lar7hCxltoTG4uxz07+xMiUpjGyRmqM43B7OJbjYAeYr43keNv22nrEQ6XGHG5UaPSXoYW4EqwhKD+thJDgiA/bKDrKGDXVd2uz/ToVvJG6b3C8VIaDOpzA0xiq4NHFbaDChojKBtqWhlO21mxkn0xammSl6JDUymypaPRiAjwKT2hGkNwQ/qGHH8DK2MVnoqFk2qArHbeynXrri7N9P5XyKUQ9Q39jJ+UwDAoY0q6ozAZH0fvZqefLHngx/ql/38iGdQp1dsmz8zaE/JwN333qkVMzTqp/48jsD44ckb+yZFH8d+SxI6PMCpzkZf+SEl38v//Zko/RekMJN3hIIJeOlNxH7OP0WseLjrYu+TG0NfZH7OEF2/8C6iutuPcFAAA=</values>
         <workflow_reference/>
     </sys_hub_flow_logic_instance_v2>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=f42ef05e93acd390aed3703efaba105e"/>
@@ -473,14 +551,14 @@
         <description>Manages tenant user registration requests, provider approval, automatic account creation, and tenant role assignment.</description>
         <flow_priority>MEDIUM</flow_priority>
         <internal_name>nexus_tenant_user_approval_and_account_creation</internal_name>
-        <label_cache>[{"name":"Created_1.current.email","label":"Trigger - Record Created➛Nexus Tenant User Record➛Email","reference":"","reference_display":"Email","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["email"]}},{"name":"Created_1.current.user_status","label":"Trigger - Record Created➛Nexus Tenant User Record➛User Status","reference":"","reference_display":"User Status","type":"choice","base_type":"choice","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"user_status","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Pending"}},"sequence":0.0,"label":"Pending","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Pending","missing":false,"value":"pending"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Approved"}},"sequence":1.0,"label":"Approved","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Approved","missing":false,"value":"approved"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Rejected"}},"sequence":2.0,"label":"Rejected","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Rejected","missing":false,"value":"rejected"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Created"}},"sequence":3.0,"label":"Created","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Created","missing":false,"value":"created"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Active"}},"sequence":4.0,"label":"Active","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Active","missing":false,"value":"active"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Inactive"}},"sequence":5.0,"label":"Inactive","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Inactive","missing":false,"value":"inactive"}],"usedInstances":{"53b9d223-2eef-4273-83ac-22d293de6eea":["condition"]}},{"name":"Created_1.current.username","label":"Trigger - Record Created➛Nexus Tenant User Record➛Username","reference":"","reference_display":"Username","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"username","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["user_name"]}},{"name":"Created_1.current.first_name","label":"Trigger - Record Created➛Nexus Tenant User Record➛First Name","reference":"","reference_display":"First Name","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"first_name","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["first_name"]}},{"name":"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151.record","label":"3 - Create Record➛User Record","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.requested_by","label":"Trigger - Record Created➛Nexus Tenant User Record➛Requested By","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"requested_by","choices":[{"order":0.0}],"usedInstances":{"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["granted_by"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Nexus Tenant User Record","reference":"x_1874165_nexus_0_nexus_tenant_user","reference_display":"Nexus Tenant User","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"48b64e88-130d-4482-9221-e1a709b9c761":["record"],"3c26c19d-2dce-4115-95c0-ed3f89f8f1fe":["record"],"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["granted_by"]},"attributes":{"":""}},{"name":"Created_1.current.sys_domain","label":"Trigger - Record Created➛Nexus Tenant User Record➛Domain ID","reference":"domain","reference_display":"Domain","type":"domain_id","base_type":"domain_id","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"sys_domain","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["sys_domain"]}},{"name":"{{static.e70c46ff93941710aed3703efaba1047}}","label":"Nexus Provider Admin","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"48b64e88-130d-4482-9221-e1a709b9c761":["approval_conditions"]}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Nexus Tenant User Table","reference":"x_1874165_nexus_0_nexus_tenant_user","reference_display":"Nexus Tenant User","type":"table_name","base_type":"table_name","choices":[{"order":0.0}],"usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.user_request_number","label":"Trigger - Record Created➛Nexus Tenant User Record➛User Request Number","reference":"","reference_display":"User Request Number","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"user_request_number","choices":[{"order":0.0}],"usedInstances":{}},{"name":"Created_1.current.requested_role","label":"Trigger - Record Created➛Nexus Tenant User Record➛Requested Role","reference":"","reference_display":"Requested Role","type":"choice","base_type":"choice","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"requested_role","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Employee"}},"sequence":0.0,"label":"Tenant Employee","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Tenant Employee","missing":false,"value":"tenant_employee"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Approver"}},"sequence":1.0,"label":"Tenant Approver","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Tenant Approver","missing":false,"value":"tenant_approver"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Onboarding User"}},"sequence":2.0,"label":"Tenant Onboarding User","used":false,"selected":false,"image":"","reference":false,"rawLabel":"Tenant Onboarding User","missing":false,"value":"tenant_onboarding_user"}],"usedInstances":{"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["role"]}},{"name":"Created_1.current.last_name","label":"Trigger - Record Created➛Nexus Tenant User Record➛Last Name","reference":"","reference_display":"Last Name","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"last_name","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["last_name"]}}]</label_cache>
+        <label_cache>[{"name":"Created_1.current.tenant.tenant_approver","label":"Trigger - Record Created➛Nexus Tenant User Record➛Tenant➛Tenant Approver","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1874165_nexus_0_tenant_profile","column_name":"tenant_approver","usedInstances":{"d49da021-a0eb-4e41-aab4-d37cc21c2233":["approval_conditions"]}},{"name":"Created_1.current.last_name","label":"Trigger - Record Created➛Nexus Tenant User Record➛Last Name","reference":"","reference_display":"Last Name","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"last_name","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["last_name"]}},{"name":"Created_1.current.requested_role","label":"Trigger - Record Created➛Nexus Tenant User Record➛Requested Role","reference":"","reference_display":"Requested Role","type":"choice","base_type":"choice","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"requested_role","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Employee"}},"sequence":0.0,"used":false,"selected":false,"label":"Tenant Employee","image":"","reference":false,"rawLabel":"Tenant Employee","missing":false,"value":"tenant_employee"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Approver"}},"sequence":1.0,"used":false,"selected":false,"label":"Tenant Approver","image":"","reference":false,"rawLabel":"Tenant Approver","missing":false,"value":"tenant_approver"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Tenant Onboarding User"}},"sequence":2.0,"used":false,"selected":false,"label":"Tenant Onboarding User","image":"","reference":false,"rawLabel":"Tenant Onboarding User","missing":false,"value":"tenant_onboarding_user"}],"usedInstances":{"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["role"],"04ca034f-d304-455f-96e0-cc592f0bc414":["condition"]}},{"name":"Created_1.current.user_request_number","label":"Trigger - Record Created➛Nexus Tenant User Record➛User Request Number","reference":"","reference_display":"User Request Number","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"user_request_number","choices":[{"order":0.0}],"usedInstances":{}},{"name":"{{static.e70c46ff93941710aed3703efaba1047}}","label":"Nexus Provider Admin","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"48b64e88-130d-4482-9221-e1a709b9c761":["approval_conditions"],"d49da021-a0eb-4e41-aab4-d37cc21c2233":["approval_conditions"],"720873dc-8d44-4459-821d-ec89ec61d7ea":["approval_conditions"]}},{"name":"Created_1.table_name","label":"Trigger - Record Created➛Nexus Tenant User Table","reference":"x_1874165_nexus_0_nexus_tenant_user","reference_display":"Nexus Tenant User","type":"table_name","base_type":"table_name","choices":[{"order":0.0}],"usedInstances":{},"attributes":{"test_input_hidden":"true"}},{"name":"Created_1.current.sys_domain","label":"Trigger - Record Created➛Nexus Tenant User Record➛Domain ID","reference":"domain","reference_display":"Domain","type":"domain_id","base_type":"domain_id","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"sys_domain","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["sys_domain"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Nexus Tenant User Record","reference":"x_1874165_nexus_0_nexus_tenant_user","reference_display":"Nexus Tenant User","type":"reference","base_type":"reference","usedInstances":{"48b64e88-130d-4482-9221-e1a709b9c761":["record"],"3c26c19d-2dce-4115-95c0-ed3f89f8f1fe":["record"],"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["granted_by"],"d49da021-a0eb-4e41-aab4-d37cc21c2233":["record"],"720873dc-8d44-4459-821d-ec89ec61d7ea":["record"]},"attributes":{}},{"name":"Created_1.current.requested_by","label":"Trigger - Record Created➛Nexus Tenant User Record➛Requested By","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"requested_by","choices":[{"order":0.0}],"usedInstances":{"a4ffdbf0-b7c4-4c37-aef4-21dda5c41d4c":["granted_by"]}},{"name":"Created_1.current.domain.sys_id","label":"Trigger - Record Created➛Nexus Tenant User Record➛Domain➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"domain","column_name":"sys_id","choices":[{"order":0.0}],"usedInstances":{}},{"name":"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151.record","label":"6 - Create Record➛User Record","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.first_name","label":"Trigger - Record Created➛Nexus Tenant User Record➛First Name","reference":"","reference_display":"First Name","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"first_name","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["first_name"]}},{"name":"Created_1.current.user_status","label":"Trigger - Record Created➛Nexus Tenant User Record➛User Status","reference":"","reference_display":"User Status","type":"choice","base_type":"choice","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"user_status","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Pending"}},"sequence":0.0,"used":false,"selected":false,"label":"Pending","image":"","reference":false,"rawLabel":"Pending","missing":false,"value":"pending"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Approved"}},"sequence":1.0,"used":false,"selected":false,"label":"Approved","image":"","reference":false,"rawLabel":"Approved","missing":false,"value":"approved"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Rejected"}},"sequence":2.0,"used":false,"selected":false,"label":"Rejected","image":"","reference":false,"rawLabel":"Rejected","missing":false,"value":"rejected"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Created"}},"sequence":3.0,"used":false,"selected":false,"label":"Created","image":"","reference":false,"rawLabel":"Created","missing":false,"value":"created"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Active"}},"sequence":4.0,"used":false,"selected":false,"label":"Active","image":"","reference":false,"rawLabel":"Active","missing":false,"value":"active"},{"parameters":{"name":"x_1874165_nexus_0_nexus_tenant_user","dependent_values":[""],"dependent_values_map":{"":"Inactive"}},"sequence":5.0,"used":false,"selected":false,"label":"Inactive","image":"","reference":false,"rawLabel":"Inactive","missing":false,"value":"inactive"}],"usedInstances":{"53b9d223-2eef-4273-83ac-22d293de6eea":["condition"]}},{"name":"Created_1.current.username","label":"Trigger - Record Created➛Nexus Tenant User Record➛Username","reference":"","reference_display":"Username","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"username","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["user_name"]}},{"name":"Created_1.current.email","label":"Trigger - Record Created➛Nexus Tenant User Record➛Email","reference":"","reference_display":"Email","type":"string","base_type":"string","parent_table_name":"x_1874165_nexus_0_nexus_tenant_user","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"f0c055b9-5d1a-48f0-8af3-e2ccbc92a151":["email"]}},{"name":"Created_1.current.domain.sys_domain","label":"Trigger - Record Created➛Nexus Tenant User Record➛Domain➛Domain","reference":"domain","reference_display":"Domain","type":"domain_id","base_type":"domain_id","parent_table_name":"domain","column_name":"sys_domain","choices":[{"order":0.0}],"usedInstances":{"30967e1d-7b42-4890-b1b3-ccdf1ecd10e5":[null]}}]</label_cache>
         <master>true</master>
         <name>Nexus Tenant User Approval and Account Creation</name>
         <natlang/>
         <outputs/>
         <parent_flow display_value="Nexus Tenant User Approval and Account Creation">f42ef05e93acd390aed3703efaba105e</parent_flow>
         <remote_trigger_id/>
-        <run_as>user</run_as>
+        <run_as>system</run_as>
         <run_with_roles/>
         <sc_callable>false</sc_callable>
         <status>published</status>
@@ -490,7 +568,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>9c822bd293209790aed3703efaba100a</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -498,7 +576,7 @@
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:47</sys_updated_on>
+        <sys_updated_on>2026-11-29 22:45:16</sys_updated_on>
         <type>flow</type>
         <version>2</version>
     </sys_hub_flow_snapshot>
@@ -523,7 +601,7 @@
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -583,14 +661,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 22:10:48</sys_created_on>
         <sys_id>24822bd293209790aed3703efaba103d</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:48</sys_updated_on>
+        <sys_updated_on>2026-11-29 22:45:15</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -608,7 +686,7 @@
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -668,14 +746,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 22:10:47</sys_created_on>
         <sys_id>58822bd293209790aed3703efaba100e</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:47</sys_updated_on>
+        <sys_updated_on>2026-11-29 22:45:15</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -703,17 +781,17 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 22:10:48</sys_created_on>
         <sys_id>e8822bd293209790aed3703efaba1058</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:48</sys_updated_on>
+        <sys_updated_on>2026-11-19 16:08:01</sys_updated_on>
         <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
-        <trigger_inputs>H4sIAAAAAAAA/9VY2W7jNhT9FUFPLeABtHjN29TJoAHSBLXd9iFIBUokbaI05ZEoJe4g/95LLbasxbFjK3WeBJEUee65h+eSevyhc+QSrl/pM+Ryond0JiQJBOKz9YpAs1TNjkBL1bdEAiPpB2v9SgYR6eg08JczslxxJGEwRTyERj/AJNCvzI4eIx6R6Tq8xTATfJ9Mk82pZ93w/uKYw0HX7PccQV6i0DGypyQCCelEIUzX0TELYZ31n9lH92qINkuGaH+kQ7wF4zggQr96fOroKxTAelJh+VHqkhCcsxO5dp+GyBRUj3poZBHDs03bsgzDGnZNt2+7poVtRAwDxpVpK4Uma9jb8kJeIDRM8IayCrEBQfhB8PVmxALykpK4RC8h+xdmHxpqHCUQlUfSvs2rk7GVNnsLn3nkYSWZL9KWFGfa6fNoKe5T/IpnQlHEZc4ztEACHExWCrICkSGi04X/PMkX/MZEEl3WyX0P8c0bkjJgbiRJqFJBGYekOCk3oR8FCfrJzfhhcu389XU2/vVm4kxuprPJ7Xh2c62/JnE53yM1Y4oww+Kk4bxuxPGNEa4SGK5DBzLZ0UMvYCv51ZMszgX62tmKfuwLzBJWKsL38q5wV/h59PuUbxiN2vcKK+b6//vm96q+08b3KXpcxJ4out9HCBPUoGiXFhRd5KQGtKyhpxj3Pm1nLYeIu2sY/5O8M2d7r7qfwY/AunwHYewUWAIzgIlViD4m/Hq7HrSz+Rw2BBOrSIZvyj2Nrar5t9UeRAKmcDYZqmo+IXLD6B0LAd8j7Ngp+R6lafgC9kVz8rKI6F22wCQSmi80LwqANalB4rV8MS2BrcRCb5donlEPE3PiyYJaKFh54e03FoZMzAvBNGFJBlTB8HURUW7Pp2B4OqcdVFMSl+Ip2cL7PSHPbeIHpkmpS6hlDJQbmIbtUtMYGD1EsW0YnlXwgyrERuyyJKNWfOE4VwgTAfMDNFEmPgNvFHfQQQKPd3dHToISTmY+4/NAM88EzVLQSiZqH+WiG7Gmzde7mt0X2pnPFgjHCL7AeYyHnB0OcE3K/Wfw59Mdk/oBmQd+JHDZqtQSGoPnzoh2vNJF3j/7UWxHaD9lSf350nxzm5Rc1kisW3NMm5ruiHSJAUZpg0e6vdHI9ZBF6aA/IJZZcswtuFrEn8Ip3xBDXKemJteslXdctyuO8MsTAFa882iAp7tmJtdaz0z7Poc7Pi+ISG7pDlf+VzHJOWeY5H3n9YDK0vF215/LB+6yoNTqdDjyeuZg4A3gDgUuQLvERWbX6qHRoG8PeyUXqMDbB13WsPUhNyt1W85+stQ5xObnyiX9RGhTyiGRUhWuk6t98jlK1ysUWpUhLfEcP0h+XWm324HalEDZTK7abVV/Xy4qdR+Q/ALtO0jUGfLeF19q0LV4kRNwpziEuAZkl3ZKKSkq3k1CS7c70h32RtSudyk6qnOpLcRm8Bd/ajlQIHGj1OqOL4du17h21zeeN96x40riKR5E9pyUzkWKeXZSrPZIsU8+neU7tPFK+x6wn6gKJkeTs5VCXxDHp7VmzqiW/QIlWHPXmlwQ4JbDeRxW1hSMFqtNes6u1EJo1rIjUWtlTuWkTMq1r0GHFnwILe3UupJuPuJuTvAA9Xp2w6l8VL6b18F8I4qLr3xHCyeu0+He8nfcvOU5awtgYZvt6uTA0nbWqOvr22lR11a4t6I+vXbt+7NQg+JCq9LTf9MkpCGfIAAA</trigger_inputs>
+        <trigger_inputs>H4sIAAAAAAAA/9VYy27jNhT9FUGrFvAAeviZ3TTJoAGmCWq77SJIBUokbaE06ZEoJe4g/95LPWxZoh07lqfOShBJkecennsuqcfvJkM+YeaVOUU+I2bHDLkkEUdsuloSaJaq2eNoofoWiGMkRbQyr2SUkI5JI7GYksWSIQmDKWIxNIoIk8i8sjtmilhCJqv4DsNM8H02TTGnWXTD+4tnDwddu9/zOHlJYs8qnpJwxKWXxDBdx8RhDOus/iw+uldDjGk2xPgjHxLMQ4Yjws2rx6eOuUQRrCcVlu+1rlABCmiARg6xAtd2HceynGHX9vuubzvYRcSyYMI6ObUApIajTfTkBQLABK+JadAXEYQfOFutR8yB/ZyqBXqJw39h9qGlxlEC2AOS961fvYKTvDmYizAgD0sZCp635DjzTsGSBb/P8Ss2CUUJkyWb0AI0e5gsFWQFokBEJ3PxPC4X/BLyLLqik4kAsfUbkjIK/USSWBFOQwbUezk3sUiiDP349vphfOP99Xl6/evt2BvfTqbju+vp7Y35msXlfUvUjDnCAouXh/O6lsCXkDC1gfEq9mAnO2YcROFSfg5kmJYyfO1spH0tOA4zVhryDsqueFveZfT79G1ZOxUeVFYsVf737e9NFeeNx+m230cIE7RDtz6t6LYauQaa1JBQjW6fgouWQyTctaz/ScSFS71Xw8/gLWBDwkMYexWWIOVhYhWiwITdbNaD9nA2A9mHfJnI+E1R57E1lf22pqOEwxTeeoeays6IXDP6NYwB3yPk5YR8S/Jt+AQmRUvyiojo12KBccINwY0giYA1acDGG+ViRgZbiYXeLdCsoB4mZiSQFbVQsOXK229hHId8VglmF5ZsQBMMW1URlSZ8CoanNpO+uSVpLZ5a8h+d+bZNqU+oYw1U3tuW61PbGlg9RLFrWYFTyfwmmJ0oZU0wZ3GA4/I/zqTKDtj9OsUFeKuaKwdJOd3Og5IEJZHCZq7bgWa3BM1R0Gp26R7ll2tZ5s032+rcF1rLZwWEUwRf4DLGQ84CB/gjZeIZnPh0b6QiIrNIJBzXTUktYYTw3BpxHlf0UfDPfhSbEcZPxab+fGkOudmUUtaIr1rwRpfa/oh0iQWW6IIb+r3RyA+QQ+mgPyCOXfPGDQwttg/hiW9se6rTzS5/1Ao51en/CGc8AWDDJY8GeLo/FsLUumPe9zF88HlOeHaL9phyuoYdzliISdnXbrY3lk43+X1qxtPhKOjZg0EwgDsQZDztEh/ZXaeHRoO+O+zVMr4BZR9MqWHmh9yM1J22+OGhc4P1j45LuuqfU7YxkVKVo5NrePY5yterlE+1Q0bmLyLKfiMZd5uBxoRAMcyuyueq6ULOG9UckPwC7VtI1MnwXvBPGnRnvIhxuCkcQtwOZJd29qgpKt3ehJNvZ6Q77I2oq/cjOtL50QbMbpgXfxY5UArpTlHpDiWHJmaqze+dp4h35FZNJtXjxZ7zT1uk2K2T4pyPFPfkM1eZizuvpO8B+4HqXXYIaa3oCU48QbW2HVKj+FlJsOGvDDknwC2DUzasbCgYZ6wr+em5UfWg2SgOP2craGpP6qTcCAM6jOiH0HKeqlbTTbt3a4IHqNdzd5y0R/W7tQ7QG3gvvsYdLZFUp7i9he64eetzaktdJaG2FXFgEWs1an0lOy1qbS17K+rTq9S+PwMaFBdaf57+A2vxFGP/HwAA</trigger_inputs>
         <trigger_outputs/>
         <trigger_type>record_create</trigger_type>
         <updation_source/>
     </sys_hub_trigger_instance_v2>
-    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=9c822bd293209790aed3703efaba100a^sys_idNOT IN28822bd293209790aed3703efaba1056,a0822bd293209790aed3703efaba1055,a4822bd293209790aed3703efaba1053"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=9c822bd293209790aed3703efaba100a^sys_idNOT IN28822bd293209790aed3703efaba1056,6b2f76a393e857d0aed3703efaba10da,a0822bd293209790aed3703efaba1055,ef2f76a393e857d0aed3703efaba10d9"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
         <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
@@ -723,21 +801,45 @@
         <display_text/>
         <flow display_value="Nexus Tenant User Approval and Account Creation">9c822bd293209790aed3703efaba100a</flow>
         <generation_source/>
-        <order>4</order>
+        <order>7</order>
         <parent_ui_id>53b9d223-2eef-4273-83ac-22d293de6eea</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 22:10:48</sys_created_on>
         <sys_id>28822bd293209790aed3703efaba1056</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:48</sys_updated_on>
+        <sys_updated_on>2026-11-20 20:45:48</sys_updated_on>
         <ui_id>3c26c19d-2dce-4115-95c0-ed3f89f8f1fe</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1V207jMBD9lcrPbWU36fUNgZBWYmEFLC8UIseeUEvOZROntFv133ccuxd1u6hIPCwSfWk8npmcOT4nflwRJcmE0J6kbMwGImBB0KO0NwpZPAhi1pMBBwDSJhlPATPnXNdQ4bp5wEAF5VwJyPLXqMbnaU1pIFerhAra78fjTl8y3glHCe2MeBJ0oCdELMY9zvqsW4LIS7leP9vKqDLc1JVrIErgBuQzL4oyn4OM4qXvPCVSVYXmyymZTMk1LOqq9QNzlISydSZTlU1Je+rgNSkwpCIcJMk4GIdsyCgHGQxpAAmPOaPhsEk3PNYuvVpWbhAbtgslT2yzRlY8tocvco6QI2ZKyxIyMnl8apOClygpAyWZrA62TtWk5jFoTL1UoGV1RKRmWdi1gRRJMRA50br4lS++95utB7+JrFtQjNI2gYWBTALiSbiuoE1Snklu8nJJJqasMYBnIW8yvdxmzFRmsC2xuYtK/UYAbECbn81OAMcU4DK2y8ifmwsnF9zwO+wvTF36VDHLUUmVI0gis7U25/sxl3BTGJVnrqQ5N1+d6zrNrh09ZNtgo1OM4LFGEgo7rcXvhkvuZvnr7QbkpcoaZvygOhdcb1fcmFLFtbFwVgQ0pNgnSlGjKnuJCi9CfJfI0+6LxkU30egLCZV6ybpcWNxd5JZ3LzF+0YQfeKnsEN+xDRav21Z055pX1W4U5DD6VVskbjA/QtSw0FAQNbKwxaJUhTnDV83BA1+3/ScwhDflxnbqcsbc+wSuVufOkRHrirpErsz6yMfg3Q44AdLGAbcbTIcYvQNkLurmQJQ8kP+F32l9u9jX/kdJP/wS/X8s+rj/lsLEeCeovZ474S8iNhqGbNCPMnvVRNT/o3A4grE3xd82cLfSfZPS+ulS3ueLE1BvfHHfqOH4FJvL4TB2tV/bunYb3hj9DzPG6DMZw4/x6Z3xLz88/QE9RrohCQsAAA==</values>
+        <values>H4sIAAAAAAAA/+1W224bNxD9FYJPjSutd3WX+mTYdVsgtYvY8Us2WXDJWYvF3kpyZamC/r3Di2TVSQ0byEMDRC8ShzOz58ycmdWHLZWCLmg8EHEyTyZ8mAyHgzgezEZJPhnmyUAMGQDQHq1ZBei5YmUHGs/uBxo0qJXkUDcPWYe/0y6Oh2K7LWIej8f5vD8WCeuPZkXcn7Fi2IcB5zmfD1gyTiIFvFFit/tkIzNtmOm0T8AVMAPiE2tb1axAZPkmZE6pkLot2Sali5RewbrT5A/0kQIUOROVrFPaSz085wLTmI8mRTEfzkfJNIkZiOE0HkLBcpbEo6lzNywvvbveaE/Emu1Bihem2QW0rMwEgvd4C9HXXMkWyWDRAvS777V7fe34UpZCQU0XHz72aMsUCtKAoovtk6uXKrpkOZToeimhFPoLEjeb1p4NVFgzA5mXvLe/DcG34ZLchUtsigWVxHGPwtpALRD9omClhh6tWI30GrWhC6M6NGCrxHVdbg4eS1kbTEut71rLvxFAMondx3oXgDQ5eI/DMQtt9ebighl2g/m56VRw5csGhaZ9gQQWvivN+bHNO1y3Rja1D3FtDdFN2VX1lS8PPSTYyxgt2PVMQGvZWvyeXHGzbB7e7UFeytpVJhAtG87Kw4kZo2TeGQtnS6GECvNkFYpC1vdZGzSKz+JNFd2XeIiKEsdGgJb3dcS4xR1hbVl0ifYLZ75jSloSv2MaDN71rCbPS6b1IxWsYfZXZ5F4YoFC5qrgSpA5Wdhgp8UzfNQK9hS9zWL+l36t4Tl3enqS1icnZxzrr4lFfHrmKBBLgXQaWROzBFKIzFma/E/gJiI3LgGpOm2IAuxvTRhxuoyIzXht1UfqrsrxS2rSFIUGQ/IN+TEhsiY/K9Uo8ivKsLSPuAFfOAdmxWRpCZPGqUCToCrStQisVQjVxqQ0SilhBc7eHp4NhzXDSYAFolFELxtlsAmc+EneO0bY5ft7UBHvFIrCRM7RdtHxwqf+ZHMFZocs1nia1sFcwwP5xUoAdQ63soIf3qADdk8z3HYHUe52u154vY3g2WWQPM6+36pHr7ft9tyv0yzZg97tPt/kr95PL4C030/v9pieYgz7STS8c+MixZPldBFuyG8Xx5vpay2m0feV9L9aSQ74QfT5+DmF8fmjoI5yPgp/nSWz6SiZjLPa/k/I4vCNwmEIxr7mPx8D/5fi1rmQ997ldXPxAtT7ubh1avgyi/2r+6nt7XEsufIXYTDGX20wZt/SYAQa3/xk/Nc8fPwHwXqeo+UMAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=28822bd293209790aed3703efaba1056"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus Tenant User Approval and Account Creation">9c822bd293209790aed3703efaba100a</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>07c8ce8d-2544-4b91-a268-6c010c4070f6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 16:48:51</sys_created_on>
+        <sys_id>6b2f76a393e857d0aed3703efaba10da</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-20 20:45:48</sys_updated_on>
+        <ui_id>720873dc-8d44-4459-821d-ec89ec61d7ea</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YTW/bOBD9K4bOjpeyPiz7FsQI0GI3BfLRSxwIFEklLGjKFak0XsP/fYciZSl24joL95CmlwQczlBvnt4jRd+uPE69iTdK8iEbj4co8xEKEEoigpKAZcEoHgWYIK/vSTxnkFkyUpQUxo9YVCawWp2VDGtGU39AqrJkUq/XME+5Wgi8/OrSIEIeuKAw701u7/reApewomalN1ltTR0KSeCMCUi9bDBtY9TLhRnTglRzwJXyJvi3q5y6md6nKcxAkYGD+h570kxSBjhyLBTre3MsKdZFufQmuqwgAD3TL1IsNxkPXGrb5xw/Kf4vPDgYmrycQWPEcbAZpo4fG86nWOMrWJnoqtzQVXDClKWEshxXQp91Yzbhy0LzQtoSjTPRVBeimssLS4i3WaDzOioFINjC9GmQ27byq4fix2UD8pzLmhHXoigIFpsR1rrkWaUNnJXHBKspnuPFgsv7dFEWj7wuBijzwb2AwSAXxQ94puL3coCJwT0AVvHgHOLTOvwVl9w08Q8sA8XrvqeW6kxgpdpWgMP0e2WQ2MZcC2nNgqXA1JGSL/QpPOWROczrvpN7RvZqi7RSssu1an9K/WQU+nGUSvZUqRS5/yAXDBCA03JX+xcmpXddp/RubMrbzHAA4MYM1w7xVgPOCvUwreeeO6Eu613YCWcEf78RXKR1gpXQC0ZI0Dsygmvr3TvhZyZgYRxE8GeUB8gf+ihhcZKQMcIkieMoDFoNAQLoAYsUXrWCtVs7HGGfPwBGI+1Th6N32eB4FaCTu4IXI++3pH7VBJ3Mh2+U+esbvh9/JKFX/HqLZRvZ4fnXOMI87kby7xX7ZHQUD7N4jBJ6QnOUnYRJEJ1gwtAJi/2IRTQmkR/8Ahchf9/OTJMXRJpzJrpfUObQSJXGulK7fno++TZrHYBtx1rnDtxroJ2x6uFL50hdv3WOHM9gCULvyWEf6ZuK7BUb6xwn34qqlC/44AiHyQEgGsV/tii2Bb8N7v/oPfij999f72G0V2qdT/DNHkoKSblBrDqqtzsvU5fsGyNancrlze1qZXZ8TgZshEgY5/k4GIf+yEeY0WCEAngPGfZROFqv73Zdc4QV3+a6A6jYXNUrwdTPqHGea7/qXFHXd+23oJt03guPdXl/Z9b7KLcWsldr+bjVFq2AIKy7t/fVzLOwZ95k5slCspnXn3kmKzXiqsOQAeA2E3VstbbjqsSu3O8M21qKl6rOVOSBUVBmHX0WSWsruPgxfig7gJHGfdOK9aaWkl2SmitTg9OywndOvCuXUK/01zXvnnzR0U6+8I/5jnFBSptN1BxrsPcd0ZF3/wEpZdsqPRYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6b2f76a393e857d0aed3703efaba10da"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
         <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
         <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
@@ -747,16 +849,16 @@
         <display_text/>
         <flow display_value="Nexus Tenant User Approval and Account Creation">9c822bd293209790aed3703efaba100a</flow>
         <generation_source/>
-        <order>3</order>
+        <order>6</order>
         <parent_ui_id>53b9d223-2eef-4273-83ac-22d293de6eea</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 22:10:48</sys_created_on>
         <sys_id>a0822bd293209790aed3703efaba1055</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:48</sys_updated_on>
+        <sys_updated_on>2026-11-20 20:45:48</sys_updated_on>
         <ui_id>f0c055b9-5d1a-48f0-8af3-e2ccbc92a151</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+VUQW7bMBD8SsCzIEhRaiS+FQ58ShOgSX1JU2ElrmwCFKWSlBPX0N+7pCjbSGK4BXoJ6pM5O7ucWY30uGWCsymbcEyurtJJmaVZdp4k55cXaTHJivScZ4BpwSKmoEZirkF2aOjs/xBQCW1s7qrfuyTJ+HY70wgWeZ7GZac1KhvvOX3/Q8JJ/o5CdKxByONUXyZaZ1CfmOooYajZmJw31KqO0/ecvie/XJhWwmbxn9kuV0JyKrDp41PEWtA0yaJm0+2r0p/mSEKBkqhzgZKbd4JlN607W6xp3xbzIWgDfhOaH0LxbBGKjeZOVBoxfLGoOJKaCqTBiNWgONhGb9jU6o4AsszvlNzsGCuhLA1ljvtixC+6Pp0k/ufYFZLJEgfG7piHQAxwdQ0W7ml+aTsdqOWqESVZ8uvhWEEn7ewQGwh3rRWNGlosFHLsbmRXq9thOWw3YMwfIfRgc46tc+v0D+aq+1Xz/HUUORfK7yUYlU0JcncCa7UoOuvkbBlKrGlOXkPbCrXMW92shW8mKXW8lHSIK9k8051GLFUMpdMd024hnhN+7eEFaOFMfKEx1NxHjAI1o2SbvRXaYf6zc0oGY8FC7rfgV+Aj7ZtLLVr7ma5aYxDeR+NHK8Xk09Gw4cU+Wwcz9x8uF3T3brx9t78N6F9G/7SaMfoP/im/r25M/2vs5rD37HYohNQn/yr1lx8p78HGhw/8sZg//QbQNN5cnQcAAA==</values>
@@ -771,23 +873,23 @@
         <display_text/>
         <flow display_value="Nexus Tenant User Approval and Account Creation">9c822bd293209790aed3703efaba100a</flow>
         <generation_source/>
-        <order>1</order>
-        <parent_ui_id/>
+        <order>2</order>
+        <parent_ui_id>04ca034f-d304-455f-96e0-cc592f0bc414</parent_ui_id>
         <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-11-16 22:10:48</sys_created_on>
-        <sys_id>a4822bd293209790aed3703efaba1053</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_created_on>2026-11-20 16:48:51</sys_created_on>
+        <sys_id>ef2f76a393e857d0aed3703efaba10d9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:48</sys_updated_on>
-        <ui_id>48b64e88-130d-4482-9221-e1a709b9c761</ui_id>
+        <sys_updated_on>2026-11-20 20:45:48</sys_updated_on>
+        <ui_id>d49da021-a0eb-4e41-aab4-d37cc21c2233</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1X227bOBD9FUPPjpeyrs5bECNAF7spkEtfgkCgyFHCgpZckWrjNfzvO5QoS7VTx946QLLISxzO8HLm8ByKvFs6gjunDvihF+CfKPOIO3ZJDGEcswmhLA7DwPecoZPTGWBPOp+XxXcqkxKoKnJMYKMyGfyXCzWXdPGli7BHIXkJuXN6dz905rTEWTSUzulyI7UvDElTkNj1zOIYXLU4fglQL+YmoXQp8gfb/stOc90Gi5IbWOOhA08acg6IJ6NSwdCZ0ZxTXZSLdQSn5p9z2QUeRa6bgmf0SYl/cD03JKZjBlgis2ysm4llqglnU6opIqmYrso1cYVgoBpyOGS0kvq8H2s6fJ5rgUXWQzRNZTu6kNUsv2wYcdYT9DamUggC5qZSA93WkV0/Fj+uWpQXIq9JsUlZMCrXLaqRurTSBs/SqcTNBstNZItnkDDDFZMZ7hNGErNZol4FQc9GDxIbo0wWPxCdEg/5iDJT4Qh3gI4uMD6tw19oKUy5f+M0ONgsd5uLbxV8MjoKx2k4ITE/4RlJT/zYC04oA3ICoRtAwEMWuJ6zGjpqoc4lVaojCnco+VaZMhvaLEFJw7EZwkox12cI6jtYLlZD6yLiZmOYTMYkdQnxCIkDRmIPUi8KI4/y+BmRZgIk75kIt6VMlKa6Utt++jl5mLX2wLZlrQsL7legrbHqZlJ3+tlc9fjBZZM4usFiQt6Tw3Dx3zHY6/jmcA80FLxgBLZTbND7nHwtqjJ/xgdH+JjsAaJV/J8Nik3Bb4L7L3r3PvT+/9d7FO+SGiOdpEpgKIye0JfLc9x8DTxxR6wqkSa9Wh1B/XtAatV/1WLaxGj1zgtW1Xsh+IbgpzYz+DTtFE92K77RxT6C98Yfcn+TcmfBLm1lk05KvEKSUN1HPtlfXr/V9rSCwbQBsA2pfRiwR+CVbMKJFlvn+rXtUM/0x43on+/B0c53/z2d7r/7Xni9Z0DSXlONmtGUr3DP93fqD3piW1+ZWZFzYSpQPSs0F21QV/AVmFZn+eL2brk0F3zBRhAR5odZNvEmvhu5hAL3IuLhxqTUJX60Wt1vW+kIMx5mxT2oWH9m0EHqJWqsJbtHvB3Ut2P39LdJa0X/WB+ed3bTeptePL7tUrbzSsM6bTVsdkZ7Stw48t0wSHJ4qlRC7C+KheLq5l297aVL02VwU3cZ3DZdDjPHHoBbc9xYxBsFWDvUzedeHPWwjReHe+AXqfHFszb4MMGbMcH9v1Kph7yrFQAA</values>
+        <values>H4sIAAAAAAAA/+1YXW/iOBT9K8jPlHUISQNvVVGlGe12pH7MS6ki4zitR8ZhYrtTFvHf9zp2SAqUoSvmodN5Afn6Xufcwzl2zN0S8QyN0GmS99lw2MfTAOMQ4ySiOAnZNDyNT0NCMeoiSWYMMktGizKD8RMRxgaWy/OSEc2yNOhRU5ZM6tUK5jOu5oIsvvo0iNBHLjKYR6O7+y6akxJW1KxEo+XG1KGQBJkyAalXNaZNjHoxt+OsoGYGuFJeB//2lWM/0/k0hhkosnBwF7FnzWTGAEdOhGJdNCMyI7ooF2ikSwMB6Dn7IsVinfHIpXZ9zsiz4v/Cg8O+zcsZNEY9B+th6vlx4XxMNLmGlak25ZquglOmHCUZy4kR+rwdcwlf5poX0pVoMhV1dSHMTF46QtB6gdbPYRSAYHPbp0Xu2sqvH4sfVzXICy4rRnyLoqBErEdE65JPjbZwlogJVlE8I/M5lw/pvCyeeFUMUGa9BwGDXi6KH/BMxR9kj1CLuweskt4FxMdV+CspuW3iH1gGilddpBbqXBClmlaAw/S7sUhcY76FtGLBUWDraMnn+gye8sQ85lXXy31K92qLNlJyyzVqf06D5HQQxFEq2bNRKfbfIBcCEIDTclv7lzalc1OldG5dytvMcADg2gw3HvFGA94K1TCt5l46oSrrXLoJb4RgvxF8pHGCk9AOIyT4HRnBt/XunfAzE7BBHEbwcZqHOOgHOGFxktAhJjSJ42gQNhoCBNADESn81ArWbuxwhH3+ABi1tM88js5VjeNVgF7uCn4Y+bAh9es66GXef6PMX9/wg/gjCd3wmw2WXWSL51/jCPu4W8m/G/bJ6ijuT+MhTrKTLMfTk0ESRieEMnzC4iBiURbTKAh/gYtwsG9nzpIdIs05E+03KHtopEoTbdS2n15Ovs1aB2DbstaFB/caaG+sarjrHKnqN86R4xkswfg9OewjvVPRvWJjrePkW2FKucMHRzhMDgBRK/6zQ7Ep+E1w/0fv4R+9//56H0R7pdZ6BV/vobSQGbeIVUv1budl6op9Y1SrM7m4vdtxp+65G4b/St2arFyt7rdtc4wl3+a7A8hYX9aNYOpn5HjXNe91vqjtvOZt0E969w2OdX1/Z+b7KPcWuldr+bDRVmaAINB8+9+qCXKwJ2g0QbKQbIK6E2SzUiuuKgwZAG49UcWWKzc2JfHlQWvY1GZkoapMRR9ZBsqsoi8iaWUFHz/GX2UHMFK7b2xYZ+wo2SapvjTVOB0rfOvMu/YJ1Up/3fD22Rcd7ewb/DHfMa5Iab2J2oMN9r4jOvL+P2mxkoQ/FgAA</values>
     </sys_hub_action_instance_v2>
-    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a4822bd293209790aed3703efaba1053"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ef2f76a393e857d0aed3703efaba10d9"/>
     <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=9c822bd293209790aed3703efaba100a"/>
-    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=9c822bd293209790aed3703efaba100a^sys_idNOT IN24822bd293209790aed3703efaba1050"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=9c822bd293209790aed3703efaba100a^sys_idNOT IN24822bd293209790aed3703efaba1050,2f2f76a393e857d0aed3703efaba10dd,e72f76a393e857d0aed3703efaba10e0"/>
     <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
         <attributes/>
         <block display_value="">16558d1293acd390aed3703efaba10b8</block>
@@ -799,20 +901,74 @@
         <flow_variables_assigned/>
         <generation_source/>
         <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
-        <order>2</order>
+        <order>5</order>
         <outputs_assigned/>
         <parent_ui_id/>
         <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 22:10:48</sys_created_on>
         <sys_id>24822bd293209790aed3703efaba1050</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope/>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:48</sys_updated_on>
+        <sys_updated_on>2026-11-29 22:45:16</sys_updated_on>
         <ui_id>53b9d223-2eef-4273-83ac-22d293de6eea</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1VXW/TMBT9K8jPUZQ0a8X6NnWahARMYtNeYLJubKe1cOzgj3Yh6n/nOh9tRSvBgEfe4uN7j8+5Pkk6YoJvgneP5sY5udZk+fk5IVJHDJ87oqEWZEmY0Vx6aTRJyBZUiFjXrawALzjNUxasFdqnwQlLnQcf3H7/JWRZwaFprNkKjp1cukZB+/THBGwjFce6QWYDFtV5Ycmy+2lLcuS/hnk1z7M5K2aLYpZls7dXebkoynzGCxBXCyRUUAqFpasTfxcs+7aJkPNW6vW4fj+2PkygsTxKmWUJES9eaI6SlxUoJxJSg+bgjW3J0tuAABrn91q1h4qN1B7ZSKx9cfK7iExZFisrgb6YGHYPSzpOc4CrW/CAUgLzwY6lbGMkE26YCBcVBOVXp9hQcN/0LvsWD6Wauo0Ktf44DIMcCKbLQwTvinLRRKdR+2iketiY3adJ5Z3U/VTGTWUYqMMKPM6uDD7q6YhQokYiWuOF40RpvHXZN6OWOl0rXKSVMjs8NGY1BRaFpzhYSO8Qv+3hJ7AyuviANNiMWXDUMSubyVt/ONknxLVupcC5o0ccLv0WosLB8eiNDuOJLT3RDR68FaONfXL+ltAeOL4q59l/dZirDKr8muWXwwzFpTC/GTJ6HulJ32tynf8i1yPyW8Gez//n+q9zHWWW4CSj/fca6eKn5R8G+zkGeDj0MGwmHWp7jNi76S8RN1pMlGSn0M7Yr9HVEdv/AL7NVpxvBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4911479f93e493d0aed3703efaba102d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus Tenant User Approval and Account Creation">9c822bd293209790aed3703efaba100a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 16:48:51</sys_created_on>
+        <sys_id>2f2f76a393e857d0aed3703efaba10dd</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 22:45:15</sys_updated_on>
+        <ui_id>04ca034f-d304-455f-96e0-cc592f0bc414</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0PPxthxE9a8lZTCYFthLX3ZirmWrxsxWXL1kdQz+e+78kcSmsBW1se9WUf3Xp1zfGR3THvXeGfv9ZW14kmx5ffHiAkVMHrumIIa2ZJxrUrhhFYsYhuQPmBdtzIIDss8jbk3BpWLDT57tAEzWuJu98MnSVY6VKBcjnUjdYtIM0phGwntwzuM4mshS+oYqDdgiLFDw5bdqy1R0kmXMK/maTLn2WyRzZJk9vEiLRZZkc7KDPBiQQMlFCipdHWk+YwNrm0CZJ0R6mlcfx5b7yZQmzJQmSURwxfiXiKRqEBajFgNqgSnTcuWzngCyILyVsl2X7EWytE0FmpfrPiFYVKShMoKSRfHYXe/zEdfB7i6BgdExXPnzVjK11pwtIMjJVbgpVsdY0PBbdOr7FscFHLq1tLX6utgBtsPmF4jId4SCWyC0sB9FFLdrfX228TyRqjelXFTag5yvwJH3hXeBT4dQ4k1DcpraBpyNG+M3oi+mbjU8ZOkRVxJvaVDQ35j4IF4TMZCfEP4dQ8/gBFBxRcaQ82UBZtbbkQzaesPZ7uI2dauJFh70Ejm5s8+MBwUj9rywZ7Q0g+6ooM3OMrYRac3J++Bw/U5vQVvDnOVQJVe8vR8mCE7F+YPQ0ZPIz3xe0uu0z/kekT+Ktjz+f9c/3OuA80CrOB5/w2nceHT8o7BfgwBHg7dm82FJW73Afs0/TnCRkuJEvwY2mrzM6g6YLvft4/llYMGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">432f36a393e857d0aed3703efaba10e1</block>
+        <comment/>
+        <connected_to>04ca034f-d304-455f-96e0-cc592f0bc414</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus Tenant User Approval and Account Creation">9c822bd293209790aed3703efaba100a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-20 16:48:51</sys_created_on>
+        <sys_id>e72f76a393e857d0aed3703efaba10e0</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-29 22:45:16</sys_updated_on>
+        <ui_id>07c8ce8d-2544-4b91-a268-6c010c4070f6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
         <workflow_reference/>
     </sys_hub_flow_logic_instance_v2>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=9c822bd293209790aed3703efaba100a"/>
@@ -877,18 +1033,18 @@
         <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
         <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"e4822bd293209790aed3703efaba1076","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
         <plan_id>f42ef05e93acd390aed3703efaba105e</plan_id>
-        <snapshot>cbb75f2e93605b90aed3703efaba10ea</snapshot>
+        <snapshot>7817766293741f50aed3703efaba108e</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-16 22:10:48</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>e4822bd293209790aed3703efaba1076</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 22:10:48</sys_updated_on>
-        <trigger display_value="">24822bd293209790aed3703efaba1074</trigger>
+        <sys_updated_on>2026-11-29 22:45:17</sys_updated_on>
+        <trigger display_value="">5c172e2e93701f50aed3703efaba10b3</trigger>
     </sys_flow_trigger_plan>
     <sys_flow_subflow_plan action="delete_multiple" query="plan_id=f42ef05e93acd390aed3703efaba105e"/>
 </record_update>
