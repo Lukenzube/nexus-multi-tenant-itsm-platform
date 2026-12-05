@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_cannot_read_mtom">
+    <kb_uc_cannot_read_mtom action="INSERT_OR_UPDATE">
+        <kb_knowledge_base display_value="CityCare Hospital Knowledge Base">abd9713b93301f90aed3703efaba10c0</kb_knowledge_base>
+        <sys_class_name>kb_uc_cannot_read_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 16:42:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dc5a397b93301f90aed3703efaba1041</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CityCare Hospital Knowledge Base.Guest User</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>kb_uc_cannot_read_mtom_dc5a397b93301f90aed3703efaba1041</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 16:42:10</sys_updated_on>
+        <user_criteria display_value="Guest User">76f09af6cb1200108ad442fcf7076dbf</user_criteria>
+    </kb_uc_cannot_read_mtom>
+</record_update>

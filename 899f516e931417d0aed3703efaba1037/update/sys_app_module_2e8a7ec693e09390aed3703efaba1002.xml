@@ -19,7 +19,7 @@
         <query/>
         <report/>
         <require_confirmation>true</require_confirmation>
-        <roles>x_1874165_nexus_0.provider_admin,x_1874165_nexus_0.tenant_admin</roles>
+        <roles>x_1874165_nexus_0.provider_admin,x_1874165_nexus_0.tenant_admin,x_1874165_nexus_0.tenant_approver</roles>
         <route/>
         <screen/>
         <sys_class_name>sys_app_module</sys_class_name>
@@ -28,7 +28,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>2e8a7ec693e09390aed3703efaba1002</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Nexus Tenant User</sys_name>
         <sys_overrides/>
         <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
@@ -36,7 +36,7 @@
         <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
         <sys_update_name>sys_app_module_2e8a7ec693e09390aed3703efaba1002</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-11-16 00:42:56</sys_updated_on>
+        <sys_updated_on>2026-11-19 20:25:07</sys_updated_on>
         <timeline_page/>
         <title>Nexus Tenant User</title>
         <uncancelable>false</uncancelable>

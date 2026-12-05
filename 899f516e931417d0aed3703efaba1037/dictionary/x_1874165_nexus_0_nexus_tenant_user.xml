@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e1b3958a93ac1390aed3703efaba10b0" label="Nexus Tenant User" max_length="40" name="x_1874165_nexus_0_nexus_tenant_user" type="collection">
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="e1b3958a93ac1390aed3703efaba10b0" label="Nexus Tenant User" max_length="40" name="x_1874165_nexus_0_nexus_tenant_user" type="collection">
         <element label="Domain ID" max_length="32" name="sys_domain" type="domain_id"/>
         <element label="Email" max_length="100" name="email" type="string"/>
         <element label="First Name" mandatory="true" max_length="40" name="first_name" type="string"/>

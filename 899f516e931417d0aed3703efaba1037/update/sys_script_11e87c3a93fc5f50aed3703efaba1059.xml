@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>problem</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Nexus Auto Assign Problem Coordinator</name>
+        <order>90</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+	// Add your code here
+
+ var LOG = 'NEXUS PROBLEM AUTO ASSIGN: ';
+
+    var GROUP_NAME = 'Nexus Provider Support';
+    var USERNAME = 'nexus.support';
+    var REQUIRED_ROLE = 'problem_coordinator';
+
+    gs.info(LOG + 'Started. Operation: ' + current.operation());
+
+    // 1. Find the active Nexus Provider Support group.
+    var group = new GlideRecord('sys_user_group');
+    group.addQuery('name', GROUP_NAME);
+    group.addQuery('active', true);
+    group.setLimit(1);
+    group.query();
+
+    if (!group.next()) {
+        gs.error(LOG + 'STOP: Support group not found or inactive.');
+        return;
+    }
+
+    var groupId = group.getUniqueValue();
+
+    gs.info(LOG + 'Group found: ' + group.getDisplayValue());
+
+    // 2. Only process Problems assigned to this group.
+    if (current.getValue('assignment_group') != groupId) {
+        gs.info(LOG + 'Skipped: Different assignment group.');
+        return;
+    }
+
+    // 3. Preserve an explicit assignee unless the group
+    // changed and the assignee was not manually changed.
+    var shouldAssign = current.assigned_to.nil();
+
+    if (!shouldAssign &&
+        current.assignment_group.changes() &&
+        !current.assigned_to.changes()) {
+        shouldAssign = true;
+    }
+
+    if (!shouldAssign) {
+        gs.info(LOG + 'Skipped: Existing assignee preserved.');
+        return;
+    }
+
+    // 4. Find the active provider support user.
+    var user = new GlideRecord('sys_user');
+    user.addQuery('user_name', USERNAME);
+    user.addQuery('active', true);
+    user.setLimit(1);
+    user.query();
+
+    if (!user.next()) {
+        gs.error(LOG + 'STOP: nexus.support not found or inactive.');
+        return;
+    }
+
+    var userId = user.getUniqueValue();
+
+    gs.info(LOG + 'User found: ' + user.getDisplayValue());
+
+    // 5. Verify Problem Coordinator role.
+    var role = new GlideRecord('sys_user_role');
+    role.addQuery('name', REQUIRED_ROLE);
+    role.setLimit(1);
+    role.query();
+
+    if (!role.next()) {
+        gs.error(LOG + 'STOP: problem_coordinator role not found.');
+        return;
+    }
+
+    var userRole = new GlideRecord('sys_user_has_role');
+    userRole.addQuery('user', userId);
+    userRole.addQuery('role', role.getUniqueValue());
+    userRole.setLimit(1);
+    userRole.query();
+
+    if (!userRole.hasNext()) {
+        gs.error(LOG + 'STOP: User lacks problem_coordinator role.');
+        return;
+    }
+
+    // 6. Verify group membership.
+    var membership = new GlideRecord('sys_user_grmember');
+    membership.addQuery('user', userId);
+    membership.addQuery('group', groupId);
+    membership.setLimit(1);
+    membership.query();
+
+    if (!membership.hasNext()) {
+        gs.error(LOG + 'STOP: User is not a group member.');
+        return;
+    }
+
+    // 7. Set Assigned to without changing tenant domain.
+    current.setValue('assigned_to', userId);
+
+    gs.info(LOG + 'SUCCESS: Assigned to set to ' +
+        user.getDisplayValue() +
+        ' | Problem: ' + current.getValue('number') +
+        ' | Domain: ' + current.getDisplayValue('sys_domain'));
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 09:25:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>11e87c3a93fc5f50aed3703efaba1059</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Nexus Auto Assign Problem Coordinator</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_script_11e87c3a93fc5f50aed3703efaba1059</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 10:42:58</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=11e87c3a93fc5f50aed3703efaba1059"/>
+</record_update>

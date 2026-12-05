@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="53f9196a93d017d0aed3703efaba10ea" table="user_criteria">
+    <user_criteria action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <company/>
+        <department/>
+        <group/>
+        <location/>
+        <match_all>false</match_all>
+        <name>CityCare Knowledge Contributors</name>
+        <role/>
+        <script/>
+        <script_result_type/>
+        <short_description>Allows authorised CityCare administrators and approvers to contribute knowledge articles</short_description>
+        <sys_class_name>user_criteria</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 16:56:53</sys_created_on>
+        <sys_domain>53f9196a93d017d0aed3703efaba10ea</sys_domain>
+        <sys_domain_path>!!!/!!$/!!$/</sys_domain_path>
+        <sys_id>bd1d793393701f90aed3703efaba10ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CityCare Knowledge Contributors</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>user_criteria_bd1d793393701f90aed3703efaba10ec</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 16:56:53</sys_updated_on>
+        <user>295242a19320db50aed3703efaba103c,5ad35e2e937cdb50aed3703efaba10ac</user>
+    </user_criteria>
+    <sys_translated_text action="delete_multiple" query="documentkey=bd1d793393701f90aed3703efaba10ec"/>
+</record_update>

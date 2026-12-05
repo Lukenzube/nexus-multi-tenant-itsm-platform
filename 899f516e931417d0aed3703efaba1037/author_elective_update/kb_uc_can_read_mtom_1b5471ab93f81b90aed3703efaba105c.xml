@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_can_read_mtom">
+    <kb_uc_can_read_mtom action="DELETE">
+        <kb_knowledge_base display_value="ABC Bank Knowledge Base">2e2b61a393b41b90aed3703efaba10d7</kb_knowledge_base>
+        <sys_class_name>kb_uc_can_read_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 21:37:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1b5471ab93f81b90aed3703efaba105c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ABC Bank Knowledge Base.Any User</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>kb_uc_can_read_mtom_1b5471ab93f81b90aed3703efaba105c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 21:37:40</sys_updated_on>
+        <user_criteria display_value="Any User">fb1166d64fff0200086eeed18110c7ab</user_criteria>
+    </kb_uc_can_read_mtom>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</application>
+        <file_path/>
+        <instance_id>ad855feaeb0ec35056eafddacad0cdd6</instance_id>
+        <instance_name>dev438902</instance_name>
+        <name>kb_uc_can_read_mtom_1b5471ab93f81b90aed3703efaba105c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_can_read_mtom"><kb_uc_can_read_mtom action="INSERT_OR_UPDATE"><kb_knowledge_base display_value="ABC Bank Knowledge Base">2e2b61a393b41b90aed3703efaba10d7</kb_knowledge_base><sys_class_name>kb_uc_can_read_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-02 21:37:40</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1b5471ab93f81b90aed3703efaba105c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ABC Bank Knowledge Base.Any User</sys_name><sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package><sys_policy/><sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope><sys_update_name>kb_uc_can_read_mtom_1b5471ab93f81b90aed3703efaba105c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-02 21:37:40</sys_updated_on><user_criteria display_value="Any User">fb1166d64fff0200086eeed18110c7ab</user_criteria></kb_uc_can_read_mtom></record_update>]]></payload>
+        <payload_hash>677593506</payload_hash>
+        <record_name>ABC Bank Knowledge Base.Any User</record_name>
+        <reverted_from/>
+        <source>6ce3d25f93d01310aed3703efaba10ce</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 21:37:40</sys_created_on>
+        <sys_id>1f5471ab93f81b90aed3703efaba1060</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a238b11c2c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 21:37:40</sys_updated_on>
+        <type>Who Can Read Knowledge Base</type>
+        <update_guid>9b5471ab39f81b903ab8e510dd84595f</update_guid>
+        <update_guid_history>9b5471ab39f81b903ab8e510dd84595f:677593506</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="ABC Bank Knowledge Base.Any User">c62cb9a3937c1b90aed3703efaba10e8</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 22:11:43</sys_created_on>
+        <sys_db_object display_value="" name="kb_uc_can_read_mtom">kb_uc_can_read_mtom</sys_db_object>
+        <sys_id>1769a2af7b8743b685c52fca3b783ae4</sys_id>
+        <sys_metadata>1b5471ab93f81b90aed3703efaba105c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ABC Bank Knowledge Base.Any User</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_scope_delete display_value="">0b61bb15230d4f3e81e163ff05195844</sys_scope_delete>
+        <sys_update_name>kb_uc_can_read_mtom_1b5471ab93f81b90aed3703efaba105c</sys_update_name>
+        <sys_update_version display_value="kb_uc_can_read_mtom_1b5471ab93f81b90aed3703efaba105c">1f5471ab93f81b90aed3703efaba1060</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 22:11:43</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

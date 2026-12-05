@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_can_read_mtom">
+    <kb_uc_can_read_mtom action="DELETE">
+        <kb_knowledge_base display_value="Nexus Provider Knowledge Base">b8ade067937cd790aed3703efaba1055</kb_knowledge_base>
+        <sys_class_name>kb_uc_can_read_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 16:37:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1abf6ceb937cd790aed3703efaba1077</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Nexus Provider Knowledge Base.Any User</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>kb_uc_can_read_mtom_1abf6ceb937cd790aed3703efaba1077</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 16:37:46</sys_updated_on>
+        <user_criteria display_value="Any User">fb1166d64fff0200086eeed18110c7ab</user_criteria>
+    </kb_uc_can_read_mtom>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</application>
+        <file_path/>
+        <instance_id>ad855feaeb0ec35056eafddacad0cdd6</instance_id>
+        <instance_name>dev438902</instance_name>
+        <name>kb_uc_can_read_mtom_1abf6ceb937cd790aed3703efaba1077</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_uc_can_read_mtom"><kb_uc_can_read_mtom action="INSERT_OR_UPDATE"><kb_knowledge_base display_value="Nexus Provider Knowledge Base">b8ade067937cd790aed3703efaba1055</kb_knowledge_base><sys_class_name>kb_uc_can_read_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-02 16:37:46</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1abf6ceb937cd790aed3703efaba1077</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Nexus Provider Knowledge Base.Any User</sys_name><sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package><sys_policy/><sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope><sys_update_name>kb_uc_can_read_mtom_1abf6ceb937cd790aed3703efaba1077</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-02 16:37:46</sys_updated_on><user_criteria display_value="Any User">fb1166d64fff0200086eeed18110c7ab</user_criteria></kb_uc_can_read_mtom></record_update>]]></payload>
+        <payload_hash>331136756</payload_hash>
+        <record_name>Nexus Provider Knowledge Base.Any User</record_name>
+        <reverted_from/>
+        <source>6ce3d25f93d01310aed3703efaba10ce</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 16:37:46</sys_created_on>
+        <sys_id>1abf6ceb937cd790aed3703efaba107c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2379e8ad50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 16:37:46</sys_updated_on>
+        <type>Who Can Read Knowledge Base</type>
+        <update_guid>96bf6ceb777cd7908bb8a9f94ca0357b</update_guid>
+        <update_guid_history>96bf6ceb777cd7908bb8a9f94ca0357b:331136756</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Nexus Provider Knowledge Base.Any User">c76dc9eb93f01b90aed3703efaba1074</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 18:47:32</sys_created_on>
+        <sys_db_object display_value="" name="kb_uc_can_read_mtom">kb_uc_can_read_mtom</sys_db_object>
+        <sys_id>2c00924640c5410587ab5df64db1bdd9</sys_id>
+        <sys_metadata>1abf6ceb937cd790aed3703efaba1077</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Nexus Provider Knowledge Base.Any User</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_scope_delete display_value="">0b61bb15230d4f3e81e163ff05195844</sys_scope_delete>
+        <sys_update_name>kb_uc_can_read_mtom_1abf6ceb937cd790aed3703efaba1077</sys_update_name>
+        <sys_update_version display_value="kb_uc_can_read_mtom_1abf6ceb937cd790aed3703efaba1077">1abf6ceb937cd790aed3703efaba107c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 18:47:32</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

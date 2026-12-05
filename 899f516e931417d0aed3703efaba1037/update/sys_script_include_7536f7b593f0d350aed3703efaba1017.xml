@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1874165_nexus_0.NexusIncidentResolutionGuard</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>NexusIncidentResolutionGuard</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var NexusIncidentResolutionGuard = Class.create();
+NexusIncidentResolutionGuard.prototype = {
+    initialize: function() {},
+
+shouldBlockResolution: function(current) {
+
+        var isTenantEmployee = gs.hasRole(
+            'x_1874165_nexus_0.tenant_employee'
+        );
+
+        var isProviderSupport = gs.hasRole(
+            'x_1874165_nexus_0.provider_support_agent'
+        );
+
+        var resolvingIncident =
+            current.incident_state.changesTo(6) ||
+            current.state.changesTo(6);
+
+        if (isTenantEmployee && !isProviderSupport && resolvingIncident) {
+            gs.addErrorMessage(
+                'Tenant employees cannot resolve incidents. Please contact Nexus Provider Support.'
+            );
+
+            return true;
+        }
+
+        return false;
+    },
+
+    type: 'NexusIncidentResolutionGuard'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-27 20:38:23</sys_created_on>
+        <sys_id>7536f7b593f0d350aed3703efaba1017</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>NexusIncidentResolutionGuard</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_script_include_7536f7b593f0d350aed3703efaba1017</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-27 20:38:23</sys_updated_on>
+    </sys_script_include>
+</record_update>

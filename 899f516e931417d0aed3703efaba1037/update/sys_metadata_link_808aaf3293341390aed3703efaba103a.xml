@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>c88aaf3293341390aed3703efaba1035</documentkey>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_question">
+    <sys_decision_question action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>d428677a93f01390aed3703efaba10ad</answer>
+        <condition table="var__m_sys_decision_input_b4461bfe93fcdf50aed3703efaba1028">change_request.type=normal^EQ<item display_value="Normal" endquery="false" field="change_request.type" goto="false" newquery="false" operator="=" or="false" value="normal"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <decision_table display_value="Nexus Normal Change Approval Policy">b4461bfe93fcdf50aed3703efaba1028</decision_table>
+        <default_answer>false</default_answer>
+        <input_table>var__m_sys_decision_input_b4461bfe93fcdf50aed3703efaba1028</input_table>
+        <label>Nexus Normal Change Approval Policy_100</label>
+        <marked_for_deletion>false</marked_for_deletion>
+        <order>100</order>
+        <sys_class_name>sys_decision_question</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 22:18:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c88aaf3293341390aed3703efaba1035</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Nexus Normal Change Approval Policy_100</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_decision_question_c88aaf3293341390aed3703efaba1035</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 22:18:22</sys_updated_on>
+    </sys_decision_question>
+</record_update>
+]]></payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 22:18:22</sys_created_on>
+        <sys_id>808aaf3293341390aed3703efaba103a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Nexus Normal Change Approval Policy_100</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_metadata_link_808aaf3293341390aed3703efaba103a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 22:18:22</sys_updated_on>
+        <tablename>sys_decision_question</tablename>
+    </sys_metadata_link>
+</record_update>
