@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="DELETE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description>Assert the following:
+The following fields are mandatory: Assigned to
+With a failure timeout of 5 Seconds</description>
+        <display_name>Field State Validation</display_name>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>3</order>
+        <step_config display_value="Field State Validation">1dfece935332120028bc29cac2dc3478</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:30:37</sys_created_on>
+        <sys_id>aa6e18ed93495314aed3703efaba1066</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Field State Validation</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_atf_step_aa6e18ed93495314aed3703efaba1066</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:30:37</sys_updated_on>
+        <table>problem</table>
+        <test display_value="Nexus - Problem Assignment Group Mandatory Validation">751b94e193495314aed3703efaba1070</test>
+        <timeout>1970-01-01 00:00:05</timeout>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="DELETE" query="document_key=aa6e18ed93495314aed3703efaba1066"/>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>aa6e18ed93495314aed3703efaba1066</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:30:37</sys_created_on>
+        <sys_id>278ed8ed93495314aed3703efaba10ac</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:30:37</sys_updated_on>
+        <value/>
+        <variable display_value="Visible">0cd9df135320220002c6435723dc3426</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>aa6e18ed93495314aed3703efaba1066</document_key>
+        <order>310</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:30:37</sys_created_on>
+        <sys_id>2b8ed8ed93495314aed3703efaba10ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:30:37</sys_updated_on>
+        <value/>
+        <variable display_value="Not read only">e63a97535320220002c6435723dc34b8</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>aa6e18ed93495314aed3703efaba1066</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:30:37</sys_created_on>
+        <sys_id>6b8ed8ed93495314aed3703efaba10ac</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:30:37</sys_updated_on>
+        <value/>
+        <variable display_value="Read only">592a17535320220002c6435723dc34d7</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>aa6e18ed93495314aed3703efaba1066</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:30:37</sys_created_on>
+        <sys_id>6f8ed8ed93495314aed3703efaba10ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:30:37</sys_updated_on>
+        <value>assigned_to</value>
+        <variable display_value="Mandatory">6e5a1b535320220002c6435723dc3498</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>aa6e18ed93495314aed3703efaba1066</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:30:37</sys_created_on>
+        <sys_id>a38ed8ed93495314aed3703efaba10ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:30:37</sys_updated_on>
+        <value>problem</value>
+        <variable display_value="Table">80f953535320220002c6435723dc340f</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>aa6e18ed93495314aed3703efaba1066</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:30:37</sys_created_on>
+        <sys_id>af8ed8ed93495314aed3703efaba10ab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:30:37</sys_updated_on>
+        <value>standard_ui</value>
+        <variable display_value="Form UI">b1fefcde73633300b19898b8caf6a7af</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>aa6e18ed93495314aed3703efaba1066</document_key>
+        <order>210</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:30:37</sys_created_on>
+        <sys_id>af8ed8ed93495314aed3703efaba10ac</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:30:37</sys_updated_on>
+        <value/>
+        <variable display_value="Not visible">e81ad3535320220002c6435723dc340c</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>sys_atf_step</document>
+        <document_key>aa6e18ed93495314aed3703efaba1066</document_key>
+        <order>410</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:30:37</sys_created_on>
+        <sys_id>e38ed8ed93495314aed3703efaba10ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:30:37</sys_updated_on>
+        <value/>
+        <variable display_value="Not mandatory">787a9b535320220002c6435723dc3455</variable>
+    </sys_variable_value>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</application>
+        <file_path/>
+        <instance_id>ad855feaeb0ec35056eafddacad0cdd6</instance_id>
+        <instance_name>dev438902</instance_name>
+        <name>sys_atf_step_aa6e18ed93495314aed3703efaba1066</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step"><sys_atf_step action="INSERT_OR_UPDATE"><active>true</active><callable_outputs/><copied_from/><description>Assert the following:
+The following fields are mandatory: Assigned to
+With a failure timeout of 5 Seconds</description><display_name>Field State Validation</display_name><inputs/><mugshots_cache_json/><notes/><order>3</order><step_config display_value="Field State Validation">1dfece935332120028bc29cac2dc3478</step_config><sys_class_name>sys_atf_step</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 20:30:37</sys_created_on><sys_id>aa6e18ed93495314aed3703efaba1066</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Field State Validation</sys_name><sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package><sys_policy/><sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope><sys_update_name>sys_atf_step_aa6e18ed93495314aed3703efaba1066</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 20:30:37</sys_updated_on><table>problem</table><test display_value="Nexus - Problem Assignment Group Mandatory Validation">751b94e193495314aed3703efaba1070</test><timeout>1970-01-01 00:00:05</timeout><warning_message/></sys_atf_step><sys_variable_value action="delete_multiple" query="document_key=aa6e18ed93495314aed3703efaba1066"/><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>aa6e18ed93495314aed3703efaba1066</document_key><order>200</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 20:30:37</sys_created_on><sys_id>278ed8ed93495314aed3703efaba10ac</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 20:30:37</sys_updated_on><value/><variable display_value="Visible">0cd9df135320220002c6435723dc3426</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>aa6e18ed93495314aed3703efaba1066</document_key><order>310</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 20:30:37</sys_created_on><sys_id>2b8ed8ed93495314aed3703efaba10ad</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 20:30:37</sys_updated_on><value/><variable display_value="Not read only">e63a97535320220002c6435723dc34b8</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>aa6e18ed93495314aed3703efaba1066</document_key><order>300</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 20:30:37</sys_created_on><sys_id>6b8ed8ed93495314aed3703efaba10ac</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 20:30:37</sys_updated_on><value/><variable display_value="Read only">592a17535320220002c6435723dc34d7</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>aa6e18ed93495314aed3703efaba1066</document_key><order>400</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 20:30:37</sys_created_on><sys_id>6f8ed8ed93495314aed3703efaba10ad</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 20:30:37</sys_updated_on><value>assigned_to</value><variable display_value="Mandatory">6e5a1b535320220002c6435723dc3498</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>aa6e18ed93495314aed3703efaba1066</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 20:30:37</sys_created_on><sys_id>a38ed8ed93495314aed3703efaba10ae</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 20:30:37</sys_updated_on><value>problem</value><variable display_value="Table">80f953535320220002c6435723dc340f</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>aa6e18ed93495314aed3703efaba1066</document_key><order>50</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 20:30:37</sys_created_on><sys_id>af8ed8ed93495314aed3703efaba10ab</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 20:30:37</sys_updated_on><value>standard_ui</value><variable display_value="Form UI">b1fefcde73633300b19898b8caf6a7af</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>aa6e18ed93495314aed3703efaba1066</document_key><order>210</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 20:30:37</sys_created_on><sys_id>af8ed8ed93495314aed3703efaba10ac</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 20:30:37</sys_updated_on><value/><variable display_value="Not visible">e81ad3535320220002c6435723dc340c</variable></sys_variable_value><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_atf_step</document><document_key>aa6e18ed93495314aed3703efaba1066</document_key><order>410</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-08 20:30:37</sys_created_on><sys_id>e38ed8ed93495314aed3703efaba10ad</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-08 20:30:37</sys_updated_on><value/><variable display_value="Not mandatory">787a9b535320220002c6435723dc3455</variable></sys_variable_value></record_update>]]></payload>
+        <payload_hash>-2026022826</payload_hash>
+        <record_name>Field State Validation</record_name>
+        <reverted_from/>
+        <source>6ce3d25f93d01310aed3703efaba10ce</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:30:37</sys_created_on>
+        <sys_id>af8ed8ed93495314aed3703efaba10b2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a25759e10e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:30:37</sys_updated_on>
+        <type>Test Step</type>
+        <update_guid>6f8ed8ed1549531424f49a1275c978b1</update_guid>
+        <update_guid_history>6f8ed8ed1549531424f49a1275c978b1:-2026022826</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:39:15</sys_created_on>
+        <sys_db_object display_value="" name="sys_atf_step">sys_atf_step</sys_db_object>
+        <sys_id>02d6b938fe904a888014f2ca69277604</sys_id>
+        <sys_metadata>aa6e18ed93495314aed3703efaba1066</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Field State Validation</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_scope_delete display_value="">0b61bb15230d4f3e81e163ff05195844</sys_scope_delete>
+        <sys_update_name>sys_atf_step_aa6e18ed93495314aed3703efaba1066</sys_update_name>
+        <sys_update_version display_value="sys_atf_step_aa6e18ed93495314aed3703efaba1066">af8ed8ed93495314aed3703efaba10b2</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:39:15</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

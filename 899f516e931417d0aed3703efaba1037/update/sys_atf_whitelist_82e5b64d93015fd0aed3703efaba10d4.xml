@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_whitelist">
+    <sys_atf_whitelist action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>This client error occurred on the page in Chrome 158.0.0.0</description>
+        <error_location>client_error</error_location>
+        <error_message>TypeError: Option is not a constructor
+    at klass._getSelectedIndex (https://dev438902.service-now</error_message>
+        <report_level>warning</report_level>
+        <sys_class_name>sys_atf_whitelist</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 18:14:56</sys_created_on>
+        <sys_id>82e5b64d93015fd0aed3703efaba10d4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>TypeError: Option is not a constructor
+    at klass._getSelectedIndex (https://dev438902.service-now</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_atf_whitelist_82e5b64d93015fd0aed3703efaba10d4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 18:16:08</sys_updated_on>
+        <test display_value="Nexus - Tenant User Approval Workflow">6158920d93891fd0aed3703efaba10bc</test>
+    </sys_atf_whitelist>
+</record_update>

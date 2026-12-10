@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description>Answer the questions on the form as follows:
+Which software do you need access to? = Microsoft 365
+and Why do you need this software? = ATF test – validate business software access request submission
+and When do you need access = 2026-12-15
+and What type of access do you need? = Permanent Access</description>
+        <display_name>Set Variable Values</display_name>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>2</order>
+        <step_config display_value="Set Variable Values">323ca6e1c3b2220076173b0ac3d3aec1</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 17:40:47</sys_created_on>
+        <sys_id>5f45371593015314aed3703efaba1081</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Set Variable Values</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_atf_step_5f45371593015314aed3703efaba1081</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 17:40:47</sys_updated_on>
+        <table/>
+        <test display_value="Nexus - Business Software Access Catalog Submission">ce533b1193415314aed3703efaba107a</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=5f45371593015314aed3703efaba1081"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>5f45371593015314aed3703efaba1081</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 17:40:47</sys_created_on>
+        <sys_id>3fa733dd93415314aed3703efaba10cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 17:40:47</sys_updated_on>
+        <value>be36ea909370dfd0aed3703efaba101c</value>
+        <variable display_value="Item">571e6a25c3b2220076173b0ac3d3ae46</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>5f45371593015314aed3703efaba1081</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 17:40:47</sys_created_on>
+        <sys_id>73a7fb1d93415314aed3703efaba1003</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 17:40:47</sys_updated_on>
+        <value>IO:14ade2d893b0dfd0aed3703efaba105b=microsoft_365^IO:e78e6cac93301310aed3703efaba10cc=ATF test – validate business software access request submission^IO:8430f8a493701310aed3703efaba1048=2026-12-15^IO:89b7bcec93b01310aed3703efaba108e=permanent^EQ</value>
+        <variable display_value="Variable Values">346eea25c3b2220076173b0ac3d3ae8b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_atf_input_variable_323ca6e1c3b2220076173b0ac3d3aec1^id=5f45371593015314aed3703efaba1081"/>
+</record_update>

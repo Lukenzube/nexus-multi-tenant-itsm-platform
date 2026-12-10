@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description>Set the following values on the form:
+Last Name = TestUser
+and First Name = ATFWorkflow
+and Requested By = ABC Bank Tenant Admin
+and Tenant = TEN001079
+and Domain = ABC Bank
+and Requested Role = Tenant Employee</description>
+        <display_name>Set Field Values</display_name>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>3</order>
+        <step_config display_value="Set Field Values">fcae4a935332120028bc29cac2dc340e</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 16:16:08</sys_created_on>
+        <sys_id>a14a5ac193c91fd0aed3703efaba10b2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Set Field Values</sys_name>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_atf_step_a14a5ac193c91fd0aed3703efaba10b2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 16:52:01</sys_updated_on>
+        <table>x_1874165_nexus_0_nexus_tenant_user</table>
+        <test display_value="Nexus - Tenant User Approval Workflow">6158920d93891fd0aed3703efaba10bc</test>
+        <timeout>1970-01-01 00:00:05</timeout>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=a14a5ac193c91fd0aed3703efaba10b2"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>a14a5ac193c91fd0aed3703efaba10b2</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 16:16:08</sys_created_on>
+        <sys_id>06ba5e0593c91fd0aed3703efaba10ec</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 16:52:01</sys_updated_on>
+        <value>last_name=TestUser^first_name=ATFWorkflow^requested_by=7d6e9fd993ac1b50aed3703efaba10a0^tenant=c680c10e93a81390aed3703efaba1073^domain=cd89dde693d017d0aed3703efaba1075^requested_role=tenant_employee^EQ</value>
+        <variable display_value="Field values">b3dba2465320220002c6435723dc34f0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>a14a5ac193c91fd0aed3703efaba10b2</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 16:16:08</sys_created_on>
+        <sys_id>4aba5e0593c91fd0aed3703efaba10eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 16:16:08</sys_updated_on>
+        <value>standard_ui</value>
+        <variable display_value="Form UI">946f3c1a0f23330072e6452bc4767eda</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>a14a5ac193c91fd0aed3703efaba10b2</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 16:16:08</sys_created_on>
+        <sys_id>ceba5e0593c91fd0aed3703efaba10eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 16:16:08</sys_updated_on>
+        <value>x_1874165_nexus_0_nexus_tenant_user</value>
+        <variable display_value="Table">424ca6465320220002c6435723dc34b5</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_atf_input_variable_fcae4a935332120028bc29cac2dc340e^id=a14a5ac193c91fd0aed3703efaba10b2"/>
+</record_update>
