@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="em_match_rule">
+    <em_match_rule action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <additional_info_filter>{"conditions":[]}</additional_info_filter>
+        <assignment_group/>
+        <bind>true</bind>
+        <bind_fallbacks>[]</bind_fallbacks>
+        <bind_type>2</bind_type>
+        <ci_type>cmdb_ci_server</ci_type>
+        <close_alert_freq>1</close_alert_freq>
+        <close_alert_int>120</close_alert_int>
+        <close_alert_op/>
+        <close_alert_value/>
+        <create_alert_freq>1</create_alert_freq>
+        <create_alert_int>120</create_alert_int>
+        <create_alert_op/>
+        <create_alert_value/>
+        <description>Binds Nexus Infrastructure Monitor events to the matching ABC Bank server CI using Node-based CI matching.</description>
+        <event_class>Nexus Infrastructure Monitor</event_class>
+        <event_data>{"expressions":[],"rawFields":[{"label":"Description","mapping":[],"simpleMode":"","regex":"","name":"description","value":""},{"label":"Node","mapping":[],"simpleMode":"","regex":"","name":"node","value":""},{"label":"Type","mapping":[],"simpleMode":"","regex":"","name":"type","value":""},{"label":"Resource","mapping":[],"simpleMode":"","regex":"","name":"resource","value":""},{"label":"Message key","mapping":[],"simpleMode":"","regex":"","name":"message_key","value":""},{"label":"Severity","mapping":[],"simpleMode":"","regex":"","name":"severity","value":""},{"label":"Metric Name","mapping":[],"simpleMode":"","regex":"","name":"metric_name","value":""},{"label":"Source instance","mapping":[],"simpleMode":"","regex":"","name":"event_class","value":""},{"label":"Source","mapping":[],"simpleMode":"","regex":"","name":"source","value":""},{"label":"Resolution state","mapping":[],"simpleMode":"","regex":"","name":"resolution_state","value":""},{"label":"CI type","mapping":[],"simpleMode":"","regex":"","name":"ci_type","value":""},{"label":"Classification","mapping":[],"simpleMode":"","regex":"","name":"classification","value":""}],"additionalInfoFields":[],"hasChanged":true}</event_data>
+        <filter/>
+        <identification_rules>[]</identification_rules>
+        <ignore_event>false</ignore_event>
+        <is_ui16_compatible>true</is_ui16_compatible>
+        <metric/>
+        <name>Nexus - ABC Server CI Binding</name>
+        <order>80</order>
+        <rule_mapping_counter>0</rule_mapping_counter>
+        <rule_version>jakarta</rule_version>
+        <run_ignore_before_enrich>false</run_ignore_before_enrich>
+        <search_additional_rules>false</search_additional_rules>
+        <simple_filter>{"compound_type":"or","subpredicates":[]}</simple_filter>
+        <sys_class_name>em_match_rule</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 18:03:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ef895b169309d310aed3703efaba1013</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Nexus - ABC Server CI Binding</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>em_match_rule_ef895b169309d310aed3703efaba1013</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:44:29</sys_updated_on>
+        <table>em_event</table>
+        <threshold>false</threshold>
+        <threshold_alert_template/>
+        <transform>true</transform>
+    </em_match_rule>
+</record_update>

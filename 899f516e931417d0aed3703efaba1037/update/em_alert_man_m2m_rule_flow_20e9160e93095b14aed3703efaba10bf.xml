@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="em_alert_man_m2m_rule_flow">
+    <em_alert_man_m2m_rule_flow action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <execution>1</execution>
+        <executions_limit>1</executions_limit>
+        <link_to_flow_designer>/$flow-designer.do?sysparm_nostack=true#/sub-flow-designer/99487a969305d310aed3703efaba101c</link_to_flow_designer>
+        <management_rule display_value="Nexus - ABC Server Availability to Incident">9bd9920a93c95b14aed3703efaba1018</management_rule>
+        <sub_flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</sub_flow>
+        <sys_class_name>em_alert_man_m2m_rule_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 19:04:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>20e9160e93095b14aed3703efaba10bf</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>em_alert_man_m2m_rule_flow_20e9160e93095b14aed3703efaba10bf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 16:07:57</sys_updated_on>
+    </em_alert_man_m2m_rule_flow>
+</record_update>

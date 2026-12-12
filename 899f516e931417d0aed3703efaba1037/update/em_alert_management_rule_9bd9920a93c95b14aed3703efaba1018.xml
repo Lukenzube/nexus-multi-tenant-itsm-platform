@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="em_alert_management_rule">
+    <em_alert_management_rule action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <additional_info/>
+        <alert_filter table="em_alert">cmdb_ci=577d16d4d6cd93d0c9e61ab0e1b01aac^severity=2<item display_table="cmdb_ci" display_value="ABC-SRV-001 - PowerEdge T410" endquery="false" field="cmdb_ci" goto="false" newquery="false" operator="=" or="false" value="577d16d4d6cd93d0c9e61ab0e1b01aac"/>
+            <item display_value="Major" endquery="false" field="severity" goto="false" newquery="false" operator="=" or="false" value="2"/>
+        </alert_filter>
+        <assignment_group/>
+        <automatic_execution_setting>1</automatic_execution_setting>
+        <description>Routes Major availability alerts for ABC Bank server ABC-SRV-001 to the Nexus Provider Support team for incident handling.</description>
+        <error_msg/>
+        <incident_template/>
+        <kb/>
+        <migrated_from/>
+        <multiple_alert_rules>2</multiple_alert_rules>
+        <name>Nexus - ABC Server Availability to Incident</name>
+        <order>100</order>
+        <overwrite_template/>
+        <state>3</state>
+        <submit_counter>6</submit_counter>
+        <sys_class_name>em_alert_management_rule</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 19:04:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9bd9920a93c95b14aed3703efaba1018</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Nexus - ABC Server Availability to Incident</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>em_alert_management_rule_9bd9920a93c95b14aed3703efaba1018</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 16:08:39</sys_updated_on>
+        <type>incident</type>
+    </em_alert_management_rule>
+</record_update>

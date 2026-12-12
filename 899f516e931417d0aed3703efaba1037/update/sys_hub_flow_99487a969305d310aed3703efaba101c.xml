@@ -1,0 +1,2121 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,timeFromCreateToActivate=9184000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>53fb634e93c51310aed3703efaba1017</copied_from>
+        <copied_from_name>Copy of Create Incident</copied_from_name>
+        <description>Creates an Incident</description>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>copy_of_copy_of_create_incident</internal_name>
+        <label_cache>[{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.affectedcis","label":"7 - Calculate Values (Based On The Alert)➛affectedCis","reference_display":"affectedCis","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"2c9941e1-3d4c-4fce-9fde-59dc5c6e12e3"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.incidentimpact","label":"7 - Calculate Values (Based On The Alert)➛incidentImpact","reference_display":"incidentImpact","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"a218dade-6dc7-452d-9428-7b5d3b597c6c"}},{"name":"subflow.ah_alertgr.metric_name","label":"Input➛alertGR➛Metric Name","reference":"","reference_display":"Metric Name","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"metric_name"},{"name":"subflow.ah_alertrulename","label":"Input➛alertRuleName","reference":"","reference_display":"","type":"string","base_type":"string","column_name":""},{"name":"subflow.ah_userdisplayname","label":"Input➛userDisplayName","reference":"","reference_display":"","type":"string","base_type":"string","column_name":""},{"name":"subflow.ah_username","label":"Input➛userName","type":"string","base_type":"string"},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.impactedServicesText","label":"7 - Calculate Values (Based On The Alert)➛impactedServicesText","reference_display":"impactedServicesText","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"d52ed1d1-1115-4d93-b1f2-8ac0a8e29c3a"}},{"name":"7ceb219c-e378-4a36-a7a2-86f64fd554f4.incidentSeverity","label":"2.1.1.1➛incidentSeverity","reference_display":"incidentSeverity"},{"name":"7ceb219c-e378-4a36-a7a2-86f64fd554f4.severity","label":"2.1.1.1➛severity","reference_display":"severity"},{"name":"7ceb219c-e378-4a36-a7a2-86f64fd554f4.ciOrNode","label":"2.1.1.1➛descriptionValue","reference_display":"descriptionValue"},{"name":"subflow.ah_alertgr.severity","label":"Input➛alertGR➛Severity","reference":"","reference_display":"Severity","type":"choice","base_type":"choice","parent_table_name":"em_alert","column_name":"severity","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Critical"}},"sequence":1.0,"used":false,"label":"Critical","selected":false,"image":"","reference":false,"rawLabel":"Critical","missing":false,"value":"1"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Major"}},"sequence":2.0,"used":false,"label":"Major","selected":false,"image":"","reference":false,"rawLabel":"Major","missing":false,"value":"2"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Minor"}},"sequence":3.0,"used":false,"label":"Minor","selected":false,"image":"","reference":false,"rawLabel":"Minor","missing":false,"value":"3"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Warning"}},"sequence":4.0,"used":false,"label":"Warning","selected":false,"image":"","reference":false,"rawLabel":"Warning","missing":false,"value":"4"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"OK"}},"sequence":5.0,"used":false,"label":"OK","selected":false,"image":"","reference":false,"rawLabel":"OK","missing":false,"value":"5"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Clear"}},"sequence":6.0,"used":false,"label":"Clear","selected":false,"image":"","reference":false,"rawLabel":"Clear","missing":false,"value":"0"}]},{"name":"1ef3dd36-d7fa-494d-bc45-c2e21ad8176b.table_name","label":"12 - Update Record➛Alert Table","reference":"em_alert","reference_display":"Alert","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1ef3dd36-d7fa-494d-bc45-c2e21ad8176b.record","label":"12 - Update Record➛Alert Record","reference":"em_alert","reference_display":"Alert","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f7a36f4a-f4b2-4d44-bad8-61144bf6971b.Table","label":"9 - Create Task➛Incident Table","reference":"incident","reference_display":"Incident","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2715b80a-a76c-4b5c-a83e-729fc2ce26f2.link","label":"8 - Generate Link To Table Record➛link","reference_display":"link","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"5e1b2aac-227a-4104-a878-90b71de92ae1"}},{"name":"f7a36f4a-f4b2-4d44-bad8-61144bf6971b.Record","label":"9 - Create Task➛Incident Record","reference":"incident","reference_display":"Incident","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"94bfe0f7-e27b-4404-be46-51ecc93cc74d.urgencyValue","label":"2.1.1.2➛urgencyValue","reference_display":"urgencyValue"},{"name":"65c72f56-b135-4897-9774-96bfeb8ab07a.descriptionValue","label":"2.1.1.1➛descriptionValue","reference_display":"descriptionValue"},{"name":"1b09f190-0317-491d-933f-b25e24abe045.isEmpty","label":"1 - Check if Input is empty or null➛isEmpty","reference_display":"isEmpty","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"b2f702dc-f67f-49aa-95c8-f252df453272"}},{"name":"subflow.ah_alertgr.number","label":"Input➛alertGR➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"number"},{"name":"6054424d-f2c4-4066-98e5-a3e31c72693e.isEmpty","label":"1➛isEmpty","reference_display":"isEmpty"},{"name":"09902e5b-bb8b-487a-95dc-0fcb579d2b26.localIncidentRecord.number","label":"2.1➛localIncidentRecord➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"incident","column_name":"number"},{"name":"subflow.ah_alwaystrue","label":"Input➛alwaysTrue","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":""},{"name":"5a399a51-41da-4b5a-9e73-5fe49ffddd44.remoteGlideRecord","label":"2.2.2➛remoteGlideRecord","reference":"incident","reference_display":"Incident"},{"name":"subflow.ah_alertgr","label":"Input➛alertGR","reference":"em_alert","reference_display":"Alert","type":"reference","base_type":"reference","column_name":"","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"ad7964d9-b8a5-4780-95f4-6431e9fd1219","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"e74c6aaa-050f-4124-a6fa-d825eead2301.remoteURL","label":"2.2.1➛remoteURL","reference_display":"remoteURL"},{"name":"subflow.ah_alertgr.classification","label":"Input➛alertGR➛Classification","reference":"","reference_display":"Classification","type":"choice","base_type":"choice","parent_table_name":"em_alert","column_name":"classification","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"IT"}},"sequence":0.0,"used":false,"label":"IT","selected":false,"image":"","reference":false,"rawLabel":"IT","missing":false,"value":"0"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Security"}},"sequence":1.0,"used":false,"label":"Security","selected":false,"image":"","reference":false,"rawLabel":"Security","missing":false,"value":"1"}]},{"name":"831f5a24-74ab-44c0-b424-131e3c1575b5.isRemoteUrlDefine","label":"2.1➛isRemoteUrlDefine","reference_display":"isRemoteUrlDefine"},{"name":"subflow.ah_alertgr.incident.sys_id","label":"Input➛alertGR➛Task➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"task","column_name":"sys_id"},{"name":"subflow.ah_alertgr.incident","label":"Input➛alertGR➛Task","reference":"task","reference_display":"Task","type":"reference","base_type":"reference","parent_table_name":"em_alert","column_name":"incident"},{"name":"09902e5b-bb8b-487a-95dc-0fcb579d2b26.localIncidentRecord","label":"2.1➛localIncidentRecord","reference":"incident","reference_display":"Incident"},{"name":"0597f06c-82eb-4d30-a5fc-915fdbebe9e6.urgencyValue","label":"2.2.4➛urgencyValue","reference_display":"urgencyValue"},{"name":"c8d58b00-cbeb-4565-9c8f-5dc1ee8baf12.descriptionValue","label":"2.2.3➛descriptionValue","reference_display":"descriptionValue"},{"name":"f81694c2-a3d8-4d6a-9193-9e5a986b8ef9.descriptionValue","label":"2.2➛descriptionValue","reference_display":"descriptionValue"},{"name":"subflow.ah_alertruleid","label":"Input➛alertRuleId","reference":"","reference_display":"","type":"string","base_type":"string","column_name":""},{"name":"5a399a51-41da-4b5a-9e73-5fe49ffddd44.remoteGlideRecord.number","label":"2.2.2➛remoteGlideRecord➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"incident","column_name":"number"},{"name":"75fa5939-b358-416a-b58a-49c93eee493a.urgencyValue","label":"2.2➛urgencyValue","reference_display":"urgencyValue"},{"name":"subflow.ah_alertgr.incident.number","label":"Input➛alertGR➛Task➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"task","column_name":"number"},{"name":"subflow.ah_executionid","label":"Input➛executionId","reference":"","reference_display":"","type":"string","base_type":"string","column_name":""},{"name":"subflow.ah_alertgr.maintenance","label":"Input➛alertGR➛Maintenance","reference":"","reference_display":"Maintenance","type":"boolean","base_type":"boolean","parent_table_name":"em_alert","column_name":"maintenance"},{"name":"1777f912-767e-4645-ab9b-f904adacc7b2.incidentGR","label":"2.3➛incidentGR","reference":"incident","reference_display":"Incident"},{"name":"1777f912-767e-4645-ab9b-f904adacc7b2.incidentGR.number","label":"2.3➛incidentGR➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"incident","column_name":"number"},{"name":"3409e234-af6a-44be-8998-0a4b85c1fbca.isRemoteUrlDefine","label":"2➛isRemoteUrlDefine","type":"boolean","base_type":"boolean"},{"name":"subflow.ah_variable","label":"Input➛userName","type":"string","base_type":"string"},{"name":"subflow.ah_variable5","label":"Input➛userDisplayName","type":"string","base_type":"string"},{"name":"fc8be20d-78d0-4fa1-a6db-adc0be78c6bf.link","label":"2.6➛link","reference_display":"link"},{"name":"f7b4cdbb-c06a-4de9-b663-c570b82618ea.urgencyValue","label":"2.3➛urgencyValue","reference_display":"urgencyValue"},{"name":"dcfc9893-c181-4478-94a2-aa89c3d56c4d.record","label":"2.7➛Alert Record","reference":"em_alert","reference_display":"Alert"},{"name":"dcfc9893-c181-4478-94a2-aa89c3d56c4d.table_name","label":"2.7➛Alert Table","reference":"em_alert","reference_display":"Alert"},{"name":"subflow.ah_alertgr.description","label":"Input➛alertGR➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"description"},{"name":"subflow.ah_alertgr.cmdb_ci","label":"Input➛alertGR➛Configuration item","reference":"cmdb_ci","reference_display":"Configuration Item","type":"reference","base_type":"reference","parent_table_name":"em_alert","column_name":"cmdb_ci"},{"name":"06499ce7-2947-45e2-b444-2239649a8d3a.link","label":"2.4➛link","reference_display":"link"},{"name":"63ac68e1-29a4-4051-abb2-5f3240b62165.Table","label":"2.5➛Incident Table","reference":"incident","reference_display":"Incident"},{"name":"63ac68e1-29a4-4051-abb2-5f3240b62165.Record","label":"2.5➛Incident Record","reference":"incident","reference_display":"Incident"},{"name":"31bfdd01-e317-4fa2-ba7f-a47369fb9cfd.record","label":"2.6➛Alert Record","reference":"em_alert","reference_display":"Alert"},{"name":"31bfdd01-e317-4fa2-ba7f-a47369fb9cfd.table_name","label":"2.6➛Alert Table","reference":"em_alert","reference_display":"Alert"},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.ciOrNode","label":"7 - Calculate Values (Based On The Alert)➛ciOrNode","reference_display":"ciOrNode","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52b3bf4b-e018-43f2-8ddf-de7e622f7510"}},{"name":"subflow.ah_alertgr.resource","label":"Input➛alertGR➛Resource","reference":"","reference_display":"Resource","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"resource"},{"name":"subflow.ah_alertgr.type.name","label":"Input➛alertGR➛Type➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"em_event_type","column_name":"name"},{"name":"subflow.ah_alertgr.source","label":"Input➛alertGR➛Source","reference":"","reference_display":"Source","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"source"},{"name":"subflow.ah_alertgr.sn_services","label":"Input➛alertGR➛Impacted Services","reference":"","reference_display":"Impacted Services","type":"integer","base_type":"integer","parent_table_name":"em_alert","column_name":"sn_services"},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.severity","label":"7➛severity","reference_display":"severity"},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.incidentSeverity","label":"7➛incidentSeverity","reference_display":"incidentSeverity"},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.incidentUrgency","label":"7 - Calculate Values (Based On The Alert)➛incidentUrgency","reference_display":"incidentUrgency","type":"integer","base_type":"integer","attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"c9fa57db-5604-4256-b647-b98c328a0d86"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.variable","label":"7 - Calculate Values (Based On The Alert)➛contactType","reference_display":"contactType","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"ba939eac-7398-4afe-8d4c-ff939666881f"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record","label":"5 - Look Up Record➛Alert Record","reference":"em_alert","reference_display":"Alert","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Table","label":"5 - Look Up Record➛Alert Table","reference":"em_alert","reference_display":"Alert","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","filter_table_source":"v_cluster_transaction"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.impactedserviceslist","label":"7 - Calculate Values (Based On The Alert)➛impactedServicesList","reference_display":"impactedServicesList","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"c939322c-a3ea-4666-8bc2-962929adce04"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.incidentinput","label":"7➛incidentInput","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"a218dade-6dc7-452d-9428-7b5d3b597c6c"}},{"name":"subflow.ah_alertgr.sys_id","label":"Input➛alertGR➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"em_alert","column_name":"sys_id"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.state","label":"5 - Look Up Record➛Alert Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"em_alert","column_name":"state","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Open"}},"sequence":1.0,"used":false,"label":"Open","selected":false,"image":"","reference":false,"rawLabel":"Open","missing":false,"value":"Open"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Reopen"}},"sequence":2.0,"used":false,"label":"Reopen","selected":false,"image":"","reference":false,"rawLabel":"Reopen","missing":false,"value":"Reopen"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Flapping"}},"sequence":3.0,"used":false,"label":"Flapping","selected":false,"image":"","reference":false,"rawLabel":"Flapping","missing":false,"value":"Flapping"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Closed"}},"sequence":4.0,"used":false,"label":"Closed","selected":false,"image":"","reference":false,"rawLabel":"Closed","missing":false,"value":"Closed"}]},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.status","label":"5 - Look Up Record➛Status","reference_display":"Status","type":"choice","base_type":"choice","choices":[{"label":"Error","value":"1","order":0.0},{"label":"Success","value":"0","order":1.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"5e478657-3a84-4a60-a92b-d3e80005ad34"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.error_message","label":"5 - Look Up Record➛Error Message","reference_display":"Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"87687532-9e3d-4497-a88e-90f45bfb9adb"}},{"name":"1b09f190-0317-491d-933f-b25e24abe045.__action_status__","label":"1 - Check if Input is empty or null➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FD8d3d7a960d45d310ead5cab13940264d","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1b09f190-0317-491d-933f-b25e24abe045.__dont_treat_as_error__","label":"1 - Check if Input is empty or null➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.__action_status__","label":"5 - Look Up Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FD1d3d7a962b45d310c2869b05a22a3e54","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.__dont_treat_as_error__","label":"5 - Look Up Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.__action_status__","label":"7 - Calculate Values (Based On The Alert)➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FD953d7a965445d3108ddbb5ca5c1fc05e","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.__dont_treat_as_error__","label":"7 - Calculate Values (Based On The Alert)➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2715b80a-a76c-4b5c-a83e-729fc2ce26f2.__action_status__","label":"8 - Generate Link To Table Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDd13d7a965c45d3108371f1f094118e66","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2715b80a-a76c-4b5c-a83e-729fc2ce26f2.__dont_treat_as_error__","label":"8 - Generate Link To Table Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f7a36f4a-f4b2-4d44-bad8-61144bf6971b.__action_status__","label":"9 - Create Task➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDd13d7a96e145d31001854d69102ebb6a","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f7a36f4a-f4b2-4d44-bad8-61144bf6971b.__dont_treat_as_error__","label":"9 - Create Task➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e4672bd1-5cbc-4f79-822d-74b07948665a.__action_status__","label":"10 - Populate Impacted Services for Incident (Based on The Alert)➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDdd3d7a965645d31056fd58e6d7fc3170","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e4672bd1-5cbc-4f79-822d-74b07948665a.__dont_treat_as_error__","label":"10 - Populate Impacted Services for Incident (Based on The Alert)➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1264b3e8-ea7c-46aa-a064-02063a5db2fc.__action_status__","label":"11 - Add Affected CIs to Incident➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FD1d3d7a961545d310d77df7e94bc57b77","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"58256b92-9bf2-4f7b-8715-46fd0d8dc05a"}},{"name":"1264b3e8-ea7c-46aa-a064-02063a5db2fc.__dont_treat_as_error__","label":"11 - Add Affected CIs to Incident➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","uiTypeLabel":"True/False","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"0d3aa54e-e935-4eb2-8761-d06871180363"}},{"name":"1ef3dd36-d7fa-494d-bc45-c2e21ad8176b.__action_status__","label":"12 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FD953d7a966c45d310dd5805cdd4c60b7b","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1ef3dd36-d7fa-494d-bc45-c2e21ad8176b.__dont_treat_as_error__","label":"12 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a71ca633-f4a6-4286-a017-3e2af2a7ab77.__action_status__","label":"13 - Update Execution With Task➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FD593d7a96b245d31094b95ca522977482","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a71ca633-f4a6-4286-a017-3e2af2a7ab77.__dont_treat_as_error__","label":"13 - Update Execution With Task➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.description","label":"5 - Look Up Record➛Alert Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"description"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.severity","label":"5 - Look Up Record➛Alert Record➛Severity","reference":"","reference_display":"Severity","type":"choice","base_type":"choice","parent_table_name":"em_alert","column_name":"severity","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Critical"}},"sequence":1.0,"used":false,"label":"Critical","selected":false,"image":"","reference":false,"rawLabel":"Critical","missing":false,"value":"1"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Major"}},"sequence":2.0,"used":false,"label":"Major","selected":false,"image":"","reference":false,"rawLabel":"Major","missing":false,"value":"2"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Minor"}},"sequence":3.0,"used":false,"label":"Minor","selected":false,"image":"","reference":false,"rawLabel":"Minor","missing":false,"value":"3"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Warning"}},"sequence":4.0,"used":false,"label":"Warning","selected":false,"image":"","reference":false,"rawLabel":"Warning","missing":false,"value":"4"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"OK"}},"sequence":5.0,"used":false,"label":"OK","selected":false,"image":"","reference":false,"rawLabel":"OK","missing":false,"value":"5"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Clear"}},"sequence":6.0,"used":false,"label":"Clear","selected":false,"image":"","reference":false,"rawLabel":"Clear","missing":false,"value":"0"}]},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.number","label":"5 - Look Up Record➛Alert Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"number"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.metric_name","label":"5 - Look Up Record➛Alert Record➛Metric name","reference":"","reference_display":"Metric name","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"metric_name"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.type.name","label":"5 - Look Up Record➛Alert Record➛Type➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"em_event_type","column_name":"name"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.source","label":"5 - Look Up Record➛Alert Record➛Source","reference":"","reference_display":"Source","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"source"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.cmdb_ci","label":"5 - Look Up Record➛Alert Record➛Configuration item","reference":"cmdb_ci","reference_display":"Configuration Item","type":"reference","base_type":"reference","parent_table_name":"em_alert","column_name":"cmdb_ci","usedInstances":{"f7a36f4a-f4b2-4d44-bad8-61144bf6971b":["company"]}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.sys_id","label":"5 - Look Up Record➛Alert Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"em_alert","column_name":"sys_id"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.sys_domain","label":"5 - Look Up Record➛Alert Record➛Domain","reference":"domain","reference_display":"Domain","type":"domain_id","base_type":"domain_id","parent_table_name":"em_alert","column_name":"sys_domain","usedInstances":{"f7a36f4a-f4b2-4d44-bad8-61144bf6971b":["sys_domain"]}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.cmdb_ci.sys_domain","label":"5 - Look Up Record➛Alert Record➛Configuration item➛Domain","reference":"domain","reference_display":"Domain","type":"domain_id","base_type":"domain_id","parent_table_name":"cmdb_ci","column_name":"sys_domain","usedInstances":{"f7a36f4a-f4b2-4d44-bad8-61144bf6971b":["sys_domain"]}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.cmdb_ci.company.banner_text","label":"5 - Look Up Record➛Alert Record➛Configuration item➛Company➛Banner text","reference":"","reference_display":"Banner text","type":"string","base_type":"string","parent_table_name":"core_company","column_name":"banner_text","usedInstances":{"f7a36f4a-f4b2-4d44-bad8-61144bf6971b":["company"]}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.cmdb_ci.company","label":"5 - Look Up Record➛Alert Record➛Configuration item➛Company","reference":"core_company","reference_display":"Company","type":"reference","base_type":"reference","parent_table_name":"cmdb_ci","column_name":"company","usedInstances":{"f7a36f4a-f4b2-4d44-bad8-61144bf6971b":["company"]}}]</label_cache>
+        <master_snapshot>e83d3a969345d310aed3703efaba101b</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Nexus - Create Alert Incident</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>99487a969305d310aed3703efaba101c</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_name>Nexus - Create Alert Incident</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>sys_hub_flow_99487a969305d310aed3703efaba101c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:48</sys_updated_on>
+        <type>subflow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>2d5b1b5a93c9d310aed3703efaba10a8</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=99487a969305d310aed3703efaba101c"/>
+    <sys_variable_value action="delete_multiple" query="document_key=99487a969305d310aed3703efaba101c"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=99487a969305d310aed3703efaba101c"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=99487a969305d310aed3703efaba101c^sys_idNOT IN55487a969305d310aed3703efaba1022"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>99487a969305d310aed3703efaba101c</id>
+        <name>Copy of Copy of Create Incident</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:39</sys_created_on>
+        <sys_id>55487a969305d310aed3703efaba1022</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:39</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=55487a969305d310aed3703efaba1022"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=99487a969305d310aed3703efaba101c^sys_idNOT IN15487a969305d310aed3703efaba1030,a1487a969305d310aed3703efaba1071,a1487a969305d310aed3703efaba1077,a1487a969305d310aed3703efaba107d,e9487a969305d310aed3703efaba1058,e9487a969305d310aed3703efaba105e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=bba00bad-4727-415a-a626-77c5c344f77e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_alertrulename</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>alertRuleName</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</model>
+        <model_id>99487a969305d310aed3703efaba101c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:39</sys_created_on>
+        <sys_id>15487a969305d310aed3703efaba1030</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=15487a969305d310aed3703efaba1030"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=195a05bc-799f-417a-93c2-11168f4e11ab</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_executionid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>executionId</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</model>
+        <model_id>99487a969305d310aed3703efaba101c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>a1487a969305d310aed3703efaba1071</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a1487a969305d310aed3703efaba1071"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=88d85f8d-1d78-4286-9c72-e958f4ff07bd</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_username</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>userName</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</model>
+        <model_id>99487a969305d310aed3703efaba101c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <next_element/>
+        <order>5</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>a1487a969305d310aed3703efaba1077</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a1487a969305d310aed3703efaba1077"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=eedda170-0c77-4532-8324-ab3f919628c7</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_userdisplayname</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>userDisplayName</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</model>
+        <model_id>99487a969305d310aed3703efaba101c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <next_element/>
+        <order>6</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>a1487a969305d310aed3703efaba107d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a1487a969305d310aed3703efaba107d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=a99c0bdb-5930-4a9e-aa6a-b8e5868c479d</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_alertruleid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>alertRuleId</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</model>
+        <model_id>99487a969305d310aed3703efaba101c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:39</sys_created_on>
+        <sys_id>e9487a969305d310aed3703efaba1058</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e9487a969305d310aed3703efaba1058"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=ad7964d9-b8a5-4780-95f4-6431e9fd1219</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_alertgr</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>alertGR</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</model>
+        <model_id>99487a969305d310aed3703efaba101c</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="em_alert">em_alert</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>e9487a969305d310aed3703efaba105e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:40</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e9487a969305d310aed3703efaba105e"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=99487a969305d310aed3703efaba101c"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=99487a969305d310aed3703efaba101c"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=99487a969305d310aed3703efaba101c"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=99487a969305d310aed3703efaba101c^sys_idNOT IN21487a969305d310aed3703efaba10b3,29487a969305d310aed3703efaba10ae,69487a969305d310aed3703efaba10a9,a1487a969305d310aed3703efaba10ad,a5487a969305d310aed3703efaba10b4,a9487a969305d310aed3703efaba10ab,ad487a969305d310aed3703efaba10af,e5487a969305d310aed3703efaba10b1,ed487a969305d310aed3703efaba10b5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Add Affected CIs to Incident">29978f6eb7c36010988c9129ce11a984</action_type>
+        <action_type_parent display_value="Add Affected CIs to Incident">2a0331d2b7472010988c9129ce11a93d</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>29978f6eb7c36010988c9129ce11a984</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <generation_source/>
+        <order>11</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>21487a969305d310aed3703efaba10b3</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:59:22</sys_updated_on>
+        <ui_id>1264b3e8-ea7c-46aa-a064-02063a5db2fc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/71Uy27bMBD8F54tQy9LlG9FghQB2gaI01yKwFiSS5soRSkUlcQ1/O+lLMVRXkXaBjlyuMudneXsjy0B7lRlTk3jwHBcbJpTQeYEUcaU5zHLwyQOo7CglBdRXHCMIihERiZEdXHJrMipzJDlPMmexVHq4wyU6CMdND8/W3++Ad12wHYrc0gymUIgUxYHqUjTgIGgQRZFacpkVuQRm54jr6zY7XymUE2tYXM5POARvlZaWDRk/uNqQmqwvpZDS+bbJ1dvJauBoR6zfcreberubFGif5zjAH0Z8s5HuKfdUYkmBO8cGoGegwTd4ISUYAS4ym7I3NnWAxZBnBm9OUSslXF9jyXcNeqXL5rEk1HdnhMZQctBH3910V/JY3Cw8BW4a+1BskpxbHpZBEpotTsaY33AWd19iz7FAdOjgrzSbWm+9cKQwyOjsbSNJ4N113PXxdCSXKyr24NAJ8rs5RkudcVBj0IRLF+fKNTd4ExbMuzUB+esYq3ruG5Jqy6eT6MHX5oHaiw9n2UJda3Malnb6kbtOfiWyulK+8NU6urWc2/Uykx7a0z9pGB64vHjPXwJVnWCfPXP7Em16rtR1y3ujSMyEaah/8mCIgvSnPKAIYRBylGmcTgTECZkNyHNpjnS0DQPMvomltdtJ0Iv6iDfsp9Cl8Ktqt0nT+oGB6V2k/81cF78yRNF9mABkBK5Q8FV88jFYRRFMyiiACnyIGVF4l1MfcdyRtNZnsEMk+ko+SUr/+Mrf2f/N7R6b//7Qkf7Xl8UYFgEjf+QZvVkCyzuwWEFxO+1AmgYho+XwCsL4P3N/zHGf8XgB5Ufu/ug84dYO5YZpWEWBzRmRZBmPA2oYBDkiWS5ZDLJ6OwdrX31G4O3yoSdBwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=21487a969305d310aed3703efaba10b3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Generate Link To Table Record">d5d05a14673013001e44007d2685ef94</action_type>
+        <action_type_parent display_value="Generate Link To Table Record">827fcad0673013001e44007d2685ef3c</action_type_parent>
+        <attributes/>
+        <comment>Generates the link to the Alert Rule for the work notes</comment>
+        <compiled_snapshot>d5d05a14673013001e44007d2685ef94</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>29487a969305d310aed3703efaba10ae</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:59:22</sys_updated_on>
+        <ui_id>2715b80a-a76c-4b5c-a83e-729fc2ce26f2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9L35uKuejTtu3CYSEtIE0Nl7QFLn2TWvNdYLjAF3V/77rOO2AMtZqe5gQL5Hu9XF8zvE98s2acOFUZc5N47gRcLVqziWZEkrFKE/imOV5FqeUxpBllOYyYeMRlABkQJTHxRNJRzzOWJ7SfdwkR5zhS0AkXxSOzzR05YDccd36NiwLrsG6YskNn8MSjCtsqz1EqqbWfHX9Z6RYKC0tGDK9+TYgNbd4hgNLputnS4dy1nwGGqEd44vA+GUdblX7buOsMvO+/tjvvto2Kys9m3hA4MGBkYA0Sq4bGBAUI7mr7IpMnW2xYYHLS6NXO8RCGYc/Ix770KgfeNyYUuqRJaAyAWF1Vxa9caFdnnLHkUkrXGt7qFhUSkATPJFQ8la7k8e9ALis/WiELZ3mfnel26W5CHaQ3Q+294SdtkESUHulnnsvpLxaVPeftyzPlOlM6Rd1JbjeVdyhdbPWeT5r0qovz1wOnT2fQYexWPK6xk5R2+pOdacg6eVwrrEYlrq6R3aNmpthGP4h3gAfnmH/tGtfc6u83E/4G9zsj/tq1G0LXTQYjgywFKIkEzTKZFxG49koxQ8FSEVcilSQzYA0q+ZE86b5ZRTeUHHbepnBtt6gInjstwiravcBSd1B78Vm8LcRBfnquMsno21B4LAidSUfhXS9btqZ922IkC6EPnhKbjb7MX0Ve1xQD2C+DWrgHaz5vZ5jwpq8h/UNhDVJmEgmKYsmeSairKRZxHMMa56OZ0LyWORj9j+Flb36NvH0yXBrZb734/PsVX05hB50eGR36ONCe4CCbWg9/9NAZe+N3dd2THjT9/C+gfAyEacjlrOITxiGV2STaCwZRJOYSjFO0pQy+Ifh/fYTuAoHRw4LAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=29487a969305d310aed3703efaba10ae"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Check if Input is empty or null">cc16f237673013004cdb007d2685efc5</action_type>
+        <action_type_parent display_value="Check if Input is empty or null">e794e78293330300415c74aff67ffb80</action_type_parent>
+        <attributes/>
+        <comment>Checks if the incident field is empty</comment>
+        <compiled_snapshot>cc16f237673013004cdb007d2685efc5</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>69487a969305d310aed3703efaba10a9</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:59:22</sys_updated_on>
+        <ui_id>1b09f190-0317-491d-933f-b25e24abe045</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/5VTy27bMBD8F55tgbLl561IECBA2wB1m0sQCCtyaROgKIUPJ6rhf+/SkpwiubQnYWdnuTND6unEQATd2HvrA1iBu87fS7ZllZqrHDb5cjUv8jnnORYF5ys5W64XqPIlmzCdeHydL9VsviIeT7xCyOqdJxfEs1AjMeFQHsFEJKT/btnp5GOlTPOaURMMurB3mbZCS7Qhs7Gu0J3PNCC1bw10j/87Jw7aSIeWbZ+eJ6wFR1ICOrY9fWj9qxcDFRqijk4+ewtdmxAfnLb7of46TO1GsHEyqcgnDN8CWom0XoHxOGE1WAmhcR3bBhcJcAjywZruyjhoG+gwlrhvXv+mdWvOeWIqJEcC++61LIf4eljdQgBSEkWIbqCKQ6MF+j4LiQqiCTd/Yz3hoU1PpR8JUJlxujGxtt/7KNj1gPG2CImeRGCbnCbtgxG1OzSvP0aVd9peQhmaphFgrhUEiq6KIek5sah/fki5Rz7ljAZr2ljW0LaElK1rjvqyhUTX2d5QkaWHROq83tus/xkyugHI7gi/vcCP4HSy+42OoeG07pfVLxEvv0pebXghl+tpgWo+LRYI0yoXYrrarJSYIahizdl5wnznbwx4/x4U3VD5EpPNPrYhoLLPOI0Ip9vwhUQdccji/PwHLigM+LQDAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=69487a969305d310aed3703efaba10a9"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Calculate Values (Based On The Alert)">accf0fa593330300415c74aff67ffb3f</action_type>
+        <action_type_parent display_value="Calculate Values (Based On The Alert)">a7ad436593330300415c74aff67ffb1b</action_type_parent>
+        <attributes/>
+        <comment>Calculates the severity, CI/Node and the Incident urgency from the Alert values</comment>
+        <compiled_snapshot>accf0fa593330300415c74aff67ffb3f</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>a1487a969305d310aed3703efaba10ad</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:59:22</sys_updated_on>
+        <ui_id>01115a91-e8ec-4b93-ba80-4f584576a5e3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/41Ty27bMBD8F55lQ7aoR3wLErgI0DaA3eYSBMKKXNoEKEqhKCeu4X/v0lJcoQ+gN2l2ljszSz6fGAivG/tgOw9W4PbYPUi2YhVfVnkOaZbn8SKJ4wVyHse5XGZFimohWMR04CkuVKwgvUmSJCYeX6Qi56BUlitVpRXxLNRITNiXYND5nSPsAKYP4OmUJWIZ8zSfFSqOZ1xVfAZZQV9ViksALCQX8w2KxsnzmTql7loDx6fxAELEXhvp0LLV80vEWnA0z6Njq9Nvpf8VbKBCExQHuZ82/7Dgj23AHCqkCQJH6PPYvJngpD3oWUQM3z1aiSREgekwYjVYCb5xR7byrifAIchHa45Xxl5bPxit4b3TP2hosowmc1cM60EXm8DlGBSVb8eaugcPWxojfO+u4TVaYDcEJFFBb/zdFBsIj224JEOLh8p8dDemr+3XIR12PWCynL4jJdgG08HG6Elt983bNaG1tpd8xqJpBJgJFcGJ/VqjCeuzfV1hiB+8d7rqfdB5Yr3+9uc6BvBvC0GDNekpa2hbbXdl65qDvmggS/V8Z+hnrkzzRto7vbPz4ZHMaVUwXxN+f4GfwOkQxhc65iKq19+tfu3x8oSwKBZZepPPAGNJ9zlLZzdc5rOqSjLJi0JmPGfniHXH7s5A1/2KkUyUr30IYQh1jK8cNhBahNOtvyVRBxyTOr/8BIV1fxLMAwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a1487a969305d310aed3703efaba10ad"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Updates the Alert record with the incident details</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <generation_source/>
+        <order>12</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>a5487a969305d310aed3703efaba10b4</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:59:22</sys_updated_on>
+        <ui_id>1ef3dd36-d7fa-494d-bc45-c2e21ad8176b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTU/jMBD9K1HOTeQkbhK4IRASEgtSQVwWNprYE2rhONnYAbpR//s6Hy0VIARa9sBuT/V4xn7z8t74e+cCM6JSJ0obUAwvVvqEu/suS9k8D4MgThIaRIQESCkhCQ/jdI4FCd2ZK/o8ipwEe0HMoiCKQkLClAZ5HOVByCNADGyeghJtZoOsarhd34Ns+0DXxRELCZ0nXloQ4tEipx7Eqf2XzzEEwJRT5i+GuvXaVnKhawmrq+kAG2FLIXmDyt3/fjNza2jsXQYbd797tvVesBJylDZ1sUH7HL1Z1f2aV6wtUZlMbIKnU+XRtOOcHNkdW9TDCcjMxUeDiqMFUoDUOHNLUBxM1azcfdO0NtAg8HMlV9uMpVBmbLSERy1+2Zsp6fMKtJ2xiYTtMpsIGsPFERi4sCcz0zZbvirBUI+ccCygleZwNzYmnNe9JsYSA7ncVFeyLdXZyIi7PWDne7TagsC677NHPrZVXCyrh8UG5LFQAyVTi7JiILcrMKYReWt6OJ2LEgeOS6hroW6zuqnuxVBsoZT+rbQLv5DVg71Ti1vlj1r2LavgH9v40RC+gkb0TXyzx9ji9czVK30oQeunViyH2c+2RzI2NrWQDSwMFGSDEvpi1ojaHNir7nECvp79qY/y+VvSZHtPStwB8+QlLDOQ2JiXJjmYwh9zyjvgbJxyOejjdXiTWV7ETndrnbNxY7LK/NOskn4lq0xtfHmv/DWHkPDN4b0jwcEUescdQjHRI7xuCYl41xUJRHFBwStoHnqUU+rlwFMvDgJK8yLeS4J8++78eKiau0xVluex/hL0nSO0w6wGDXInXzldp9u8J9eHZWY/bDOpqwe0Xs+cVttP4jjX9s0Lk2CepwQ8SGLWv3TMgzRCLwn3ChYyDOMi9KVQd+v1tesM7nUWrUT/pbX/lbY+NpreoYPNaDoWKLl+RRibuYSlbcdgNgrl2WyaNp2raXP7lH/agApiMvy+0Jj6b170m9/8qQz0GwsAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a5487a969305d310aed3703efaba10b4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>bcab5db8-9893-4ebb-853a-c3175c51d385</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>a9487a969305d310aed3703efaba10ab</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:59:22</sys_updated_on>
+        <ui_id>63c20457-8f00-4fb4-a680-4b5e2aae8d4c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VYTW/bOBD9K4LOjlfyl+zcigQBAnQboMn20hYERVI2sTSlklRSx/B/36FI2Yat2BbqAA72yOGQfDPz3pDS92WIieG5vJfaYEnY40Lf0/A67JE0GmU4S/qkF0VxNMIkidkwAdMIJ5SEnZBbPzqJJtlkMhwnUdTvR9Fo1Cc4TtP+CDZI8QD8JJ4z8DQ4FQyGz1iUdszmCAumDJgo14XAi29+5pM3kxkXVDEZXn//2QkLrGAjw1R4vdyZOhWJwCkT4PrkoewgM4tiPUTVnLN93l4WfHETuaIWStQJ2W/DJGWAIcNCs044x5Jik6vF2qIYpg9SbAwzLg3sGFrn35q/wrnjyPplDKIizM2th8hnyJmzW2zwo1ElMaXyrmSWc8K0ywdlGS6Fudm2OYeHwhbbLXFhu9W5KOfyi0tHuN6gLghYSg0gWGEDtch9GNnjLH/5WqO847LKiZ8UOcFiPcLGKJ6WxuJZhkywOWyE5rgouJyiQuXPvFoMWObdqYBBNxP5Cxyq+VR2HUu7kFfcvQP7bWX+hhW3UfwN28BiAMQFMAS5Euq8VFUqnxERpa4mFJba7RWuOqFe6BuBtd5EDilHv0qL2+XBR4xc0uwSonhhPsEWz8wHt+r8sYqGB7k72XCV5JJye5TekhKEgTj9UcJiulzqMrWZ6+KZE9hUdZ3DarWvtTZLW+rxeEy1Hm+2g2oK1Ctzz/a5aQOvzPhsyhxE0UfSJhx+edJsLzaXgvdSXEwPspNuiKhzZZArwpbk9pXUWiAnQKgF8mApHaSLt1B5fWScCdp0c93ZiZ2bq/f/vLkuUh0AiCJXPS4Fl9UzBIBenGyGBzmbxjsErXi5dU9ZG9ZkXzw4MHnw2lpCJ8CpJfQIZwdPDk8DxPqGqbi2e7vURq+c/tmU0++dRznLdZjrRDbkvH6yWhrU/q/WH+/6A3e3FsSrJmW2OjNue2Zvta/8fivpb5PNzdy+wbkzv23fkHLnPXvHDJb685ATPnrhdMrM5vTai+bmBYt/m+Y941BdqCq8S3onxwe/8dKtdzLP0BxKzgv4DlCMAKs0woqhLC8lRf4LYMNAS4GMK228836H+spAeDLIQdGBmbGg8g7W3i2v/uNx1DW4z4I6EH+aDiCQoAokWAfSLuw23W5wxnf0ubvdHeaiqgZ83BXb/xaUytUbHe9IIQ8w4sR2eCKo+Kyg/rxfNkmgsW8ewfoh/hRcUE8jDKeDHh4l/Ti2fjSJxkkSj0ep9RtkG3EjpCWB/g2QMuAY4EI1p2qCRPuNyzXxth3qBFQ1d29zaf8f9BITWFhAjKCGdRy470RpnguG5U4reoKb6a87j98TfXhx7ehD/HAr+dNupp2pMdfv9VIp+T+S/ypZJZAxi3rjmJKrcRInV4OMjq4mFA+v8CQdJn3KyCA75+Pj539I4RRI7BYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a9487a969305d310aed3703efaba10ab"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment>Creates incident task</comment>
+        <compiled_snapshot>2b3a6335531003003bf1d9109ec58759</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>ad487a969305d310aed3703efaba10af</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:59:22</sys_updated_on>
+        <ui_id>f7a36f4a-f4b2-4d44-bad8-61144bf6971b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227jNhD9FULPtkpJlmX7Lcg2wALdbLHZpg/rjUCRI4dY3UpRzrqG/r1DUY5dJ03tpAWS1m82OXN05k7Ml7XDuJZl8b6oNSs4XK3q98KZOZTzMPI9bxxFIy+g1IPRiNJI+ONJCGk6cQaONHIQBWwcBGEYeJSiXJCknph6dAo8nEQhR7mC5YCSmtXfYs2SDPBsybLGHMqCSwGFxiMh6ypjq+v+5v32ht/KTCgonNmXrwOnYgoBNShntt67OpRRxhLIUPRzz+YxhnpV2TP8G3cC9uynXV1yaS9KJQwfOnDgu4ZCABJJWVbDwMlZIZgu1cqZadXggQImPhbZ6l7iVqKVM8cxst9r+Tt+dkKNXApoGQd7d/837h1lj9N3TLMrROa6Ub0ovy0lh9r6REDKmkyf755ZgY+VCbxVsVZb7TJr8uLSusS5B9jEBU+aGklAZew0zHsz0qvb8u7ThuWFLDqX9JdZyVl2/49prWTSaMNn7SQM8TYETAzwE5BBjuBxzqpKFou4UuVSdoDIL3cXGf5x06y8QyK1XBSuzWIXXc3cCzx/1x1fMyUN8AeEQeV24NSr+jxjdb21Dx0b/9YYdtba3q7YusaocCUrfYYfWEJvQjt4ad34T2bpONlmZSohE3FXMPVO5dS3pdLG+o4dMpk3iCLW63HAfToKo+EkpXQ4SpPRkI0n+CsJwWcMJmLE3U/AMWfdHfW2vcEQZaBiKXqo+aYm585s7vy4RK+QD6xgiy42ZO4M5pZOdz8VoYAphFO0xvcpDRMepl40pVGUpgmN5k5780K6NSxBSb1qW8KQqSZfjtMvmjwB1bZfCXHJORaiBkHKgqzX1PO8kE29IUyAo+40GCbMoKThBMHHLITA5fKjuiwF4Odd8gEwhzkxQSKyPpZJ3ml3fcXQKVNiesuxKEbH3WCkqsyJyX9Sl43iR4NZLURyyaEOkXmFVQDiCtTSdJfP2P1MHuUiibl8ToR7VQS5K9W3uCixR1icz9gYjKN5H7ZkhSzrJjFNwGW3MTYl1aer9QgZkKbG3kEwUddrP/LCZELZkEVjY0/Ih2wSwDDypyn3Ofjj1HczWXxr27lDzrrs+tRk4N5gvzHpXp8S9j+bsI1a4MxabSJ8GFT/PvnF6pq0LwuN6LEx8iioZT+lEMMSfBYRq4oYpZILWWzb+G6VdFm4UC6OQRTYCnfj18pDbqVucEriCO3G8EKVTfXoVLiE701Nfu7HM7lqqgrn0t5oEFOB8YvSaQAjLxGUgQgiGuDDImEeHXmduKV0oHzbswMR6/IJYj0fcoZB2meF+Divkmga+JOHX0mhE7eOMeKGn2ky+2T/Hqa9MeKizJl81tjrm6K7RemyDeNdrF6C10O07cPX9+l1cWrWr7RZn14Xp4R9Uwl7el2cXhf/89fFcRu8A3Yjmw3ehVmOkOvNcuTxlclmlQc5xk+Dvdhf5/WXFmu70vOeXun1J4fs9MYhpW9prWe3lc/e6r2WDd7OUvff2uWl6VP5GkXbxLxjUu/s8OjDh3dH6eiKOYDBpmJ+tRT+TKivkKQsM2DFfmlgIvxw0fPqy8L/x8pi9JZq4qWr7tdSFH9VCl//AB2LN9kQGgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ad487a969305d310aed3703efaba10af"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Populate Impacted Services for Incident (Based on The Alert)">01ced72f73c200106ac71e57faf6a785</action_type>
+        <action_type_parent display_value="Populate Impacted Services for Incident (Based on The Alert)">2637d7a373c200106ac71e57faf6a7cd</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>01ced72f73c200106ac71e57faf6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>e5487a969305d310aed3703efaba10b1</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:59:22</sys_updated_on>
+        <ui_id>e4672bd1-5cbc-4f79-822d-74b07948665a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUy27bMBD8F54tQZRkUfKtSJAiQNoAcZpLEBgrPmyi1CMk5cQ1/O8lLdmx82hTNCjQI4fD3dlZjW7XCKiVTX1eGws15dOVOWdogpIkw3ESJySJsijCUQaUYD4mAkQGhEZohKTnpZhyRmJBEhq/5OWZ49VQcceExUxWrevGmeF6KSk3ShrrCEtQnWes1xHGeAwFDnjOaZCWRRKUkEdBKsZ5OiYZjHkSvlZls3F1mDStgtXNB5WjC6mY5jWa3N6NUAvazWG5RpP1s6v3GqGg5MpRdx2nQ8eL3obf+mRXrScYq2U9H84XQ83pDmw08xrxCPFHy2vGnTgByvARqqBmYBu9QhOrOwdoDuyyVqs9YyFr64ohz3008odrl0dR5JmCu3kp72/3x9ngeQ+LU7DglHTUdnqg0kXjR+idYlxAp+zJIdYTLlv/FfZPLJRq97pRXVV/7Z1B+wK7FTukM04Eb/2kXvswiJgumoerncozWW9NGS5VQ0HtT2CddWVnvZ416uT1M5d75IXPXPHKdZxV0LYOmbW6WcptFye6CufKHUKhmgenzsh5HfY5C90GIDxz+OkWvgEt/bhfXBn32Lf7Vsv7jm9TKIgogBRlMI5IHKQ5xUGeEghYiiEmiWCEYbQZIbMyJwqMeTLKbWh23/kxe9sGg2a9x/4J1bK1n5yoJR+82Iz+9m8QjX8ZAnr0lVsw3+f6KP+CQJKJFAKRlm5elqYusCwPMozTtBRZQXAZXnHqPvLXEv/HoX2H3l1ovdrP+vUBhmA+heQ4m1cH+BDP+KPimcTH4fSa3gjodX/1X4ZUTDloujiTXPm91V1VbtPyRngPN3Gc38Nd/JMI44IVOI+yQGRZEqRAcFCWNA6iiIqCsTwn+CMjfPcTiXKiztIHAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e5487a969305d310aed3703efaba10b1"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Execution With Task">c136b637673013004cdb007d2685ef83</action_type>
+        <action_type_parent display_value="Update Execution With Task">ba677f5eb70c13007f9bc5e1ee11a9a9</action_type_parent>
+        <attributes/>
+        <comment>Adds a reference to the actions executions table</comment>
+        <compiled_snapshot>c136b637673013004cdb007d2685ef83</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>ed487a969305d310aed3703efaba10b5</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:59:22</sys_updated_on>
+        <ui_id>a71ca633-f4a6-4286-a017-3e2af2a7ab77</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+WVXU/bMBSG/0uum8ppnDjlbgIxIW1Domy7QKg6/mqtuUlIHKCr+t933KRffHSgIbRpl319bL/nPX7Sq0UAwpkiP8trB7lQo3l9JoOjYEhFwgdRlDJGo5iQSFFKCJODNEuUJiLoBcbX0SROeRqzlMXE11Eh+bYuS7Euh5nCSpiOHdQ/JhVKt2Abry0WmkGcagqhpnwQUklpyEFmYRpFlHKdDlnE+xdKFJVcLnGnNHVpYf6tOwAVMTVWVioPjq6ue0EJFV7nVBUcLR4svdSvBa4slnq3Hy+ebsDNSy9VSis8X6hO+tRtvdjR0bl3E/UCde9ULhXa0GBr1QtmkEtwRTUPjlzVoFApkOe5nW8qpiZ3bZszuK/NT7w0HvR27m1tBjvSuIsIly7bJX0CDkZ4g3BNtUmtMELVbTJSaWisO97V2oLz0j+OdosDbte7C9vM8i9tLsHmgJ2pNDUaUaXv13fQtaNH0+JuE86pyVfRdIu2EGB3ShVUYnpqlPVzy5sZVz55cK4yvHHe5yJozOXjSbTiU7NQVs3Qz3gGZWnyybisiluz8oAtzfoTiz/62hZ36L02k7zfwtHHKUH/FPWTlfwNKuPD+IzHrEw15mtubhq1QodHjHDJIEwIIyGNZBxCmg5CEmcCWES0oDRY9oJ6Xh9bqOttjNjE+KbxIbShdvGN2wn4LaIypfuApm5Vl9Sy98cIRweRkHsEqHslGn8bujdyD+W64T66/m6VeZLag7Wv5Pn35tc8by4addYPdNXxXeNbyycP4B6txY7swVuRnRFC9tl+hut/leln2N2kvA/uJuf3oVbLhMcsClVKIKQIT8izLAlhyAhBjEDo7G+iNpOHHv5wsPe+8etZ6FoJV9yBcTvUJo/hTF7N4AusrBlEI+f4ZReXxffWyAGPHYPIiZqo6gGEZxu1ozB+Kwrpf8ngNuV9CLc5vwuFTPAsjrJhSDRLQhpHEHKtE/zv5IQJkiWMR29I4fUvQK9e9wALAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ed487a969305d310aed3703efaba10b5"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=99487a969305d310aed3703efaba101c"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=99487a969305d310aed3703efaba101c^sys_idNOT IN2d487a969305d310aed3703efaba10a6,6d487a969305d310aed3703efaba10a1,a1487a969305d310aed3703efaba10a8,a5487a969305d310aed3703efaba10a5"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a7fb238e93c51310aed3703efaba10c4</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>35ab6a91-0d11-4717-ad31-05f496653728</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>2d487a969305d310aed3703efaba10a6</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:43</sys_updated_on>
+        <ui_id>bcab5db8-9893-4ebb-853a-c3175c51d385</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2UW2sbMRCF/4rZ52XZS2wav5mWQKFtoAl5acMyK83aolppK2ntuMb/vTN7SUzj0LT0sU9eHWlmzpE+fIhsF9ou+Fu78l6tTbT8ch9HyrBG34fIQIPRMhLWSBWUNWUvxNEWdMcbK40uzJSfGUs/ZtaAMgENGIGzxko+KpVvNezvXl8hNkpLh6ObFhzNDOii5eGXrbBvsdRQoabGN8Eps6ZyJWlVp1BnlyITRb4o8jTN31xk1aKoslwWgFDQuanw7RRu9qFX4hdT8zzS/TTJOsm2sjSO8IFCSKTRNWiPcdSAkRCs2z8qDkFeG/0kbCg5tYv48INXP6h3Pp/zwRopo8Bh83FZjlc5yGJjlcDrlg0OSoBKjzXC6q4xn4Yc/AhYQ6fD9AikdJ76Ycum2cVoqb7Z2N3naeCVMn3AcVNbAfpxBYGuoeoCen4Y1NhQo7KBtqXLKVtnt6ovJi9Nsta0SGptdzSUSUtAsPGE7giSK9Lf9fIdOMUpPlIbKh5sVuCVKHsqqV1wFOHYX0v5vWNDQ8AxSjncBh3wwqk2rGjOFkfXx/g50ic0Hw6+q9hkApsSGNS1S04APR6/dmlayL7Xc7T/tPxfcH4J83qepfPznF8sznF+hvCX4c5/Azc/xyvZTtP0P9yncCtfDpCO2QYw/pbtewZ5mOAHbiQK5cnILWvvp3913tgTAEqcSjvrvnGEJ+34E9FjkvQfBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">affb238e93c51310aed3703efaba10be</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>6d487a969305d310aed3703efaba10a1</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:43</sys_updated_on>
+        <ui_id>f8097c84-2ec9-4c3f-a7bb-95f3c588049e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2U227TQBCGXyX42rJ8aCKau6ioEhJQiVS9gcoar8fJivWu2V0nDVHenRkf0pSmgiIuufP+O4d/Zj95H5jWN613t2bhnFzpYP7lPgykZo2+94GGGoN5IIwupZdG550QBhtQLV8sFFo/uVJA6ZUUwDET6Sba+MkSRWul31F4KV2jYHf3uiyxlqq0OLhqwFJvjzaY73+58rsGcwUFKiq+9FbqFaXLkk5VDFVyKRKRpbMsjeP07UVSzLIiScsMEDKKGxOvxiEnHzolfHF67ke6GzsZW7KtJA4DfPCoS6TWFSiHYVCDLsEbuzsqFqG80epRWEvtqVzAwQ9O/qDa6XTKgRXSjAL7y+MxH9bZy2JtpMCbhg32iodCDTnCqLbWn/o5+CGwglb58SFIaR3Vw4ZNs4vBUrVcm+3nseG11N2Aw6UyAtTxBJ7WULQeHT8MKqypUF5D09By8saajeySyUsdrRQdokqZLTVl4iIQbDyiHUF0Tfq7Tr4DK3mKj1SGknubBTgp8o5OKuctjXDo1pJ/b9lQP+AwSt5vgwKcsLLxC+qzwcH1IXyO9gnV+71rCzYZwToHhnVlI/EE18Phzdc2jrMyeY73a9P/BeeXMK2mSTw9z/nF7BznZwh/Ge70N3Dzc/wh23Ec/4f7FG7p8h7SYbau+V+zfc8g9x1cz02JQjoycsva+/Hvzhc7AkCKU2lr7Dce4VE7/ARRYGU+JwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">abfb238e93c51310aed3703efaba10c5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>bcab5db8-9893-4ebb-853a-c3175c51d385</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>a1487a969305d310aed3703efaba10a8</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:43</sys_updated_on>
+        <ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UUW/aMBD+KyzPEDkJYZQ31KnSpG2V2qovWxVd7AtYM3ZmO1CG+O87J4GiDbRq6uPe4u/Od993vi+7yDS+brx7MHPn5EJHs69Pw0jqgNH3LtKwwmgWcaOF9NLoogWG0RpUEwJzhdYPpBto4wegLILYDrgyDgVlCelqBdvHVyXzpVTCYs+hBkudPNpotvst5Lc1FgpKVFTz3lupF3RdCjpVDKrkiic8SydZylg6HSflJCuTVGSAkFHe4eL1QdLgU4sML2oN/Qh3h07GikArYcMInz1qQfRnFSiHw2gFWoA3dntEgspbrV6ApdSeykUh+dnJn1Q7zfOQWCFp5NgFj8ein2IH86WRHG/rQLBDPJSqv8ONalb6S6cjzB8raJQ/zJ+QxlE9rAPpwKKnVN0vzebu0PBG6lZgH1SGgzqewNMYysajCw+DCldUqFhBXdNwitqatWwvE5dVvFB0iCtlNtQ07FcMPBCPaUYQ3xD+oYUfwcqg4jOVocsdzRKc5EW7i1TOW5Kwb8dS/GgCoU5gL6XopkEJjltZ+zn1WWPPej/8c5FPdni3m2Q8ZeP8/WhaMTYaV+V4BJMpfZU5pgA4FWMe3yGnl4+dB4/7/btvDWOZuL6w6m9S8y0ccQV5lScsP++I8eScI8544bIN0r/YIDzcK13AGPtvg1MbSFd069xra5v/swuewsp3HVy3NwK5dETkIWAfD3/9ENjSAkh+Cm2M/R4kvGD7X4JDZRg/BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a3fb238e93c51310aed3703efaba10c3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>f8097c84-2ec9-4c3f-a7bb-95f3c588049e</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>a5487a969305d310aed3703efaba10a5</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:43</sys_updated_on>
+        <ui_id>35ab6a91-0d11-4717-ad31-05f496653728</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXW/TMBT9K1We08hJmkL7NgGTJgGT2LQXNkWOfdNaOLaxnXal6n/nOh9dxToNAY+8xed+nXN9nH2kW29a7271hXNipaLl14c4Eipg+L2PFG0gWkZMKy680KrsgDjaUNmGwJVigoPyE+EmSvsJ9Z6yNXBM4cIZSXd3r2eytZDcwjDdUIszPNhouf8l5HcGSkkrkNjwxluhVlguOJ5qQut0wVKWZ/M8IyR7O0ureV6lGc8p0BzzxsJ3o5jJxw6JX1QZ5iHuxkna8kArJXEEjx4UR/rLmkoHcdRQxanXdndELFB+reQTsBbKY7soJD868QN7Z0UREmtAjQz64PFYDivsYbbWgsG1CQR7xNNKDjVMy7ZRn3sdYflQ01b6cfmItA77gQmkA4uBUn2z1tsv48BLoTqBQ1BqRuXxhBdmRdV6cOFiQEKDjcqGGoPLKY3VG9EVI5cmWUk8JLXUWxwanJVQFognuCOaXCL+voPvqBVBxSdsg8U9zYo6wcrOhdjOW5Rw6NZSfm8DoV7gIKXst4EJjllh/AXO2cDA+hA/t/CJe/f7tCIL9A2Zkjx9M50tUj5d5Hk9rbICshnag8yKRLgPjfG7w+G+JSTnHaFn/v6rXv/iBSxoURcpKc6/gNn83As44/2XbZ+9Yvug5TddTwj5b/tT2wtX9vYdtHXD/9j1D8Hi/QTX+4YDEw6J3Absavy/h8AODSDYKbTV9luQ8IQdfgIOPGooKQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=99487a969305d310aed3703efaba101c"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=99487a969305d310aed3703efaba101c"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_99487a969305d310aed3703efaba101c"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_executionid</element>
+        <help/>
+        <hint/>
+        <label>executionId</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>21487a969305d310aed3703efaba1075</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_username</element>
+        <help/>
+        <hint/>
+        <label>userName</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>21487a969305d310aed3703efaba107b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_userdisplayname</element>
+        <help/>
+        <hint/>
+        <label>userDisplayName</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>21487a969305d310aed3703efaba1081</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_alertruleid</element>
+        <help/>
+        <hint/>
+        <label>alertRuleId</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>69487a969305d310aed3703efaba105c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_alertgr</element>
+        <help/>
+        <hint/>
+        <label>alertGR</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:40</sys_created_on>
+        <sys_id>69487a969305d310aed3703efaba1062</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:40</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_alertrulename</element>
+        <help/>
+        <hint/>
+        <label>alertRuleName</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:37:39</sys_created_on>
+        <sys_id>e9487a969305d310aed3703efaba1048</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:37:39</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_99487a969305d310aed3703efaba101c"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_99487a969305d310aed3703efaba101c"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>53fb634e93c51310aed3703efaba1017</copied_from>
+        <copied_from_name/>
+        <description>Creates an Incident</description>
+        <flow_priority/>
+        <internal_name>copy_of_copy_of_create_incident</internal_name>
+        <label_cache>[{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.affectedcis","label":"7 - Calculate Values (Based On The Alert)➛affectedCis","reference_display":"affectedCis","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"2c9941e1-3d4c-4fce-9fde-59dc5c6e12e3"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.incidentimpact","label":"7 - Calculate Values (Based On The Alert)➛incidentImpact","reference_display":"incidentImpact","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"a218dade-6dc7-452d-9428-7b5d3b597c6c"}},{"name":"subflow.ah_alertgr.metric_name","label":"Input➛alertGR➛Metric Name","reference":"","reference_display":"Metric Name","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"metric_name"},{"name":"subflow.ah_alertrulename","label":"Input➛alertRuleName","reference":"","reference_display":"","type":"string","base_type":"string","column_name":""},{"name":"subflow.ah_userdisplayname","label":"Input➛userDisplayName","reference":"","reference_display":"","type":"string","base_type":"string","column_name":""},{"name":"subflow.ah_username","label":"Input➛userName","type":"string","base_type":"string"},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.impactedServicesText","label":"7 - Calculate Values (Based On The Alert)➛impactedServicesText","reference_display":"impactedServicesText","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"d52ed1d1-1115-4d93-b1f2-8ac0a8e29c3a"}},{"name":"7ceb219c-e378-4a36-a7a2-86f64fd554f4.incidentSeverity","label":"2.1.1.1➛incidentSeverity","reference_display":"incidentSeverity"},{"name":"7ceb219c-e378-4a36-a7a2-86f64fd554f4.severity","label":"2.1.1.1➛severity","reference_display":"severity"},{"name":"7ceb219c-e378-4a36-a7a2-86f64fd554f4.ciOrNode","label":"2.1.1.1➛descriptionValue","reference_display":"descriptionValue"},{"name":"subflow.ah_alertgr.severity","label":"Input➛alertGR➛Severity","reference":"","reference_display":"Severity","type":"choice","base_type":"choice","parent_table_name":"em_alert","column_name":"severity","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Critical"}},"sequence":1.0,"used":false,"label":"Critical","selected":false,"image":"","reference":false,"rawLabel":"Critical","missing":false,"value":"1"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Major"}},"sequence":2.0,"used":false,"label":"Major","selected":false,"image":"","reference":false,"rawLabel":"Major","missing":false,"value":"2"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Minor"}},"sequence":3.0,"used":false,"label":"Minor","selected":false,"image":"","reference":false,"rawLabel":"Minor","missing":false,"value":"3"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Warning"}},"sequence":4.0,"used":false,"label":"Warning","selected":false,"image":"","reference":false,"rawLabel":"Warning","missing":false,"value":"4"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"OK"}},"sequence":5.0,"used":false,"label":"OK","selected":false,"image":"","reference":false,"rawLabel":"OK","missing":false,"value":"5"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Clear"}},"sequence":6.0,"used":false,"label":"Clear","selected":false,"image":"","reference":false,"rawLabel":"Clear","missing":false,"value":"0"}]},{"name":"1ef3dd36-d7fa-494d-bc45-c2e21ad8176b.table_name","label":"12 - Update Record➛Alert Table","reference":"em_alert","reference_display":"Alert","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1ef3dd36-d7fa-494d-bc45-c2e21ad8176b.record","label":"12 - Update Record➛Alert Record","reference":"em_alert","reference_display":"Alert","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f7a36f4a-f4b2-4d44-bad8-61144bf6971b.Table","label":"9 - Create Task➛Incident Table","reference":"incident","reference_display":"Incident","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2715b80a-a76c-4b5c-a83e-729fc2ce26f2.link","label":"8 - Generate Link To Table Record➛link","reference_display":"link","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"5e1b2aac-227a-4104-a878-90b71de92ae1"}},{"name":"f7a36f4a-f4b2-4d44-bad8-61144bf6971b.Record","label":"9 - Create Task➛Incident Record","reference":"incident","reference_display":"Incident","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"94bfe0f7-e27b-4404-be46-51ecc93cc74d.urgencyValue","label":"2.1.1.2➛urgencyValue","reference_display":"urgencyValue"},{"name":"65c72f56-b135-4897-9774-96bfeb8ab07a.descriptionValue","label":"2.1.1.1➛descriptionValue","reference_display":"descriptionValue"},{"name":"1b09f190-0317-491d-933f-b25e24abe045.isEmpty","label":"1 - Check if Input is empty or null➛isEmpty","reference_display":"isEmpty","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"b2f702dc-f67f-49aa-95c8-f252df453272"}},{"name":"subflow.ah_alertgr.number","label":"Input➛alertGR➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"number"},{"name":"6054424d-f2c4-4066-98e5-a3e31c72693e.isEmpty","label":"1➛isEmpty","reference_display":"isEmpty"},{"name":"09902e5b-bb8b-487a-95dc-0fcb579d2b26.localIncidentRecord.number","label":"2.1➛localIncidentRecord➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"incident","column_name":"number"},{"name":"subflow.ah_alwaystrue","label":"Input➛alwaysTrue","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":""},{"name":"5a399a51-41da-4b5a-9e73-5fe49ffddd44.remoteGlideRecord","label":"2.2.2➛remoteGlideRecord","reference":"incident","reference_display":"Incident"},{"name":"subflow.ah_alertgr","label":"Input➛alertGR","reference":"em_alert","reference_display":"Alert","type":"reference","base_type":"reference","column_name":"","attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"ad7964d9-b8a5-4780-95f4-6431e9fd1219","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"e74c6aaa-050f-4124-a6fa-d825eead2301.remoteURL","label":"2.2.1➛remoteURL","reference_display":"remoteURL"},{"name":"subflow.ah_alertgr.classification","label":"Input➛alertGR➛Classification","reference":"","reference_display":"Classification","type":"choice","base_type":"choice","parent_table_name":"em_alert","column_name":"classification","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"IT"}},"sequence":0.0,"used":false,"label":"IT","selected":false,"image":"","reference":false,"rawLabel":"IT","missing":false,"value":"0"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Security"}},"sequence":1.0,"used":false,"label":"Security","selected":false,"image":"","reference":false,"rawLabel":"Security","missing":false,"value":"1"}]},{"name":"831f5a24-74ab-44c0-b424-131e3c1575b5.isRemoteUrlDefine","label":"2.1➛isRemoteUrlDefine","reference_display":"isRemoteUrlDefine"},{"name":"subflow.ah_alertgr.incident.sys_id","label":"Input➛alertGR➛Task➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"task","column_name":"sys_id"},{"name":"subflow.ah_alertgr.incident","label":"Input➛alertGR➛Task","reference":"task","reference_display":"Task","type":"reference","base_type":"reference","parent_table_name":"em_alert","column_name":"incident"},{"name":"09902e5b-bb8b-487a-95dc-0fcb579d2b26.localIncidentRecord","label":"2.1➛localIncidentRecord","reference":"incident","reference_display":"Incident"},{"name":"0597f06c-82eb-4d30-a5fc-915fdbebe9e6.urgencyValue","label":"2.2.4➛urgencyValue","reference_display":"urgencyValue"},{"name":"c8d58b00-cbeb-4565-9c8f-5dc1ee8baf12.descriptionValue","label":"2.2.3➛descriptionValue","reference_display":"descriptionValue"},{"name":"f81694c2-a3d8-4d6a-9193-9e5a986b8ef9.descriptionValue","label":"2.2➛descriptionValue","reference_display":"descriptionValue"},{"name":"subflow.ah_alertruleid","label":"Input➛alertRuleId","reference":"","reference_display":"","type":"string","base_type":"string","column_name":""},{"name":"5a399a51-41da-4b5a-9e73-5fe49ffddd44.remoteGlideRecord.number","label":"2.2.2➛remoteGlideRecord➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"incident","column_name":"number"},{"name":"75fa5939-b358-416a-b58a-49c93eee493a.urgencyValue","label":"2.2➛urgencyValue","reference_display":"urgencyValue"},{"name":"subflow.ah_alertgr.incident.number","label":"Input➛alertGR➛Task➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"task","column_name":"number"},{"name":"subflow.ah_executionid","label":"Input➛executionId","reference":"","reference_display":"","type":"string","base_type":"string","column_name":""},{"name":"subflow.ah_alertgr.maintenance","label":"Input➛alertGR➛Maintenance","reference":"","reference_display":"Maintenance","type":"boolean","base_type":"boolean","parent_table_name":"em_alert","column_name":"maintenance"},{"name":"1777f912-767e-4645-ab9b-f904adacc7b2.incidentGR","label":"2.3➛incidentGR","reference":"incident","reference_display":"Incident"},{"name":"1777f912-767e-4645-ab9b-f904adacc7b2.incidentGR.number","label":"2.3➛incidentGR➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"incident","column_name":"number"},{"name":"3409e234-af6a-44be-8998-0a4b85c1fbca.isRemoteUrlDefine","label":"2➛isRemoteUrlDefine","type":"boolean","base_type":"boolean"},{"name":"subflow.ah_variable","label":"Input➛userName","type":"string","base_type":"string"},{"name":"subflow.ah_variable5","label":"Input➛userDisplayName","type":"string","base_type":"string"},{"name":"fc8be20d-78d0-4fa1-a6db-adc0be78c6bf.link","label":"2.6➛link","reference_display":"link"},{"name":"f7b4cdbb-c06a-4de9-b663-c570b82618ea.urgencyValue","label":"2.3➛urgencyValue","reference_display":"urgencyValue"},{"name":"dcfc9893-c181-4478-94a2-aa89c3d56c4d.record","label":"2.7➛Alert Record","reference":"em_alert","reference_display":"Alert"},{"name":"dcfc9893-c181-4478-94a2-aa89c3d56c4d.table_name","label":"2.7➛Alert Table","reference":"em_alert","reference_display":"Alert"},{"name":"subflow.ah_alertgr.description","label":"Input➛alertGR➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"description"},{"name":"subflow.ah_alertgr.cmdb_ci","label":"Input➛alertGR➛Configuration item","reference":"cmdb_ci","reference_display":"Configuration Item","type":"reference","base_type":"reference","parent_table_name":"em_alert","column_name":"cmdb_ci"},{"name":"06499ce7-2947-45e2-b444-2239649a8d3a.link","label":"2.4➛link","reference_display":"link"},{"name":"63ac68e1-29a4-4051-abb2-5f3240b62165.Table","label":"2.5➛Incident Table","reference":"incident","reference_display":"Incident"},{"name":"63ac68e1-29a4-4051-abb2-5f3240b62165.Record","label":"2.5➛Incident Record","reference":"incident","reference_display":"Incident"},{"name":"31bfdd01-e317-4fa2-ba7f-a47369fb9cfd.record","label":"2.6➛Alert Record","reference":"em_alert","reference_display":"Alert"},{"name":"31bfdd01-e317-4fa2-ba7f-a47369fb9cfd.table_name","label":"2.6➛Alert Table","reference":"em_alert","reference_display":"Alert"},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.ciOrNode","label":"7 - Calculate Values (Based On The Alert)➛ciOrNode","reference_display":"ciOrNode","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"52b3bf4b-e018-43f2-8ddf-de7e622f7510"}},{"name":"subflow.ah_alertgr.resource","label":"Input➛alertGR➛Resource","reference":"","reference_display":"Resource","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"resource"},{"name":"subflow.ah_alertgr.type.name","label":"Input➛alertGR➛Type➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"em_event_type","column_name":"name"},{"name":"subflow.ah_alertgr.source","label":"Input➛alertGR➛Source","reference":"","reference_display":"Source","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"source"},{"name":"subflow.ah_alertgr.sn_services","label":"Input➛alertGR➛Impacted Services","reference":"","reference_display":"Impacted Services","type":"integer","base_type":"integer","parent_table_name":"em_alert","column_name":"sn_services"},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.severity","label":"7➛severity","reference_display":"severity"},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.incidentSeverity","label":"7➛incidentSeverity","reference_display":"incidentSeverity"},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.incidentUrgency","label":"7 - Calculate Values (Based On The Alert)➛incidentUrgency","reference_display":"incidentUrgency","type":"integer","base_type":"integer","attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"c9fa57db-5604-4256-b647-b98c328a0d86"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.variable","label":"7 - Calculate Values (Based On The Alert)➛contactType","reference_display":"contactType","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"ba939eac-7398-4afe-8d4c-ff939666881f"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record","label":"5 - Look Up Record➛Alert Record","reference":"em_alert","reference_display":"Alert","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Table","label":"5 - Look Up Record➛Alert Table","reference":"em_alert","reference_display":"Alert","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","filter_table_source":"v_cluster_transaction"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.impactedserviceslist","label":"7 - Calculate Values (Based On The Alert)➛impactedServicesList","reference_display":"impactedServicesList","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"c939322c-a3ea-4666-8bc2-962929adce04"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.incidentinput","label":"7➛incidentInput","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"a218dade-6dc7-452d-9428-7b5d3b597c6c"}},{"name":"subflow.ah_alertgr.sys_id","label":"Input➛alertGR➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"em_alert","column_name":"sys_id"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.state","label":"5 - Look Up Record➛Alert Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"em_alert","column_name":"state","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Open"}},"sequence":1.0,"used":false,"label":"Open","selected":false,"image":"","reference":false,"rawLabel":"Open","missing":false,"value":"Open"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Reopen"}},"sequence":2.0,"used":false,"label":"Reopen","selected":false,"image":"","reference":false,"rawLabel":"Reopen","missing":false,"value":"Reopen"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Flapping"}},"sequence":3.0,"used":false,"label":"Flapping","selected":false,"image":"","reference":false,"rawLabel":"Flapping","missing":false,"value":"Flapping"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Closed"}},"sequence":4.0,"used":false,"label":"Closed","selected":false,"image":"","reference":false,"rawLabel":"Closed","missing":false,"value":"Closed"}]},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.status","label":"5 - Look Up Record➛Status","reference_display":"Status","type":"choice","base_type":"choice","choices":[{"label":"Error","value":"1","order":0.0},{"label":"Success","value":"0","order":1.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"5e478657-3a84-4a60-a92b-d3e80005ad34"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.error_message","label":"5 - Look Up Record➛Error Message","reference_display":"Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"87687532-9e3d-4497-a88e-90f45bfb9adb"}},{"name":"1b09f190-0317-491d-933f-b25e24abe045.__action_status__","label":"1 - Check if Input is empty or null➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FD8d3d7a960d45d310ead5cab13940264d","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1b09f190-0317-491d-933f-b25e24abe045.__dont_treat_as_error__","label":"1 - Check if Input is empty or null➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.__action_status__","label":"5 - Look Up Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FD1d3d7a962b45d310c2869b05a22a3e54","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.__dont_treat_as_error__","label":"5 - Look Up Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.__action_status__","label":"7 - Calculate Values (Based On The Alert)➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FD953d7a965445d3108ddbb5ca5c1fc05e","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"01115a91-e8ec-4b93-ba80-4f584576a5e3.__dont_treat_as_error__","label":"7 - Calculate Values (Based On The Alert)➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2715b80a-a76c-4b5c-a83e-729fc2ce26f2.__action_status__","label":"8 - Generate Link To Table Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDd13d7a965c45d3108371f1f094118e66","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2715b80a-a76c-4b5c-a83e-729fc2ce26f2.__dont_treat_as_error__","label":"8 - Generate Link To Table Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f7a36f4a-f4b2-4d44-bad8-61144bf6971b.__action_status__","label":"9 - Create Task➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDd13d7a96e145d31001854d69102ebb6a","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f7a36f4a-f4b2-4d44-bad8-61144bf6971b.__dont_treat_as_error__","label":"9 - Create Task➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e4672bd1-5cbc-4f79-822d-74b07948665a.__action_status__","label":"10 - Populate Impacted Services for Incident (Based on The Alert)➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDdd3d7a965645d31056fd58e6d7fc3170","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e4672bd1-5cbc-4f79-822d-74b07948665a.__dont_treat_as_error__","label":"10 - Populate Impacted Services for Incident (Based on The Alert)➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1264b3e8-ea7c-46aa-a064-02063a5db2fc.__action_status__","label":"11 - Add Affected CIs to Incident➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FD1d3d7a961545d310d77df7e94bc57b77","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"58256b92-9bf2-4f7b-8715-46fd0d8dc05a"}},{"name":"1264b3e8-ea7c-46aa-a064-02063a5db2fc.__dont_treat_as_error__","label":"11 - Add Affected CIs to Incident➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","uiTypeLabel":"True/False","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"0d3aa54e-e935-4eb2-8761-d06871180363"}},{"name":"1ef3dd36-d7fa-494d-bc45-c2e21ad8176b.__action_status__","label":"12 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FD953d7a966c45d310dd5805cdd4c60b7b","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"1ef3dd36-d7fa-494d-bc45-c2e21ad8176b.__dont_treat_as_error__","label":"12 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a71ca633-f4a6-4286-a017-3e2af2a7ab77.__action_status__","label":"13 - Update Execution With Task➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FD593d7a96b245d31094b95ca522977482","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"a71ca633-f4a6-4286-a017-3e2af2a7ab77.__dont_treat_as_error__","label":"13 - Update Execution With Task➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.description","label":"5 - Look Up Record➛Alert Record➛Description","reference":"","reference_display":"Description","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"description"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.severity","label":"5 - Look Up Record➛Alert Record➛Severity","reference":"","reference_display":"Severity","type":"choice","base_type":"choice","parent_table_name":"em_alert","column_name":"severity","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","reference":false,"rawLabel":"-- None --","missing":false,"value":""},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Critical"}},"sequence":1.0,"used":false,"label":"Critical","selected":false,"image":"","reference":false,"rawLabel":"Critical","missing":false,"value":"1"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Major"}},"sequence":2.0,"used":false,"label":"Major","selected":false,"image":"","reference":false,"rawLabel":"Major","missing":false,"value":"2"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Minor"}},"sequence":3.0,"used":false,"label":"Minor","selected":false,"image":"","reference":false,"rawLabel":"Minor","missing":false,"value":"3"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Warning"}},"sequence":4.0,"used":false,"label":"Warning","selected":false,"image":"","reference":false,"rawLabel":"Warning","missing":false,"value":"4"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"OK"}},"sequence":5.0,"used":false,"label":"OK","selected":false,"image":"","reference":false,"rawLabel":"OK","missing":false,"value":"5"},{"parameters":{"name":"em_alert","dependent_values":[""],"dependent_values_map":{"":"Clear"}},"sequence":6.0,"used":false,"label":"Clear","selected":false,"image":"","reference":false,"rawLabel":"Clear","missing":false,"value":"0"}]},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.number","label":"5 - Look Up Record➛Alert Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"number"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.metric_name","label":"5 - Look Up Record➛Alert Record➛Metric name","reference":"","reference_display":"Metric name","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"metric_name"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.type.name","label":"5 - Look Up Record➛Alert Record➛Type➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"em_event_type","column_name":"name"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.source","label":"5 - Look Up Record➛Alert Record➛Source","reference":"","reference_display":"Source","type":"string","base_type":"string","parent_table_name":"em_alert","column_name":"source"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.cmdb_ci","label":"5 - Look Up Record➛Alert Record➛Configuration item","reference":"cmdb_ci","reference_display":"Configuration Item","type":"reference","base_type":"reference","parent_table_name":"em_alert","column_name":"cmdb_ci","usedInstances":{"f7a36f4a-f4b2-4d44-bad8-61144bf6971b":["company"]}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.sys_id","label":"5 - Look Up Record➛Alert Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"em_alert","column_name":"sys_id"},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.sys_domain","label":"5 - Look Up Record➛Alert Record➛Domain","reference":"domain","reference_display":"Domain","type":"domain_id","base_type":"domain_id","parent_table_name":"em_alert","column_name":"sys_domain","usedInstances":{"f7a36f4a-f4b2-4d44-bad8-61144bf6971b":["sys_domain"]}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.cmdb_ci.sys_domain","label":"5 - Look Up Record➛Alert Record➛Configuration item➛Domain","reference":"domain","reference_display":"Domain","type":"domain_id","base_type":"domain_id","parent_table_name":"cmdb_ci","column_name":"sys_domain","usedInstances":{"f7a36f4a-f4b2-4d44-bad8-61144bf6971b":["sys_domain"]}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.cmdb_ci.company.banner_text","label":"5 - Look Up Record➛Alert Record➛Configuration item➛Company➛Banner text","reference":"","reference_display":"Banner text","type":"string","base_type":"string","parent_table_name":"core_company","column_name":"banner_text","usedInstances":{"f7a36f4a-f4b2-4d44-bad8-61144bf6971b":["company"]}},{"name":"63c20457-8f00-4fb4-a680-4b5e2aae8d4c.Record.cmdb_ci.company","label":"5 - Look Up Record➛Alert Record➛Configuration item➛Company","reference":"core_company","reference_display":"Company","type":"reference","base_type":"reference","parent_table_name":"cmdb_ci","column_name":"company","usedInstances":{"f7a36f4a-f4b2-4d44-bad8-61144bf6971b":["company"]}}]</label_cache>
+        <master>true</master>
+        <name>Nexus - Create Alert Incident</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e83d3a969345d310aed3703efaba101b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:47</sys_updated_on>
+        <type>subflow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=e83d3a969345d310aed3703efaba101b"/>
+    <sys_variable_value action="delete_multiple" query="document_key=e83d3a969345d310aed3703efaba101b"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=e83d3a969345d310aed3703efaba101b"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=e83d3a969345d310aed3703efaba101b^sys_idNOT INa83d3a969345d310aed3703efaba101d"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>e83d3a969345d310aed3703efaba101b</id>
+        <name>Nexus - Create Alert Incident</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:10</sys_created_on>
+        <sys_id>a83d3a969345d310aed3703efaba101d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:10</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=a83d3a969345d310aed3703efaba101d"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=e83d3a969345d310aed3703efaba101b^sys_idNOT IN013d3a969345d310aed3703efaba10cc,743d3a969345d310aed3703efaba10a7,783d3a969345d310aed3703efaba109b,7c3d3a969345d310aed3703efaba108f,e83d3a969345d310aed3703efaba102b,f03d3a969345d310aed3703efaba1084"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=eedda170-0c77-4532-8324-ab3f919628c7</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_userdisplayname</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>userDisplayName</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</model>
+        <model_id>e83d3a969345d310aed3703efaba101b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <next_element/>
+        <order>6</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>013d3a969345d310aed3703efaba10cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:12</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=013d3a969345d310aed3703efaba10cc"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=88d85f8d-1d78-4286-9c72-e958f4ff07bd</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_username</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>userName</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</model>
+        <model_id>e83d3a969345d310aed3703efaba101b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <next_element/>
+        <order>5</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:11</sys_created_on>
+        <sys_id>743d3a969345d310aed3703efaba10a7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=743d3a969345d310aed3703efaba10a7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=195a05bc-799f-417a-93c2-11168f4e11ab</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_executionid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>executionId</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</model>
+        <model_id>e83d3a969345d310aed3703efaba101b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:11</sys_created_on>
+        <sys_id>783d3a969345d310aed3703efaba109b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=783d3a969345d310aed3703efaba109b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=ad7964d9-b8a5-4780-95f4-6431e9fd1219</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_alertgr</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>alertGR</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</model>
+        <model_id>e83d3a969345d310aed3703efaba101b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="em_alert">em_alert</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:11</sys_created_on>
+        <sys_id>7c3d3a969345d310aed3703efaba108f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=7c3d3a969345d310aed3703efaba108f"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=bba00bad-4727-415a-a626-77c5c344f77e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_alertrulename</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>alertRuleName</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</model>
+        <model_id>e83d3a969345d310aed3703efaba101b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:10</sys_created_on>
+        <sys_id>e83d3a969345d310aed3703efaba102b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:10</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e83d3a969345d310aed3703efaba102b"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=a99c0bdb-5930-4a9e-aa6a-b8e5868c479d</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>ah_alertruleid</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>alertRuleId</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</model>
+        <model_id>e83d3a969345d310aed3703efaba101b</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:11</sys_created_on>
+        <sys_id>f03d3a969345d310aed3703efaba1084</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f03d3a969345d310aed3703efaba1084"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=e83d3a969345d310aed3703efaba101b"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e83d3a969345d310aed3703efaba101b"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=e83d3a969345d310aed3703efaba101b"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=e83d3a969345d310aed3703efaba101b^sys_idNOT IN053d7a969345d310aed3703efaba101d,0d3d7a969345d310aed3703efaba1021,4d3d7a969345d310aed3703efaba1018,813d7a969345d310aed3703efaba1023,853d7a969345d310aed3703efaba101a,893d7a969345d310aed3703efaba101e,8d3d7a969345d310aed3703efaba101b,c13d7a969345d310aed3703efaba1020,c93d7a969345d310aed3703efaba1024"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Generate Link To Table Record">d5d05a14673013001e44007d2685ef94</action_type>
+        <action_type_parent display_value="Generate Link To Table Record">827fcad0673013001e44007d2685ef3c</action_type_parent>
+        <attributes/>
+        <comment>Generates the link to the Alert Rule for the work notes</comment>
+        <compiled_snapshot>d5d05a14673013001e44007d2685ef94</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>053d7a969345d310aed3703efaba101d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:12</sys_updated_on>
+        <ui_id>2715b80a-a76c-4b5c-a83e-729fc2ce26f2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9L35uKuejTtu3CYSEtIE0Nl7QFLn2TWvNdYLjAF3V/77rOO2AMtZqe5gQL5Hu9XF8zvE98s2acOFUZc5N47gRcLVqziWZEkrFKE/imOV5FqeUxpBllOYyYeMRlABkQJTHxRNJRzzOWJ7SfdwkR5zhS0AkXxSOzzR05YDccd36NiwLrsG6YskNn8MSjCtsqz1EqqbWfHX9Z6RYKC0tGDK9+TYgNbd4hgNLputnS4dy1nwGGqEd44vA+GUdblX7buOsMvO+/tjvvto2Kys9m3hA4MGBkYA0Sq4bGBAUI7mr7IpMnW2xYYHLS6NXO8RCGYc/Ix770KgfeNyYUuqRJaAyAWF1Vxa9caFdnnLHkUkrXGt7qFhUSkATPJFQ8la7k8e9ALis/WiELZ3mfnel26W5CHaQ3Q+294SdtkESUHulnnsvpLxaVPeftyzPlOlM6Rd1JbjeVdyhdbPWeT5r0qovz1wOnT2fQYexWPK6xk5R2+pOdacg6eVwrrEYlrq6R3aNmpthGP4h3gAfnmH/tGtfc6u83E/4G9zsj/tq1G0LXTQYjgywFKIkEzTKZFxG49koxQ8FSEVcilSQzYA0q+ZE86b5ZRTeUHHbepnBtt6gInjstwiravcBSd1B78Vm8LcRBfnquMsno21B4LAidSUfhXS9btqZ922IkC6EPnhKbjb7MX0Ve1xQD2C+DWrgHaz5vZ5jwpq8h/UNhDVJmEgmKYsmeSairKRZxHMMa56OZ0LyWORj9j+Flb36NvH0yXBrZb734/PsVX05hB50eGR36ONCe4CCbWg9/9NAZe+N3dd2THjT9/C+gfAyEacjlrOITxiGV2STaCwZRJOYSjFO0pQy+Ifh/fYTuAoHRw4LAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=053d7a969345d310aed3703efaba101d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Add Affected CIs to Incident">29978f6eb7c36010988c9129ce11a984</action_type>
+        <action_type_parent display_value="Add Affected CIs to Incident">2a0331d2b7472010988c9129ce11a93d</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>29978f6eb7c36010988c9129ce11a984</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <generation_source/>
+        <order>11</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>0d3d7a969345d310aed3703efaba1021</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:12</sys_updated_on>
+        <ui_id>1264b3e8-ea7c-46aa-a064-02063a5db2fc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/71Uy27bMBD8F54tQy9LlG9FghQB2gaI01yKwFiSS5soRSkUlcQ1/O+lLMVRXkXaBjlyuMudneXsjy0B7lRlTk3jwHBcbJpTQeYEUcaU5zHLwyQOo7CglBdRXHCMIihERiZEdXHJrMipzJDlPMmexVHq4wyU6CMdND8/W3++Ad12wHYrc0gymUIgUxYHqUjTgIGgQRZFacpkVuQRm54jr6zY7XymUE2tYXM5POARvlZaWDRk/uNqQmqwvpZDS+bbJ1dvJauBoR6zfcreberubFGif5zjAH0Z8s5HuKfdUYkmBO8cGoGegwTd4ISUYAS4ym7I3NnWAxZBnBm9OUSslXF9jyXcNeqXL5rEk1HdnhMZQctBH3910V/JY3Cw8BW4a+1BskpxbHpZBEpotTsaY33AWd19iz7FAdOjgrzSbWm+9cKQwyOjsbSNJ4N113PXxdCSXKyr24NAJ8rs5RkudcVBj0IRLF+fKNTd4ExbMuzUB+esYq3ruG5Jqy6eT6MHX5oHaiw9n2UJda3Malnb6kbtOfiWyulK+8NU6urWc2/Uykx7a0z9pGB64vHjPXwJVnWCfPXP7Em16rtR1y3ujSMyEaah/8mCIgvSnPKAIYRBylGmcTgTECZkNyHNpjnS0DQPMvomltdtJ0Iv6iDfsp9Cl8Ktqt0nT+oGB6V2k/81cF78yRNF9mABkBK5Q8FV88jFYRRFMyiiACnyIGVF4l1MfcdyRtNZnsEMk+ko+SUr/+Mrf2f/N7R6b//7Qkf7Xl8UYFgEjf+QZvVkCyzuwWEFxO+1AmgYho+XwCsL4P3N/zHGf8XgB5Ufu/ug84dYO5YZpWEWBzRmRZBmPA2oYBDkiWS5ZDLJ6OwdrX31G4O3yoSdBwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0d3d7a969345d310aed3703efaba1021"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Check if Input is empty or null">cc16f237673013004cdb007d2685efc5</action_type>
+        <action_type_parent display_value="Check if Input is empty or null">e794e78293330300415c74aff67ffb80</action_type_parent>
+        <attributes/>
+        <comment>Checks if the incident field is empty</comment>
+        <compiled_snapshot>cc16f237673013004cdb007d2685efc5</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>4d3d7a969345d310aed3703efaba1018</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:12</sys_updated_on>
+        <ui_id>1b09f190-0317-491d-933f-b25e24abe045</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/5VTy27bMBD8F55tgbLl561IECBA2wB1m0sQCCtyaROgKIUPJ6rhf+/SkpwiubQnYWdnuTND6unEQATd2HvrA1iBu87fS7ZllZqrHDb5cjUv8jnnORYF5ys5W64XqPIlmzCdeHydL9VsviIeT7xCyOqdJxfEs1AjMeFQHsFEJKT/btnp5GOlTPOaURMMurB3mbZCS7Qhs7Gu0J3PNCC1bw10j/87Jw7aSIeWbZ+eJ6wFR1ICOrY9fWj9qxcDFRqijk4+ewtdmxAfnLb7of46TO1GsHEyqcgnDN8CWom0XoHxOGE1WAmhcR3bBhcJcAjywZruyjhoG+gwlrhvXv+mdWvOeWIqJEcC++61LIf4eljdQgBSEkWIbqCKQ6MF+j4LiQqiCTd/Yz3hoU1PpR8JUJlxujGxtt/7KNj1gPG2CImeRGCbnCbtgxG1OzSvP0aVd9peQhmaphFgrhUEiq6KIek5sah/fki5Rz7ljAZr2ljW0LaElK1rjvqyhUTX2d5QkaWHROq83tus/xkyugHI7gi/vcCP4HSy+42OoeG07pfVLxEvv0pebXghl+tpgWo+LRYI0yoXYrrarJSYIahizdl5wnznbwx4/x4U3VD5EpPNPrYhoLLPOI0Ip9vwhUQdccji/PwHLigM+LQDAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4d3d7a969345d310aed3703efaba1018"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment>Updates the Alert record with the incident details</comment>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <generation_source/>
+        <order>12</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>813d7a969345d310aed3703efaba1023</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:12</sys_updated_on>
+        <ui_id>1ef3dd36-d7fa-494d-bc45-c2e21ad8176b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTU/jMBD9K1HOTeQkbhK4IRASEgtSQVwWNprYE2rhONnYAbpR//s6Hy0VIARa9sBuT/V4xn7z8t74e+cCM6JSJ0obUAwvVvqEu/suS9k8D4MgThIaRIQESCkhCQ/jdI4FCd2ZK/o8ipwEe0HMoiCKQkLClAZ5HOVByCNADGyeghJtZoOsarhd34Ns+0DXxRELCZ0nXloQ4tEipx7Eqf2XzzEEwJRT5i+GuvXaVnKhawmrq+kAG2FLIXmDyt3/fjNza2jsXQYbd797tvVesBJylDZ1sUH7HL1Z1f2aV6wtUZlMbIKnU+XRtOOcHNkdW9TDCcjMxUeDiqMFUoDUOHNLUBxM1azcfdO0NtAg8HMlV9uMpVBmbLSERy1+2Zsp6fMKtJ2xiYTtMpsIGsPFERi4sCcz0zZbvirBUI+ccCygleZwNzYmnNe9JsYSA7ncVFeyLdXZyIi7PWDne7TagsC677NHPrZVXCyrh8UG5LFQAyVTi7JiILcrMKYReWt6OJ2LEgeOS6hroW6zuqnuxVBsoZT+rbQLv5DVg71Ti1vlj1r2LavgH9v40RC+gkb0TXyzx9ji9czVK30oQeunViyH2c+2RzI2NrWQDSwMFGSDEvpi1ojaHNir7nECvp79qY/y+VvSZHtPStwB8+QlLDOQ2JiXJjmYwh9zyjvgbJxyOejjdXiTWV7ETndrnbNxY7LK/NOskn4lq0xtfHmv/DWHkPDN4b0jwcEUescdQjHRI7xuCYl41xUJRHFBwStoHnqUU+rlwFMvDgJK8yLeS4J8++78eKiau0xVluex/hL0nSO0w6wGDXInXzldp9u8J9eHZWY/bDOpqwe0Xs+cVttP4jjX9s0Lk2CepwQ8SGLWv3TMgzRCLwn3ChYyDOMi9KVQd+v1tesM7nUWrUT/pbX/lbY+NpreoYPNaDoWKLl+RRibuYSlbcdgNgrl2WyaNp2raXP7lH/agApiMvy+0Jj6b170m9/8qQz0GwsAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=813d7a969345d310aed3703efaba1023"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>bcab5db8-9893-4ebb-853a-c3175c51d385</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>853d7a969345d310aed3703efaba101a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:12</sys_updated_on>
+        <ui_id>63c20457-8f00-4fb4-a680-4b5e2aae8d4c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VYTW/bOBD9K4LOjlfyl+zcigQBAnQboMn20hYERVI2sTSlklRSx/B/36FI2Yat2BbqAA72yOGQfDPz3pDS92WIieG5vJfaYEnY40Lf0/A67JE0GmU4S/qkF0VxNMIkidkwAdMIJ5SEnZBbPzqJJtlkMhwnUdTvR9Fo1Cc4TtP+CDZI8QD8JJ4z8DQ4FQyGz1iUdszmCAumDJgo14XAi29+5pM3kxkXVDEZXn//2QkLrGAjw1R4vdyZOhWJwCkT4PrkoewgM4tiPUTVnLN93l4WfHETuaIWStQJ2W/DJGWAIcNCs044x5Jik6vF2qIYpg9SbAwzLg3sGFrn35q/wrnjyPplDKIizM2th8hnyJmzW2zwo1ElMaXyrmSWc8K0ywdlGS6Fudm2OYeHwhbbLXFhu9W5KOfyi0tHuN6gLghYSg0gWGEDtch9GNnjLH/5WqO847LKiZ8UOcFiPcLGKJ6WxuJZhkywOWyE5rgouJyiQuXPvFoMWObdqYBBNxP5Cxyq+VR2HUu7kFfcvQP7bWX+hhW3UfwN28BiAMQFMAS5Euq8VFUqnxERpa4mFJba7RWuOqFe6BuBtd5EDilHv0qL2+XBR4xc0uwSonhhPsEWz8wHt+r8sYqGB7k72XCV5JJye5TekhKEgTj9UcJiulzqMrWZ6+KZE9hUdZ3DarWvtTZLW+rxeEy1Hm+2g2oK1Ctzz/a5aQOvzPhsyhxE0UfSJhx+edJsLzaXgvdSXEwPspNuiKhzZZArwpbk9pXUWiAnQKgF8mApHaSLt1B5fWScCdp0c93ZiZ2bq/f/vLkuUh0AiCJXPS4Fl9UzBIBenGyGBzmbxjsErXi5dU9ZG9ZkXzw4MHnw2lpCJ8CpJfQIZwdPDk8DxPqGqbi2e7vURq+c/tmU0++dRznLdZjrRDbkvH6yWhrU/q/WH+/6A3e3FsSrJmW2OjNue2Zvta/8fivpb5PNzdy+wbkzv23fkHLnPXvHDJb685ATPnrhdMrM5vTai+bmBYt/m+Y941BdqCq8S3onxwe/8dKtdzLP0BxKzgv4DlCMAKs0woqhLC8lRf4LYMNAS4GMK228836H+spAeDLIQdGBmbGg8g7W3i2v/uNx1DW4z4I6EH+aDiCQoAokWAfSLuw23W5wxnf0ubvdHeaiqgZ83BXb/xaUytUbHe9IIQ8w4sR2eCKo+Kyg/rxfNkmgsW8ewfoh/hRcUE8jDKeDHh4l/Ti2fjSJxkkSj0ep9RtkG3EjpCWB/g2QMuAY4EI1p2qCRPuNyzXxth3qBFQ1d29zaf8f9BITWFhAjKCGdRy470RpnguG5U4reoKb6a87j98TfXhx7ehD/HAr+dNupp2pMdfv9VIp+T+S/ypZJZAxi3rjmJKrcRInV4OMjq4mFA+v8CQdJn3KyCA75+Pj539I4RRI7BYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=853d7a969345d310aed3703efaba101a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Task">2b3a6335531003003bf1d9109ec58759</action_type>
+        <action_type_parent display_value="Create Task">3f9b1ff1531003003bf1d9109ec58775</action_type_parent>
+        <attributes/>
+        <comment>Creates incident task</comment>
+        <compiled_snapshot>2b3a6335531003003bf1d9109ec58759</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>893d7a969345d310aed3703efaba101e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:47</sys_updated_on>
+        <ui_id>f7a36f4a-f4b2-4d44-bad8-61144bf6971b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227jNhD9FULPtkpJlmX7Lcg2wALdbLHZpg/rjUCRI4dY3UpRzrqG/r1DUY5dJ03tpAWS1m82OXN05k7Ml7XDuJZl8b6oNSs4XK3q98KZOZTzMPI9bxxFIy+g1IPRiNJI+ONJCGk6cQaONHIQBWwcBGEYeJSiXJCknph6dAo8nEQhR7mC5YCSmtXfYs2SDPBsybLGHMqCSwGFxiMh6ypjq+v+5v32ht/KTCgonNmXrwOnYgoBNShntt67OpRRxhLIUPRzz+YxhnpV2TP8G3cC9uynXV1yaS9KJQwfOnDgu4ZCABJJWVbDwMlZIZgu1cqZadXggQImPhbZ6l7iVqKVM8cxst9r+Tt+dkKNXApoGQd7d/837h1lj9N3TLMrROa6Ub0ovy0lh9r6REDKmkyf755ZgY+VCbxVsVZb7TJr8uLSusS5B9jEBU+aGklAZew0zHsz0qvb8u7ThuWFLDqX9JdZyVl2/49prWTSaMNn7SQM8TYETAzwE5BBjuBxzqpKFou4UuVSdoDIL3cXGf5x06y8QyK1XBSuzWIXXc3cCzx/1x1fMyUN8AeEQeV24NSr+jxjdb21Dx0b/9YYdtba3q7YusaocCUrfYYfWEJvQjt4ad34T2bpONlmZSohE3FXMPVO5dS3pdLG+o4dMpk3iCLW63HAfToKo+EkpXQ4SpPRkI0n+CsJwWcMJmLE3U/AMWfdHfW2vcEQZaBiKXqo+aYm585s7vy4RK+QD6xgiy42ZO4M5pZOdz8VoYAphFO0xvcpDRMepl40pVGUpgmN5k5780K6NSxBSb1qW8KQqSZfjtMvmjwB1bZfCXHJORaiBkHKgqzX1PO8kE29IUyAo+40GCbMoKThBMHHLITA5fKjuiwF4Odd8gEwhzkxQSKyPpZJ3ml3fcXQKVNiesuxKEbH3WCkqsyJyX9Sl43iR4NZLURyyaEOkXmFVQDiCtTSdJfP2P1MHuUiibl8ToR7VQS5K9W3uCixR1icz9gYjKN5H7ZkhSzrJjFNwGW3MTYl1aer9QgZkKbG3kEwUddrP/LCZELZkEVjY0/Ih2wSwDDypyn3Ofjj1HczWXxr27lDzrrs+tRk4N5gvzHpXp8S9j+bsI1a4MxabSJ8GFT/PvnF6pq0LwuN6LEx8iioZT+lEMMSfBYRq4oYpZILWWzb+G6VdFm4UC6OQRTYCnfj18pDbqVucEriCO3G8EKVTfXoVLiE701Nfu7HM7lqqgrn0t5oEFOB8YvSaQAjLxGUgQgiGuDDImEeHXmduKV0oHzbswMR6/IJYj0fcoZB2meF+Divkmga+JOHX0mhE7eOMeKGn2ky+2T/Hqa9MeKizJl81tjrm6K7RemyDeNdrF6C10O07cPX9+l1cWrWr7RZn14Xp4R9Uwl7el2cXhf/89fFcRu8A3Yjmw3ehVmOkOvNcuTxlclmlQc5xk+Dvdhf5/WXFmu70vOeXun1J4fs9MYhpW9prWe3lc/e6r2WDd7OUvff2uWl6VP5GkXbxLxjUu/s8OjDh3dH6eiKOYDBpmJ+tRT+TKivkKQsM2DFfmlgIvxw0fPqy8L/x8pi9JZq4qWr7tdSFH9VCl//AB2LN9kQGgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=893d7a969345d310aed3703efaba101e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Calculate Values (Based On The Alert)">accf0fa593330300415c74aff67ffb3f</action_type>
+        <action_type_parent display_value="Calculate Values (Based On The Alert)">a7ad436593330300415c74aff67ffb1b</action_type_parent>
+        <attributes/>
+        <comment>Calculates the severity, CI/Node and the Incident urgency from the Alert values</comment>
+        <compiled_snapshot>accf0fa593330300415c74aff67ffb3f</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>8d3d7a969345d310aed3703efaba101b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:12</sys_updated_on>
+        <ui_id>01115a91-e8ec-4b93-ba80-4f584576a5e3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/41Ty27bMBD8F55lQ7aoR3wLErgI0DaA3eYSBMKKXNoEKEqhKCeu4X/v0lJcoQ+gN2l2ljszSz6fGAivG/tgOw9W4PbYPUi2YhVfVnkOaZbn8SKJ4wVyHse5XGZFimohWMR04CkuVKwgvUmSJCYeX6Qi56BUlitVpRXxLNRITNiXYND5nSPsAKYP4OmUJWIZ8zSfFSqOZ1xVfAZZQV9ViksALCQX8w2KxsnzmTql7loDx6fxAELEXhvp0LLV80vEWnA0z6Njq9Nvpf8VbKBCExQHuZ82/7Dgj23AHCqkCQJH6PPYvJngpD3oWUQM3z1aiSREgekwYjVYCb5xR7byrifAIchHa45Xxl5bPxit4b3TP2hosowmc1cM60EXm8DlGBSVb8eaugcPWxojfO+u4TVaYDcEJFFBb/zdFBsIj224JEOLh8p8dDemr+3XIR12PWCynL4jJdgG08HG6Elt983bNaG1tpd8xqJpBJgJFcGJ/VqjCeuzfV1hiB+8d7rqfdB5Yr3+9uc6BvBvC0GDNekpa2hbbXdl65qDvmggS/V8Z+hnrkzzRto7vbPz4ZHMaVUwXxN+f4GfwOkQxhc65iKq19+tfu3x8oSwKBZZepPPAGNJ9zlLZzdc5rOqSjLJi0JmPGfniHXH7s5A1/2KkUyUr30IYQh1jK8cNhBahNOtvyVRBxyTOr/8BIV1fxLMAwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8d3d7a969345d310aed3703efaba101b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Populate Impacted Services for Incident (Based on The Alert)">01ced72f73c200106ac71e57faf6a785</action_type>
+        <action_type_parent display_value="Populate Impacted Services for Incident (Based on The Alert)">2637d7a373c200106ac71e57faf6a7cd</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>01ced72f73c200106ac71e57faf6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>c13d7a969345d310aed3703efaba1020</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:12</sys_updated_on>
+        <ui_id>e4672bd1-5cbc-4f79-822d-74b07948665a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUy27bMBD8F54tQZRkUfKtSJAiQNoAcZpLEBgrPmyi1CMk5cQ1/O8lLdmx82hTNCjQI4fD3dlZjW7XCKiVTX1eGws15dOVOWdogpIkw3ESJySJsijCUQaUYD4mAkQGhEZohKTnpZhyRmJBEhq/5OWZ49VQcceExUxWrevGmeF6KSk3ShrrCEtQnWes1xHGeAwFDnjOaZCWRRKUkEdBKsZ5OiYZjHkSvlZls3F1mDStgtXNB5WjC6mY5jWa3N6NUAvazWG5RpP1s6v3GqGg5MpRdx2nQ8eL3obf+mRXrScYq2U9H84XQ83pDmw08xrxCPFHy2vGnTgByvARqqBmYBu9QhOrOwdoDuyyVqs9YyFr64ohz3008odrl0dR5JmCu3kp72/3x9ngeQ+LU7DglHTUdnqg0kXjR+idYlxAp+zJIdYTLlv/FfZPLJRq97pRXVV/7Z1B+wK7FTukM04Eb/2kXvswiJgumoerncozWW9NGS5VQ0HtT2CddWVnvZ416uT1M5d75IXPXPHKdZxV0LYOmbW6WcptFye6CufKHUKhmgenzsh5HfY5C90GIDxz+OkWvgEt/bhfXBn32Lf7Vsv7jm9TKIgogBRlMI5IHKQ5xUGeEghYiiEmiWCEYbQZIbMyJwqMeTLKbWh23/kxe9sGg2a9x/4J1bK1n5yoJR+82Iz+9m8QjX8ZAnr0lVsw3+f6KP+CQJKJFAKRlm5elqYusCwPMozTtBRZQXAZXnHqPvLXEv/HoX2H3l1ovdrP+vUBhmA+heQ4m1cH+BDP+KPimcTH4fSa3gjodX/1X4ZUTDloujiTXPm91V1VbtPyRngPN3Gc38Nd/JMI44IVOI+yQGRZEqRAcFCWNA6iiIqCsTwn+CMjfPcTiXKiztIHAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c13d7a969345d310aed3703efaba1020"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Execution With Task">c136b637673013004cdb007d2685ef83</action_type>
+        <action_type_parent display_value="Update Execution With Task">ba677f5eb70c13007f9bc5e1ee11a9a9</action_type_parent>
+        <attributes/>
+        <comment>Adds a reference to the actions executions table</comment>
+        <compiled_snapshot>c136b637673013004cdb007d2685ef83</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>c93d7a969345d310aed3703efaba1024</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:12</sys_updated_on>
+        <ui_id>a71ca633-f4a6-4286-a017-3e2af2a7ab77</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+WVXU/bMBSG/0uum8ppnDjlbgIxIW1Domy7QKg6/mqtuUlIHKCr+t933KRffHSgIbRpl319bL/nPX7Sq0UAwpkiP8trB7lQo3l9JoOjYEhFwgdRlDJGo5iQSFFKCJODNEuUJiLoBcbX0SROeRqzlMXE11Eh+bYuS7Euh5nCSpiOHdQ/JhVKt2Abry0WmkGcagqhpnwQUklpyEFmYRpFlHKdDlnE+xdKFJVcLnGnNHVpYf6tOwAVMTVWVioPjq6ue0EJFV7nVBUcLR4svdSvBa4slnq3Hy+ebsDNSy9VSis8X6hO+tRtvdjR0bl3E/UCde9ULhXa0GBr1QtmkEtwRTUPjlzVoFApkOe5nW8qpiZ3bZszuK/NT7w0HvR27m1tBjvSuIsIly7bJX0CDkZ4g3BNtUmtMELVbTJSaWisO97V2oLz0j+OdosDbte7C9vM8i9tLsHmgJ2pNDUaUaXv13fQtaNH0+JuE86pyVfRdIu2EGB3ShVUYnpqlPVzy5sZVz55cK4yvHHe5yJozOXjSbTiU7NQVs3Qz3gGZWnyybisiluz8oAtzfoTiz/62hZ36L02k7zfwtHHKUH/FPWTlfwNKuPD+IzHrEw15mtubhq1QodHjHDJIEwIIyGNZBxCmg5CEmcCWES0oDRY9oJ6Xh9bqOttjNjE+KbxIbShdvGN2wn4LaIypfuApm5Vl9Sy98cIRweRkHsEqHslGn8bujdyD+W64T66/m6VeZLag7Wv5Pn35tc8by4addYPdNXxXeNbyycP4B6txY7swVuRnRFC9tl+hut/leln2N2kvA/uJuf3oVbLhMcsClVKIKQIT8izLAlhyAhBjEDo7G+iNpOHHv5wsPe+8etZ6FoJV9yBcTvUJo/hTF7N4AusrBlEI+f4ZReXxffWyAGPHYPIiZqo6gGEZxu1ozB+Kwrpf8ngNuV9CLc5vwuFTPAsjrJhSDRLQhpHEHKtE/zv5IQJkiWMR29I4fUvQK9e9wALAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c93d7a969345d310aed3703efaba1024"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=e83d3a969345d310aed3703efaba101b"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=e83d3a969345d310aed3703efaba101b^sys_idNOT IN053d3a969345d310aed3703efaba10e4,853d7a969345d310aed3703efaba1017,8d3d3a969345d310aed3703efaba10e2,c13d3a969345d310aed3703efaba10e0"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a7fb238e93c51310aed3703efaba10c4</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>35ab6a91-0d11-4717-ad31-05f496653728</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>053d3a969345d310aed3703efaba10e4</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:47</sys_updated_on>
+        <ui_id>bcab5db8-9893-4ebb-853a-c3175c51d385</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0HPxvijCWveQkph0K2wlr5sxVzLciImS54+kmYm/31Xlp2ENmMN2+OeEh3de3XOyT2kI8rZ1lnzqBbG8JUk86/PEeHSY/i9IxIaRuaEKllxy5UseiAiGxDOXywE03bCzUQq/JCTBri0TIKkbNKoypdW3LQCdk/v76BrLirNBjYtaHzTMk3m3asrXuHAOoE6vaYpzbNZniVJ9uEqLWd5mWZVDgxyHCigZAJLl6OMyV2PRL/VZ3etx43VXK6G890w5WEEla48qzSJCHtBDRVDPjUIwyLSgKzAKr07IJpBdS/FEVijcBxHfPGL4T/xwWw69YU1Q4mUhcvDsRicDHB9AxaQiqPW6aGUrhWnzARzKlaDE3Z5ioWC+9ZLDS0WSjF2K+Ea+Tk4Qg4Dxh8OEWeQBGu9Uk990FE/rNX2y8jylsveleFSKAricAKL3pXOej4dYYI1OKhooG3R0aLVasP7ZuTSxCuBh7gWaouP+u2MgXriMRoL8S3iNz38BJp7FZ9wDDYHmiUYTot+k3Ec2sTIPiJmZ5YCjDmKRHeLH85TDJIHcUXwx7dQzVu7wJc3bNCxj94G4yQTXWdc6WnHsC7Ar/tKxydrvt9/c0mSV/2stwG5tP2ytFzDtJ6myfR8Wq5m59JyJicXRiT7Q0T87/POhCRJ8j8ifx0Rboqw2IO2sEz/LiHPPg7hzYPXlBuk9uixj+M/jL/Y4XJxegptlf7uRR2x/S8nDcpyqwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">abfb238e93c51310aed3703efaba10c5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>bcab5db8-9893-4ebb-853a-c3175c51d385</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>853d7a969345d310aed3703efaba1017</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:47</sys_updated_on>
+        <ui_id>e8c7d92e-3c08-4b0d-8e4f-b3ca5aea5d89</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8FZdnWaAky3V8MxwEKJA2QBLk0gbCiqRsojSpkpQT1/C/dynJD7QOmqA59iYOl7szQw60JabxdePdvZk5JxeaTL8+RkTqgOH3lmhYCTIlzGguvTS6aIGIrEE1YWOmhPUD6Qba+AEoK4BvBkwZJzhWcelqBZuHVxWzpVTcip5DDRYneWHJdPvbluTYq6JQJRcsYVk6zlJK08koKcdZmaQ8AwEZNlRQCoWl8z35wXWLRC+q8ps64M5bqRf9+rrvcrcHjeWBVUIjIp690BzZTytQTkRkBZqDN3ZzQILIG62OwFJqj+1IKH528icOTPM8FFYCJTLRbR6WRW9iB1eX4AGpNMw3ti9lSyOZcJ05XFTQKD8/xbqCmzpI7Y54KNX+tFHNSn/pHCGHBvs7Q6RxSELUQWmg3uuo7pbm6XbP8krq1pV+UxkG6rACj96VjQ98tkQoscJGxQrqGh0tamvWsj2MXFbxQuEirpR5wqHhTcbAAvEYjYX4CvHLFn4AK4OKz9gGD3c0S3CSFe37xXZokyC7iLiNmytw7igS3S1+NIFiJ7kXV3T+hCPMytrPcPJa9Dp20Z9xOEnCdjvOWEpH+cfhpKJ0OKrK0RDGE/wqc5ECiAkfsfhWMHxAsfPgxW734VtDacbnLwTmXXq+LVcXkFd5QvPzuRqNz+XqTKLeGKb0L2EKN/nKLFFK/4fpn8MkXdFFoNfWDn/HLD2G4HQzD14z6ZDafcA+7f9AYWODj0uyU+jJ2O9B1BHb/QIQEx+MywYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a3fb238e93c51310aed3703efaba10c3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>f8097c84-2ec9-4c3f-a7bb-95f3c588049e</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>8d3d3a969345d310aed3703efaba10e2</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:47</sys_updated_on>
+        <ui_id>35ab6a91-0d11-4717-ad31-05f496653728</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K8jPATkJYYO3iq5SpW6V1qovaxXd2A5Yc+zMdqAM8d93nYQPrUxd1T3uDZ/7dc7NPWJLTOPrxrt7c+GcXGgy+/YUEakDhr+3REMlyIwwo7n00ui8BSKyAtWEwLVmkgvtB9INtPED8B7YUnBM4dLVCjYPr2eypVTcin56DRZneGHJbPtbSHJsVFIo4ymLWZpM0oTS5OM4LiZpESc8BQEpNlRQCIWp8z3twU2LRH/U4zd1wJ23Ui/6903f5W4PGssDq5hGRDx7oTmyn5WgnIhIBZqDN3ZzQKwAfqvVEVhK7bEdCcnPTv7EgUmWhcRSoEQmuuDhmfcb7ODyEjwglYb5xvapbGkkE65bDhclNMrPT7Eu4bYOUrsSD4XaVxvVVPpLtxFyaLD/YIg0DkmIOigN1Hsd5d3SrL/uWV5J3W6lDyrDQB1e+JGtLBof+GyJUKLCRnkFdY0bzWtrVrItRi7VaKHwMSqVWePQcI0jYIH4CBcLoyvEL1v4AawMKj5jGyzuaBbgJMvby8V2uCZBdhFxGzdX4NxRJG43/9EEip3kXlze7SeUMCtrf4GTV6LXsYteGuHEA9ttXNAp3iQd0jT+MBxPYz6cpmk5LJJMJGM8IzrORtJ9qmq/2e0eG0pT3lJ84ZJ39Xqbj6aQlVlMs/M+Gk/O+eiMg95onuQV8wQpf+kdSul/87zbPNLl3cn32trh/9A7T8Eo3czDrpl0SO0+YNf7/5oQ2OBxSXYKrY39HkQdsd0vseN4TbUGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">affb238e93c51310aed3703efaba10be</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Nexus - Create Alert Incident">e83d3a969345d310aed3703efaba101b</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>c13d3a969345d310aed3703efaba10e0</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:46</sys_updated_on>
+        <ui_id>f8097c84-2ec9-4c3f-a7bb-95f3c588049e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VyW7bMBD9FZdnQdASG41vhoMABdIGqINc2kAYUZRNlCJVLnZUwf/eoRbbbVw0RnrszXyzvTeaB7dEOVs7ax7Uwhi+lmT+5SkgXHoMf7dEQsXInFAlC265klkHBGQLwvnAQjBtJ0sBWF5yCj5nws1EKjtZMeo0tw2mF9zUAprHy6rohotCs4FVDRpnW6bJvP0txAtsWkZQxtc0pmkyS5MoSt5fxfkszeOkSIFBig0F5Exg6nKUM7nrkOCPOm1Te9xYzeV6eN8NXVYjqHThWcVRQNizZbJgyKcEYVhAKpAFWKWbA6IZFPdSHIENlxbbEZ/8bPgPHJhMpz6xZCiRsj54eGbDNnu4vAELSMVR6/SQSjeKU2b65RSsBCfs8hTrE+5rL7UvsZCLsVoJV8lP/UbIocH48RBxBkmw2iv11Acd5Wqjdp9HlrdcdlsZgkJREIcXWNxd7qzn0xImWIWNsgrqGjea1VpteVeMXKpwLfARlkLtcKi/0hCoJx7iYiG8Rfymgx9Bc6/iI7bB4p5mDobTrLtobIdrYmQfENOY7vqOInG72XfnKfaSB3FZvx9fQjWv7QInb9mgYx+8NMiJN9rWuNzTDmGTgT/5tQ7pL0e/37/76qIoLeKXJrm0/DK3XMO0nMbR9Lxbrmbn3HLGJxdaJPmLRfz3eaVDoij6b5E3W4SbrD/sQVs3/B865MnboZ952DXlBqk9eOzD+E/jAw0eF6en0E7pb17UEdv/BO4gEHezBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=e83d3a969345d310aed3703efaba101b"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=e83d3a969345d310aed3703efaba101b"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_e83d3a969345d310aed3703efaba101b"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_alertgr</element>
+        <help/>
+        <hint/>
+        <label>alertGR</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:11</sys_created_on>
+        <sys_id>703d3a969345d310aed3703efaba1097</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_alertruleid</element>
+        <help/>
+        <hint/>
+        <label>alertRuleId</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:11</sys_created_on>
+        <sys_id>743d3a969345d310aed3703efaba108b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_executionid</element>
+        <help/>
+        <hint/>
+        <label>executionId</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:11</sys_created_on>
+        <sys_id>7c3d3a969345d310aed3703efaba10a2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_userdisplayname</element>
+        <help/>
+        <hint/>
+        <label>userDisplayName</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>853d3a969345d310aed3703efaba10d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:12</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_alertrulename</element>
+        <help/>
+        <hint/>
+        <label>alertRuleName</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:11</sys_created_on>
+        <sys_id>b43d3a969345d310aed3703efaba105a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>ah_username</element>
+        <help/>
+        <hint/>
+        <label>userName</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:12</sys_created_on>
+        <sys_id>b83d3a969345d310aed3703efaba10ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 15:59:12</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_e83d3a969345d310aed3703efaba101b"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_e83d3a969345d310aed3703efaba101b"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>99487a969305d310aed3703efaba101c</sys_id>
+        <latest_snapshot>e83d3a969345d310aed3703efaba101b</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch7w47-11-13-2026_11-18-2026_1917.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=99487a969305d310aed3703efaba101c"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=99487a969305d310aed3703efaba101c^sys_idNOT IN1d3d7a969345d310aed3703efaba1082"/>
+    <sys_flow_subflow_plan action="INSERT_OR_UPDATE">
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_subflow_plan","id":"1d3d7a969345d310aed3703efaba1082","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id display_value="Nexus - Create Alert Incident">99487a969305d310aed3703efaba101c</plan_id>
+        <snapshot>c076e39e934dd310aed3703efaba1065</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 15:59:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1d3d7a969345d310aed3703efaba1082</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:10:48</sys_updated_on>
+    </sys_flow_subflow_plan>
+</record_update>

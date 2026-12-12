@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="em_compose_field">
+    <em_compose_field action="INSERT_OR_UPDATE">
+        <composition>${node}</composition>
+        <field>serial_number</field>
+        <match_rule display_value="Nexus - ABC Server CI Binding">ef895b169309d310aed3703efaba1013</match_rule>
+        <sys_class_name>em_compose_field</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 18:44:29</sys_created_on>
+        <sys_id>c2036bde93c9d310aed3703efaba1076</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Nexus Multi-Tenant ITSM Platform" source="x_1874165_nexus_0">899f516e931417d0aed3703efaba1037</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Nexus Multi-Tenant ITSM Platform">899f516e931417d0aed3703efaba1037</sys_scope>
+        <sys_update_name>em_compose_field_c2036bde93c9d310aed3703efaba1076</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 18:44:29</sys_updated_on>
+    </em_compose_field>
+</record_update>
