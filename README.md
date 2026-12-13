@@ -13,11 +13,9 @@
 ## 1. Executive Summary
 Managed Service Providers (MSPs) often manage IT services for several customer organisations. Separate ITSM platforms increase administration, maintenance, and operational complexity, while a shared platform creates a security challenge where one customer must not gain unauthorised access to another customer's information.
 
-**Nexus** 
-Solves this problem by providing one centrally managed ServiceNow platform where an MSP can support multiple customers while separating their data, controlling access, automating service processes, and monitoring their IT infrastructure.
+**Nexus** solves this problem by providing one centrally managed ServiceNow platform where an MSP can support multiple customers while separating their data, controlling access, automating service processes, and monitoring their IT infrastructure.
 
-**Implemented Capabilities:**
-Domain Separation; tenant profiles and onboarding; approval automation; RBAC and ACLs; tenant user provisioning; Incident, Problem, and Change Management; Knowledge Management; software catalogue requests; basic ITAM and CMDB; Flow Designer; server-side logic; Automated Test Framework (ATF); UI Builder; and ITOM Event Management.
+**Implemented Capabilities:** Domain Separation; tenant profiles and onboarding; approval automation; RBAC and ACLs; tenant user provisioning; Incident, Problem, and Change Management; Knowledge Management; software catalogue requests; basic ITAM and CMDB; Flow Designer; server-side logic; Automated Test Framework (ATF); UI Builder; and ITOM Event Management.
 
 ---
 
@@ -35,8 +33,7 @@ Domain Separation; tenant profiles and onboarding; approval automation; RBAC and
 ---
 
 ## 3. Multi-Tenant Domain Architecture
-- **Problem:**
--  An MSP supports several organisations, each with its own employees, IT assets, incidents, problems, and knowledge. Without separation, customer information may be visible outside its intended organisation.
+- **Problem:** An MSP supports several organisations, each with its own employees, IT assets, incidents, problems, and knowledge. Without separation, customer information may be visible outside its intended organisation.
 - **Solution & Hierarchy:**
   - **`TOP`** — Root domain
   - **`MSP`** — Nexus IT Solutions provider domain (configured with explicit domain containment: `Contains: TOP`)
@@ -150,7 +147,8 @@ Domain Separation; tenant profiles and onboarding; approval automation; RBAC and
 - **Tenant Profile (`x_1874165_nexus_0_tenant_profile`) — 13 Active ACLs:**
   - *Create:* `provider_admin`, `tenant_admin`, `admin`
   - *Read:* `provider_support_agent`, `tenant_approver`, `tenant_admin`, `provider_admin`, `admin` (including advanced script check `answer = gs.hasRole('x_1874165_nexus_0.provider_admin');`)
-• Write: tenant_admin, provider_admin, admin
+
+  • Write: tenant_admin, provider_admin, admin
 • Delete: provider_admin, admin
 • Tenant User (x_1874165_nexus_0_nexus_tenant_user) — 7 Active ACLs:
 	• Create: tenant_admin, provider_admin
@@ -211,3 +209,4 @@ Business Software Access Catalog Submission	Completed (REQ0010006 with rollback)
 4. 04 - Core ITSM, Knowledge Management & Service Catalog
 5. 05 - CMDB, Basic ITAM & UI Builder Dashboard
 6. 06 - ITOM Event Management & ATF Test Suites
+
