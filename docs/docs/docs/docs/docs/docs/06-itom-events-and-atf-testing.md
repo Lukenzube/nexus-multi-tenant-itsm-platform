@@ -14,12 +14,15 @@ Implemented proactive **ITOM Event Management** to automatically bind incoming i
 ### Navigation
 `Event Management -> All Events`, `Event Rules`, `Alert Management Rules`
 
-### Steps Performed
-1. Configured Event Rule **`Nexus - ABC Server CI Binding`** and Alert Management Rules to correlate availability events with CMDB CIs.
-2. Executed end-to-end simulation:
-   - Ingested event **`NEXUS-ABC-SRV-001-AVAIL-009`**.
-   - Generated **`Alert0010088`** and automatically bound it to CI **`ABC-SRV-001`**.
-   - Triggered automatic creation of Incident **`INC0010088`** assigned to **`Nexus Provider Support`**.
+### End-to-End Automated Pipeline
+1. **Event Rule (`Nexus - ABC Server CI Binding`):**
+   - Parses incoming availability monitoring events, extracts node details, and binds the resulting alert directly to CMDB CI **`ABC-SRV-001`**.
+2. **Alert Management Rule:**
+   - Evaluates critical alerts bound to tenant CIs and automatically generates an Incident routed to **`Nexus Provider Support`**.
+3. **Verified Simulation Trace:**
+   - **Raw Event Ingested:** `NEXUS-ABC-SRV-001-AVAIL-009`
+   - **Alert Generated:** `Alert0010088` (automatically bound to CI `ABC-SRV-001`)
+   - **Incident Created:** `INC0010088` (automatically assigned to `Nexus Provider Support`)
 
 ### Evidence
 - `![ITOM Alert and CI Binding](../screenshots/17-itom-alert-ci-binding.png)`
@@ -32,10 +35,14 @@ Implemented proactive **ITOM Event Management** to automatically bind incoming i
 ### Navigation
 `Automated Test Framework (ATF) -> Tests & Suites`
 
-### Steps Performed
-1. Created and executed **12 ATF test suites** covering tenant onboarding, duplicate ID rejection, domain assignment, role-based access, and Normal Change approval workflows (`Nexus - Change Approval Workflow`).
-2. Verified all assertions pass cleanly across impersonated provider and tenant personas.
+### Validation Coverage (12 ATF Suites)
+1. **Tenant Governance & Validation:** Automated tests verifying mandatory company enforcement, automatic `sys_domain` stamping, and duplicate `u_tenant_id` rejection.
+2. **Security & Domain Isolation:** Impersonated provider and tenant personas (`ABC Bank`, `CityCare Hospital`, `Prime Insurance`) to confirm strict domain boundaries and ACL enforcement.
+3. **Change Approval Workflow (`Nexus - Change Approval Workflow`):**
+   - Impersonated an ABC Bank requester and created a Normal Change Request.
+   - Transitioned state to `Assess`, queried and approved the `Nexus Provider Admin` group approval (`sysapproval_group`), and verified automatic transition to `Authorize` with `Nexus CAB Team` approval generation.
+4. **Execution Result:** All **12 ATF test suites** executed and passed.
 
 ### Evidence
 - `![ATF Test Suites Overview](../screenshots/19-atf-suites.png)`
-- `![ATF Test Execution Results](../screenshots/20-atf-results-passed.png)`
+- `![ATF Test Execution Results - Passed](../screenshots/20-atf-results-passed.png)`
