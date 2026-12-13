@@ -15,10 +15,15 @@ Extended native ServiceNow ITSM processes (**Incident**, **Problem**, **Normal C
 ### Navigation
 `Incident`, `Problem`, `Change`
 
-### Steps Performed
-1. Verified domain-separated **Incident** (`INC0010055`) and **Problem** (`PRB0040007`) management across ABC Bank, CityCare Hospital, and Prime Insurance.
-2. Configured multi-tier approval routing for **Normal Change Requests** (verified on `CHG0030020`):
-   - Routed initial approval to **Nexus Provider Admin** during the `Assess` state before transitioning to `Authorize` for **CAB (`Nexus CAB Team`)** approval.
+### Module Implementations & Verified Records
+1. **Incident Management (`INC0010055`, `INC0010088`):**
+   - Extended native `incident` with domain separation so client users only see tickets within their own domain while `Nexus Provider Support` manages escalations across tenants.
+2. **Problem Management (`PRB0040007`):**
+   - Configured domain-isolated root-cause analysis and problem tracking linked to recurring tenant incidents.
+3. **Multi-Tier Normal Change Management (`CHG0030016`, `CHG0030020`):**
+   - Configured a two-stage governance approval workflow for Normal Change Requests:
+     - **Stage 1 (`Assess`):** Routes initial technical approval to **Nexus Provider Admin**.
+     - **Stage 2 (`Authorize`):** Transitions automatically to **CAB (`Nexus CAB Team`)** approval before implementation.
 
 ### Evidence
 - `![Domain-Separated ITSM Records](../screenshots/11-itsm-isolation.png)`
@@ -32,8 +37,10 @@ Extended native ServiceNow ITSM processes (**Incident**, **Problem**, **Normal C
 `Knowledge -> Administration -> Knowledge Bases` & `Service Catalog -> Catalog Definitions -> Maintain Items`
 
 ### Steps Performed
-1. Configured **4 isolated Knowledge Bases** so tenant employees only view articles published to their organization's domain.
-2. Built a governed **Software Access Catalog Item** with domain-aware fulfillment and approval routing.
+1. **Four Isolated Knowledge Bases:**
+   - Configured dedicated Knowledge Bases mapped to `MSP`, `ABC Bank`, `CityCare Hospital`, and `Prime Insurance` so internal MSP runbooks and client-specific SOPs never leak across tenants.
+2. **Governed Software Access Catalog Item:**
+   - Built a **Business Software Access** catalog item integrated with the `Nexus Business Software Access Approval` and `Nexus Complete Software Access Request` Flow Designer workflows for automated approval routing and fulfillment.
 
 ### Evidence
 - `![Domain-Separated Knowledge Bases](../screenshots/13-knowledge-isolation.png)`
