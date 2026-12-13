@@ -1,44 +1,49 @@
-# 03 - Flow Designer & Server-Side Business Rules
+# 02 - RBAC Security & Access Control Lists (ACLs)
 
 ## Project Overview
-Automated tenant domain stamping, duplicate ID prevention, tenant approval lifecycles, and user role provisioning using **7 Flow Designer flows**, **7 Business Rules**, and reusable **Script Includes**.
+Enforced the **Principle of Least Privilege** across the Nexus Multi-Tenant ITSM Platform using **6 custom scoped roles**, **20+ granular Access Control Lists (ACLs)**, and reusable server-side security logic (`NexusIncidentResolutionGuard`) without granting global `admin` privileges to operational users.
 
 ## Objectives
-- Guarantee every tenant and onboarding record inherits its company's exact `sys_domain`.
-- Prevent duplicate Tenant IDs (`u_tenant_id`) at the database level.
-- Automate governance approvals for new tenants and tenant user role assignments.
+- Separate MSP provider privileges from customer tenant privileges.
+- Restrict record visibility, modification, and approval actions by role and domain.
+- Prevent unauthorized incident resolution using reusable server-side script logic.
 
 ---
 
-## Task 1: Server-Side Validation & Domain Routing (Business Rules)
+## Task 1: Custom Scoped Roles Inventory
 
 ### Navigation
-`System Definition -> Business Rules`
+`System Security -> Users and Groups -> Roles`
 
-### Steps Performed
-1. Created **`Nexus - Set Tenant Profile Domain`** and **`Nexus - Set Tenant Onboarding Domain`** (`Before Insert / Update`):
-   - Validates that a `Company` is selected, retrieves the company's `sys_domain`, and writes it to the record's `sys_domain` field so records never leak into `Global`.
-2. Created **`Prevent Duplicate Tenant ID`** (`Before Insert / Update` on `x_1874165_nexus_0_tenant_profile`):
-   - Queries existing records via `GlideRecord` (excluding the current `sys_id` on updates) and aborts submission if `u_tenant_id` is already taken.
-3. Created Script Include **`NexusTenantRoleAssignment`** to programmatically provision scoped roles to approved `Tenant User` records.
+| Role Name | Target Persona | Responsibility |
+| :--- | :--- | :--- |
+| `x_1874165_nexus_0.provider_admin` | Nexus MSP Administrator (`nexus.provider`) | Full MSP oversight, tenant approvals, and cross-tenant administration |
+| `x_1874165_nexus_0.provider_support_agent` | MSP IT Support Agent | Incident, Problem, Change, and Alert resolution across supported tenants |
+| `x_1874165_nexus_0.tenant_admin` | Customer Tenant Administrator | Manages tenant-level users, requests, and local administration |
+| `x_1874165_nexus_0.tenant_approver` | Customer Manager / Approver | Reviews and approves tenant-scoped software and change requests |
+| `x_1874165_nexus_0.tenant_employee` | Customer End-User | Submits incidents, catalog requests, and reads tenant Knowledge Bases |
+| `x_1874165_nexus_0.tenant_onboarding_user` | Onboarding Requester | Grants module navigation access for tenant onboarding intake |
 
 ### Evidence
-- `![Domain Assignment Business Rule](../screenshots/08-domain-business-rule.png)`
-- `![Duplicate Tenant ID Prevention](../screenshots/09-duplicate-id-validation.png)`
+- `![Custom Scoped Roles](../screenshots/05-scoped-roles.png)`
 
 ---
 
-## Task 2: Governance & Provisioning Workflows (Flow Designer)
+## Task 2: Access Control Lists (ACLs) & Security Script Include
 
 ### Navigation
-`Process Automation -> Flow Designer`
+`System Security -> Access Control (ACL)` & `System Definition -> Script Includes`
 
-### Steps Performed
-1. Built **`Nexus Tenant Approval and Activation`**:
-   - Triggers when a `Tenant Profile` is created with `Tenant Status = Pending approval`.
-   - Sends an **Ask for Approval** action to `Nexus Provider Admin`.
-   - Sets `Tenant Status = Active` and `Approval Status = Approved` upon approval, or marks `Approval Status = Rejected` while keeping the tenant inactive.
-2. Built onboarding and user role provisioning flows (7 active flows total) connecting `Tenant Onboarding`, `Tenant Profile`, and `Tenant User` lifecycles.
+### Key Security Controls Implemented
+1. **Scoped Table ACLs (`Create`, `Read`, `Write`, `Delete`):**
+   - Configured across `x_1874165_nexus_0_tenant_profile`, `x_1874165_nexus_0_tenant_onboarding`, and `x_1874165_nexus_0_tenant_user` to restrict record operations to authorized provider and tenant roles.
+2. **Narrowly Scoped Company Lookup ACL (`core_company`):**
+   - Granted `Read` access on `core_company` to `provider_admin` so MSP admins can select client companies during onboarding without gaining write or delete rights on global company records.
+3. **Approval Record Isolation (`sysapproval_approver`):**
+   - Configured a scoped `Read` ACL with condition `current.getValue('approver') == gs.getUserID()` so approvers only view pending approvals assigned directly to them.
+4. **Incident Resolution Guardrail (`NexusIncidentResolutionGuard`):**
+   - Built a reusable Script Include enforcing role-based resolution checks on Incident records (verified on `INC0010055`) to prevent unauthorized users from closing or resolving incidents.
 
 ### Evidence
-- `![Flow Designer Tenant Activation](../screenshots/10-flow-designer-tenant-activation.png)`
+- `![Custom ACL Configuration](../screenshots/06-acl-rules.png)`
+- `![Incident Resolution Guard Verification](../screenshots/07-incident-resolution-guard.png)`
